@@ -1,5 +1,5 @@
 Follow these steps to compile and run the unity project from source code:
-- install Unity 2019.2.x (select to also install Visual Studio - default options (if you prefer Visual Studio Code, that is fine too))
+- install Unity 2019.2.x (select to also install Visual Studio Code (if you prefer Visual Studio, that is fine too))
 - install a git client (for example [Github Desktop](https://desktop.github.com/))
 - get [this](https://github.com/UltraStar-Deluxe/Play) git repository
 - run the `download-dependencies.sh` shell script in the tools folder
