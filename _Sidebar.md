@@ -24,7 +24,7 @@
 * [[Contributing Guide|https://github.com/UltraStar-Deluxe/Play/blob/master/CONTRIBUTING.md]]
 * [[Code Walkthrough]]
 * [[Repository Folder Structure|https://github.com/UltraStar-Deluxe/Play/blob/master/CONTRIBUTING.md#repository-folder-structure]]
-* [[Translation|https://github.com/UltraStar-Deluxe/Play/blob/master/CONTRIBUTING.md#internationalization-i18n]]
+* [[Translation|https://github.com/UltraStar-Deluxe/Play/wiki/Translations,-Internationalization-(I18N)]]
 * [[Debugging|https://code.visualstudio.com/docs/other/unity]]
 * [[Coding Style|https://github.com/UltraStar-Deluxe/Play/blob/master/CONTRIBUTING.md#code-style]]
 * [[Development Model|https://github.com/UltraStar-Deluxe/Play/blob/master/CONTRIBUTING.md#contributing]]
