@@ -1,10 +1,12 @@
-# Dependency Injection and UniInject
+# Introduction
 
 Dependency injection (DI) is a general concept for object oriented programming.
 
 If you are new to the topic, then I recommend you [this introduction](https://www.codementor.io/@copperstarconsulting/dependency-injection-a-gentle-introduction-697qjipog).
 You might also be interested in the [introduction from the Zenject library](https://github.com/modesttree/Zenject#theory), which is another DI library for C#.
 If you are interested in a bit of history on DI and the approach taken by other (Java) libs then I recommend you the first minutes of [this talk](https://www.youtube.com/watch?v=oK_XtfXPkqw) from Google Developers on YouTube.
+
+# UniInject
 
 Anyway, the DI library used in UltraStar Play is called **UniInject**. The following are its **key features**:
 
