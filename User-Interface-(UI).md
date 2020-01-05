@@ -3,8 +3,6 @@ If you are new to Unity, you might want to start with an [introduction to Unity]
 
 # UI Toolkits: Unity UI, IMGUI, UIElements
 
-# This wiki page is work-in-progress
-
 There are different [UI toolkits](https://docs.unity3d.com/Manual/UIToolkits.html) in Unity, namely `Unity UI`, `IMGUI` and `UIElements`.
 
 ### Unity UI (uUI)
