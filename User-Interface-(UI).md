@@ -43,7 +43,7 @@ The Inspector changes the fields that are shown for a RectTransform, depending o
 
 Therefore, the RectTransformHelper has been created. It is a simple script that exposes these values as public variables to the inspector. The RectTransformHelper synchronizes its values with the actual RectTransform.
 
-<img src="../images/ui/2020-01-06 14_57_22-RectTransformHelper.png">
+<img src="../images/ui/2020-01-06 14_57_22-RectTransformHelper.png" />
 
 The fields represent the following values:
 - AnchorMin: `rectTransform.anchorMin`, the left (x) and bottom (y) anchor values (in percent of the parent)
