@@ -1,9 +1,3 @@
-![alt1](images/ui/ultrastar-play-recording-options-with-tiny-text.png)
-![alt2](../images/ui/ultrastar-play-recording-options-with-tiny-text.png)
-<img src="../images/ui/ultrastar-play-recording-options-with-tiny-text.png" alt="alt3"/>
-
-[[images/ui/ultrastar-play-recording-options-with-tiny-text.png]]
-
 This guide has been written for people who want to contribute to UltraStar Play. A basic understanding of the Unity Editor is assumed.
 If you are new to Unity, you might want to start with an [introduction to Unity](https://github.com/UltraStar-Deluxe/Play/wiki/First-Steps-With-the-Unity-Game-Engine).
 
