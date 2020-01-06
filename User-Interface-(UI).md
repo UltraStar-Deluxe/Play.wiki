@@ -1,6 +1,6 @@
-![bla](images/ui/ultrastar-play-recording-options-with-tiny-text.png)
-![bla](../images/ui/ultrastar-play-recording-options-with-tiny-text.png)
-<img src="../images/ui/ultrastar-play-recording-options-with-tiny-text.png"/>
+![alt1](images/ui/ultrastar-play-recording-options-with-tiny-text.png)
+![alt2](../images/ui/ultrastar-play-recording-options-with-tiny-text.png)
+<img src="../images/ui/ultrastar-play-recording-options-with-tiny-text.png" alt="alt3"/>
 
 [[images/ui/ultrastar-play-recording-options-with-tiny-text.png]]
 
