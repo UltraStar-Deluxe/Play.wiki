@@ -23,7 +23,7 @@
 # Development
 * [[Contributing Guide|https://github.com/UltraStar-Deluxe/Play/blob/master/CONTRIBUTING.md]]
 * [[Introduction to Unity|https://github.com/UltraStar-Deluxe/Play/wiki/First-Steps-With-the-Unity-Game-Engine]]
-* [[UI in Unity|https://github.com/UltraStar-Deluxe/Play/wiki/User-Interface-(UI)]]
+* [[User Interface (UI)|https://github.com/UltraStar-Deluxe/Play/wiki/User-Interface-(UI)]]
 * [[Code Walkthrough]]
 * [[Repository Folder Structure|https://github.com/UltraStar-Deluxe/Play/blob/master/CONTRIBUTING.md#repository-folder-structure]]
 * [[Translation|https://github.com/UltraStar-Deluxe/Play/wiki/Translations,-Internationalization-(I18N)]]
