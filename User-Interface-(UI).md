@@ -26,11 +26,16 @@ Thus for now the UI of UltraStar Play will be developed with uUI.
 # First steps with Unity UI
 <a name="unity-ui"></a>
 
-If you are new to the Unity UI then you might be interested in the following intoductory tutorials and documentation.
+If you are new to the Unity UI then you should first read some intoductory tutorials and documentation:
 - https://noobtuts.com/unity/ui
 - https://www.raywenderlich.com/6570-introduction-to-unity-ui-part-1
 - https://learn.unity.com/tutorial/live-sessions-on-ui#5c7f8528edbc2a002053b4b0
 - https://docs.unity3d.com/Manual/UISystem.html
+
+## EventSystem
+
+The UI system requires an EventSystem component in the scene.
+A GameObject with such an EventSystem is part of the CommonSceneObjects prefab that is added to every scene. Thus, there is no need to add an additional EventSystem to the scene when there is already an instance of the CommonSceneObjects.
 
 ## RectTransformHelper
 
@@ -38,24 +43,60 @@ The Inspector changes the fields that are shown for a RectTransform, depending o
 
 Therefore, the RectTransformHelper has been created. It is a simple script that exposes these values as public variables to the inspector. The RectTransformHelper synchronizes its values with the actual RectTransform.
 
-%TODO: add image%
+<image src="images/ui/2020-01-06 14_57_22-RectTransformHelper.png">
 
 The fields represent the following values:
-- AnchorMin: `rectTransform.anchorMin`
-- AnchorMax: `rectTransform.anchorMax`
-- Pivot: `rectTransform.pivot`
-- Local Position: `rectTransform.position`
-- Anchored Position: `rectTransofrm.anchoredPosition`
-- Size Delta: `rectTransform.sizeDelta`
-- Size: `(rectTransform.rect.x, rectTransform.rect.y)`
+- AnchorMin: `rectTransform.anchorMin`, the left (x) and bottom (y) anchor values (in percent of the parent)
+- AnchorMax: `rectTransform.anchorMax`, the right (x) and upper (y) anchor values (in percent of the parent)
+- Pivot: `rectTransform.pivot`, the pivot (in percent of the parent)
+- Local Position: `rectTransform.localPosition`, the local position inside in the parent (in pixels)
+- Anchored Position: `rectTransofrm.anchoredPosition`, the position difference compared to the anchors (in pixels)
+- Size Delta: `rectTransform.sizeDelta`, the size difference compared to the anchors (in pixels)
+- Size: `(rectTransform.rect.x, rectTransform.rect.y)`, the absolute size (in pixels)
 
-## Creating Scalable UIs
+## Creating UIs for Different Resolutions
 
-Most of the time you can think of a RectTransform as defined by its anchorMin, and anchorMax where sizeDelta and anchoredPosition are zero. When anchoredPosition is zero and sizeDelta is zero, then the corners of the RectTransform are at the position of its anchors. The anchors define how a RectTransform will scale relative to its parent. Thus, such a configuration defines the size and position relative to its parent, which results in a UI that scales with the available screen space.
+Most of the time you can think of a RectTransform as defined by its anchorMin and anchorMax where sizeDelta and anchoredPosition are zero. When sizeDelta and anchoredPosition are zero, then the corners of the RectTransform are at the position of its anchors. The anchors are defined relative to the parent. Thus, such a configuration defines the size and position relative to its parent, which results in a UI that scales with the parent.
 
-% TODO: explain menu items for "anchors to corners" and "corners to anchors" %
+### Move "anchors to corners" and "corners to anchors"
 
-% TODO examples and exercises %
+In the Unity Editor, a RectTransform can be moved, rotated, scaled and so on. Per default the controls change the _corners_ of a RectTransform. Thus, a good workflow to position UI components is to first position the RectTransform's corners until the desired result for the current resolution is achieved. Afterwards move the anchors to the corners, such that the RectTransform will scale with its parent.
+
+A menu item has been added that performs this task. The action can also be triggered via `Alt+A`. Similarly, the action of the other direction "move corners to anchors" can be triggered via `Alt+C`.
+
+<image src="images/ui/2020-01-06 20_09_34-menuitem-anchors-to-corners.png"/>
+
+<table>
+
+<tr>
+<th>Before: anchors and corners differ</th>
+<th>After "move anchors to corners"</th>
+<th>After "move corners to anchors"</th>
+</tr>
+
+<tr>
+<td><image src="images/ui/2020-01-06 20_14_50-anchors-and-corners-differ.png"/></td>
+<td><image src="images/ui/2020-01-06 20_14_59-after-move-anchors-to-corners.png"/></td>
+<td><image src="images/ui/2020-01-06 20_15_48-after-move-corners-to-anchors.png"/></td>
+</tr>
+</table>
+
+### Test Different Resolutions
+
+Do not forget to test the behaviour of the UI with different aspect ratios in the Game View.
+
+<image src="images/ui/2020-01-06 20_04_10-main-scene-aspect-ratio-16-9.png"/>
+
+<image src="images/ui/2020-01-06 20_04_09-main-scene-aspect-ratio-1-1.png"/>
+
+### Text
+
+The easiest way to make Text adapt to different resolutions is to tick the `Best fit` checkbox with a small `Min Size` and a big enough `Max Size`.
+
+Take a look at this screenshot, which has been created on a HiDPI display:
+<image src="images/ui/ultrastar-play-recording-options-with-tiny-text.png">
+
+The Buttons and Toggle were adapting well to the high resolution. However, the Text had a `Max Size` that was not sufficient for such a high resolution. As a result, the Text became too small in relation to the buttons.
 
 ## Instantiate a new RectTransform at runtime
 
@@ -68,4 +109,129 @@ RectTransform myNewInstance = GameObject.Instantiate(myInstancePrefab, theParent
 // Bad:
 RectTransform myNewInstance = GameObject.Instantiate(myInstancePrefab);
 myNewInstance.transform.SetParent(theParentTransformForTheNewInstance);
+```
+
+## Raycast Target
+
+Most UI components can interact with pointer events, such as a mouse clicks or touch gestures on mobile. For example Image, Text, and Button can receive events when the pointer enters, exists, drags, or clicks on it. See the documentation on [IPointerEnterHandler](https://docs.unity3d.com/2017.4/Documentation/ScriptReference/EventSystems.IPointerEnterHandler.html) for details.
+
+However, the UI component will only receive these events when `Raycast Target` is enabled in the inspector.
+<image src="images/ui/2020-01-06 20_48_15-raycast-target-in-text.png">
+
+When multiple enabled Raycast Targets are positioned on top of each other, then only the topmost Raycast Target will receive the events. For example a Text component above an Image can prevent the Image from receiving mouse events. Similarly, an unexpected OnPointerExit event can be received on the Image when the pointer enters the Text (assuming that the text is smaller than the image).
+
+As a rule of thumb, only the UI components that actually do something with pointer events should have `Raycast Target` enabled.
+
+## Scrolling
+
+In the Unity UI, scrolling is implemented by a combination of different components. A ScrollRect has a Viewport and Content. The Viewport is used as a mask (i.e. to hide pixels outside of the viewport).
+
+The Content is the GameObject where the stuff that should be scrollable is added to. For example consider a scrollable list of items. The items would be children of the Content.
+
+<image src="images/ui/2020-01-06 21_03_48-scrollview-hierarchy-example.png"/>
+
+The area that can be scrolled is the Content. Thus, the Content should be as big as the sum of the size of its children. Otherwise scrolling will not work. This is why a ContentSizeFitter component is needed on the Content GameObject.
+
+<image src="images/ui/2020-01-06 21_03_58-scrollview-content-inspector-example.png"/>
+
+### ContentSizeFitter and InputField
+
+There is an issue with the ContentSizeFitter component. It does not work with the text of an InputField (the size does not change, no matter how many lines are in the InputField). Use the script `HeightOfInputFieldContentSizeFitter` instead if you want to create a scrollable InputField.
+
+<image src="images/ui/2020-01-06 21_13_11-scrollview-content-size-exceeds-viewport.png"/>
+
+## Event Handling with UniRx
+
+UltraStar Play is using the library [UniRx](https://github.com/neuecc/UniRx). It provides a reactive stream API for Unity, including the UI components. This makes writing code to update and listen to UI components easier and more consistent.
+
+If you want to listen for UI events, then look for methods that end with `...AsObservable` and subscribe to these observables.
+
+Examples: 
+
+```
+using UniRx;
+...
+public Button closeButton;
+
+void Start() {
+    closeButton.OnClickAsObservable().Subscribe(_ => Close());
+}
+```
+
+```
+using UniRx;
+...
+public Toggle saveBackupToggle;
+
+void Start() {
+    toggle.isOn = settings.SongEditorSettings.SaveCopyOfOriginalFile;
+    toggle.OnValueChangedAsObservable().Subscribe(OnToggleValueChanged);
+}
+
+private void OnToggleValueChanged(bool newValue)
+{
+    settings.SongEditorSettings.SaveCopyOfOriginalFile = newValue;
+}
+```
+
+## Exercises
+
+### Create an overlay menu that opens via button click
+
+Create a GameObject for the overlay. Its first child should be a background Image in the same size that has `Raycast Target` enabled. The Raycast Target will prevent pointer events from reaching any interactable component behind the overlay.
+
+The overlay should be deactivated at first. This can be achieved by setting the GameObject's active state to false (this is the checkbox in the Inspector next to the GameObject's name).
+
+Add a button that opens the overlay.
+
+```
+public Button openOverlayButton;
+public RectTransform overlay;
+
+void Start() {
+    openOverlayButton.OnClickAsObservable()
+        .Subscribe(_ => overlay.gameObject.SetActive(true));
+}
+```
+
+Add a button to close the overlay.
+
+```
+public Button closeOverlayButton;
+public RectTransform overlay;
+
+void Start() {
+    closeOverlayButton.OnClickAsObservable()
+        .Subscribe(_ => overlay.gameObject.SetActive(false));
+}
+```
+
+Add other controls to the overlay menu as you please.
+
+Now, arrange the RectTransforms to create a pleasing UI by positioning their corners. Afterwards move the anchors to the corners (`Alt+A`) such that the overlay menu will work with all resolutions.
+
+Test the overlay menu with different resolutions.
+
+### Instantiate a RectTransform and make it at least 10% the width of the Screen
+
+```
+public RectTransform myCoolPrefab;
+public RectTransform parentForNewInstances;
+
+void Start() {
+    RectTransform newInstance = GameObject.Instantiate(myCoolPrefab, parentForNewInstances.transform);
+
+    // Use the full size of the parent.
+    newInstance.anchorMin = new Vector2(0, 0);
+    newInstance.anchorMax = new Vector2(1, 1);
+    newInstance.anchoredPosition = Vector2.zero;
+    newInstance.sizeDelta = Vector2.zero;
+
+    // Make at least 10% the size of the screen.
+    float minWidthInPixels = Screen.width * 0.1f;
+    if (newInstance.rect.width < minWidthInPixels)
+    {
+        newInstance.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, minWidthInPixels);
+    }
+}
 ```
