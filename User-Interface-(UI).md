@@ -45,8 +45,6 @@ Therefore, the RectTransformHelper has been created. It is a simple script that 
 
 [[images/ui/2020-01-06 14_57_22-RectTransformHelper.png]]
 
-<img src="../images/ui/2020-01-06 14_57_22-RectTransformHelper.png" />
-
 The fields represent the following values:
 - AnchorMin: `rectTransform.anchorMin`, the left (x) and bottom (y) anchor values (in percent of the parent)
 - AnchorMax: `rectTransform.anchorMax`, the right (x) and upper (y) anchor values (in percent of the parent)
@@ -66,7 +64,7 @@ In the Unity Editor, a RectTransform can be moved, rotated, scaled and so on. Pe
 
 A menu item has been added that performs this task. The action can also be triggered via `Alt+A`. Similarly, the action of the other direction "move corners to anchors" can be triggered via `Alt+C`.
 
-<img src="../images/ui/2020-01-06 20_09_34-menuitem-anchors-to-corners.png"/>
+[[images/ui/2020-01-06 20_09_34-menuitem-anchors-to-corners.png]]
 
 <table>
 
@@ -77,7 +75,7 @@ A menu item has been added that performs this task. The action can also be trigg
 </tr>
 
 <tr>
-<td><img src="../images/ui/2020-01-06 20_14_50-anchors-and-corners-differ.png"/></td>
+<td>[[images/ui/2020-01-06 20_14_50-anchors-and-corners-differ.png]]</td>
 <td><img src="../images/ui/2020-01-06 20_14_59-after-move-anchors-to-corners.png"/></td>
 <td><img src="../images/ui/2020-01-06 20_15_48-after-move-corners-to-anchors.png"/></td>
 </tr>
