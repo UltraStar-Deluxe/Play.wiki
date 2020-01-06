@@ -43,7 +43,7 @@ The Inspector changes the fields that are shown for a RectTransform, depending o
 
 Therefore, the RectTransformHelper has been created. It is a simple script that exposes these values as public variables to the inspector. The RectTransformHelper synchronizes its values with the actual RectTransform.
 
-<image src="images/ui/2020-01-06 14_57_22-RectTransformHelper.png">
+<img src="../images/ui/2020-01-06 14_57_22-RectTransformHelper.png">
 
 The fields represent the following values:
 - AnchorMin: `rectTransform.anchorMin`, the left (x) and bottom (y) anchor values (in percent of the parent)
@@ -64,7 +64,7 @@ In the Unity Editor, a RectTransform can be moved, rotated, scaled and so on. Pe
 
 A menu item has been added that performs this task. The action can also be triggered via `Alt+A`. Similarly, the action of the other direction "move corners to anchors" can be triggered via `Alt+C`.
 
-<image src="images/ui/2020-01-06 20_09_34-menuitem-anchors-to-corners.png"/>
+<img src="../images/ui/2020-01-06 20_09_34-menuitem-anchors-to-corners.png"/>
 
 <table>
 
@@ -75,9 +75,9 @@ A menu item has been added that performs this task. The action can also be trigg
 </tr>
 
 <tr>
-<td><image src="images/ui/2020-01-06 20_14_50-anchors-and-corners-differ.png"/></td>
-<td><image src="images/ui/2020-01-06 20_14_59-after-move-anchors-to-corners.png"/></td>
-<td><image src="images/ui/2020-01-06 20_15_48-after-move-corners-to-anchors.png"/></td>
+<td><img src="../images/ui/2020-01-06 20_14_50-anchors-and-corners-differ.png"/></td>
+<td><img src="../images/ui/2020-01-06 20_14_59-after-move-anchors-to-corners.png"/></td>
+<td><img src="../images/ui/2020-01-06 20_15_48-after-move-corners-to-anchors.png"/></td>
 </tr>
 </table>
 
@@ -85,16 +85,16 @@ A menu item has been added that performs this task. The action can also be trigg
 
 Do not forget to test the behaviour of the UI with different aspect ratios in the Game View.
 
-<image src="images/ui/2020-01-06 20_04_10-main-scene-aspect-ratio-16-9.png"/>
+<img src="../images/ui/2020-01-06 20_04_10-main-scene-aspect-ratio-16-9.png"/>
 
-<image src="images/ui/2020-01-06 20_04_09-main-scene-aspect-ratio-1-1.png"/>
+<img src="../images/ui/2020-01-06 20_04_09-main-scene-aspect-ratio-1-1.png"/>
 
 ### Text
 
 The easiest way to make Text adapt to different resolutions is to tick the `Best fit` checkbox with a small `Min Size` and a big enough `Max Size`.
 
 Take a look at this screenshot, which has been created on a HiDPI display:
-<image src="images/ui/ultrastar-play-recording-options-with-tiny-text.png">
+<img src="../images/ui/ultrastar-play-recording-options-with-tiny-text.png">
 
 The Buttons and Toggle were adapting well to the high resolution. However, the Text had a `Max Size` that was not sufficient for such a high resolution. As a result, the Text became too small in relation to the buttons.
 
@@ -116,7 +116,7 @@ myNewInstance.transform.SetParent(theParentTransformForTheNewInstance);
 Most UI components can interact with pointer events, such as a mouse clicks or touch gestures on mobile. For example Image, Text, and Button can receive events when the pointer enters, exists, drags, or clicks on it. See the documentation on [IPointerEnterHandler](https://docs.unity3d.com/2017.4/Documentation/ScriptReference/EventSystems.IPointerEnterHandler.html) for details.
 
 However, the UI component will only receive these events when `Raycast Target` is enabled in the inspector.
-<image src="images/ui/2020-01-06 20_48_15-raycast-target-in-text.png">
+<img src="../images/ui/2020-01-06 20_48_15-raycast-target-in-text.png">
 
 When multiple enabled Raycast Targets are positioned on top of each other, then only the topmost Raycast Target will receive the events. For example a Text component above an Image can prevent the Image from receiving mouse events. Similarly, an unexpected OnPointerExit event can be received on the Image when the pointer enters the Text (assuming that the text is smaller than the image).
 
@@ -128,17 +128,17 @@ In the Unity UI, scrolling is implemented by a combination of different componen
 
 The Content is the GameObject where the stuff that should be scrollable is added to. For example consider a scrollable list of items. The items would be children of the Content.
 
-<image src="images/ui/2020-01-06 21_03_48-scrollview-hierarchy-example.png"/>
+<img src="../images/ui/2020-01-06 21_03_48-scrollview-hierarchy-example.png"/>
 
 The area that can be scrolled is the Content. Thus, the Content should be as big as the sum of the size of its children. Otherwise scrolling will not work. This is why a ContentSizeFitter component is needed on the Content GameObject.
 
-<image src="images/ui/2020-01-06 21_03_58-scrollview-content-inspector-example.png"/>
+<img src="../images/ui/2020-01-06 21_03_58-scrollview-content-inspector-example.png"/>
 
 ### ContentSizeFitter and InputField
 
 There is an issue with the ContentSizeFitter component. It does not work with the text of an InputField (the size does not change, no matter how many lines are in the InputField). Use the script `HeightOfInputFieldContentSizeFitter` instead if you want to create a scrollable InputField.
 
-<image src="images/ui/2020-01-06 21_13_11-scrollview-content-size-exceeds-viewport.png"/>
+<img src="../images/ui/2020-01-06 21_13_11-scrollview-content-size-exceeds-viewport.png"/>
 
 ## Event Handling with UniRx
 
