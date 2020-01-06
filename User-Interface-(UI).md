@@ -1,5 +1,5 @@
 This guide has been written for people who want to contribute to UltraStar Play. A basic understanding of the Unity Editor is assumed.
-If you are new to Unity, you might want to start with an [introduction to Unity](https://www.raywenderlich.com/7514-introduction-to-unity-getting-started-part-1-2).
+If you are new to Unity, you might want to start with an [introduction to Unity](https://github.com/UltraStar-Deluxe/Play/wiki/First-Steps-With-the-Unity-Game-Engine).
 
 # UI Toolkits: Unity UI, IMGUI, UIElements
 
