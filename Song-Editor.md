@@ -1,0 +1,185 @@
+UltraStar Play comes with an integrated editor for song files. UltraStar songs are simple txt files along with the audio file and optionally a video and cover / background image.
+
+# Open the editor
+
+You can open the editor from the Song Select Scene and from the Sing Scene by pressing `e` on your keyboard.
+
+# Audio file format
+
+The editor works best when using audio files that are encoded as Ogg. If you have issues with MP3 files in the editor then convert the file to Ogg first and change the #MP3 tag in the song txt file accordingly (e.g. `#MP3:my-cool-song.ogg` instead 
+`#MP3:my-cool-song.mp3`).
+
+# Overview
+
+%TODO add image%
+
+The editor UI has the following main parts:
+- Note Area: Shows the notes.
+- Lyrics Area: Shows the lyrics.
+- Video Area: Shows the video for the song, or a cover / background image for the song.
+- Overview Area (for the complete song): Shows the waveform of the audio file, the position in the song and the viewport of the note area. Also, the overview area shows an overview of the notes.
+- Button bar at the top. Some buttons, such as the `Options` button opens a menu with further controls.
+
+# Play / pause audio
+
+Press `space` to toggle play / pause. The note area and overview area will follow the playback position when playing.
+
+You can click in the note area and overview bar to change the playback position. When you click on a note then the playback position is set to the start of that note.
+
+When paused, you can adjust the playback position precisely via `Ctrl+left arrow` / `Ctrl+right arrow`
+
+# Scroll, zoom, navigate
+
+**Scroll**
+
+You can scroll in the note area using the `mouse wheel`. As alternative, you can use the `left arrow` and `right arrow` on your keyboard. It is also possible to scroll in the note area by holding the middle mouse button (the scroll wheel button) and dragging it horizontally.
+
+All these actions will scroll horizontally. You can scroll vertically (to see different pitch values) via `Shift+mouse wheel`.
+
+**Zoom**
+
+You can zoom in the note area using `Ctrl+mouse wheel`. This will zoom horizontally. You can zoom vertically (to see more or less pitch values) via `Ctrl+Shift+mouse wheel`.
+
+**Navigate**
+
+You can click in the overview bar to jump to any position in the song.
+Similarly, you can click on the lyrics in the lyrics area to jump to the position of that note.
+
+# Select notes
+
+Select notes by holding the left mouse button and dragging in the note area. All notes that are completely inside of the selection rectangle will be selected.
+
+Hold `Shift` to add more notes to a selection. An existing selection is not removed while holding `Shift`.
+Similarly, hold `Ctrl+Shift` to remove notes from an existing selection.
+
+You can also use `Tab` to select the next note and `Shift+Tab` to select the previous note.
+
+# Manipulate notes
+
+To manipulate notes, you have to select them first.
+
+## Move notes
+
+Position the mouse in the center of a selected note. Then drag the selected notes with the left mouse button to move them.
+
+As alternative, use `Shift+arrow key` to move notes.
+
+%TODO add image%
+
+## Stretch notes
+
+Position the mouse over the left side of a note. This will highlight its left handle. Similarly, hovering with the mouse over the right side of a note will highlight its right handle.
+
+%TODO add images%
+
+Notes can be changed in size by dragging these handles horizontally.
+
+As alternative, use `Ctrl+arrow key` to extend / shrink the left side of a note and use `Alt+arrow key` to extend / shrink the right side of a note.
+
+## Adjust following notes
+
+The song editor options contain a checkbox to "adjust following notes". If this option is active, then following notes in the song will move with the selected notes. Furthermore, when extending / shrinking a note's right side, then following notes will move to keep the same distance as before.
+
+## Delete notes
+
+Delete selected notes via `Del` keyboard button or via the right click context menu.
+
+## Add new notes
+
+You can create new notes via right click context menu on the note area.
+
+As alternative, you can also split an existing note to create a new one.
+Recording notes from a microphone or via button click also creates new notes.
+
+## Change lyrics
+
+Double click on a note to edit its lyrics.
+
+As alternative, when only a single note is selected you can hit `F2` to edit its lyrics.
+
+## Split / merge notes
+
+Use the right click context menu on a note to split / merge it.
+
+Splitting a note will make it half its original length and create a new note that takes the space of the other half.
+Merging notes performs the opposite operation.
+
+%TODO add image%
+
+## Make golden / freestyle / normal
+
+Use the context menu on a note to make it golden (gives double points), freestyle (pitch is irrelevant when singing, does not contribute to score), or normal.
+
+## Copy and Paste notes
+
+Hit `Ctrl+C` to copy selected notes. The copied notes will follow the playback position. Thus, change the playback position to where the notes should be inserted. Insert the copied notes via `Ctrl+V`.
+
+Newly inserted notes are not added directly to the song. Instead, they are added to a temporary layer. You can arrange and modify the inserted notes on this layer as needed. Afterwards, move them to the player who should sing them via the right click context menu (e.g. "Move to player 1").
+
+## Move notes to another singer
+
+A song can be made as a duet song that has two separate sets of notes.
+
+Change the singer of the selected notes via the right click context menu (e.g. "move to player 2").
+
+You can hide the notes for a singer in the song editor options.
+
+# Record notes
+
+You can record notes either by singing into a microphone or by tapping a keyboard button (F8 button). Choose the desired method in the song editor options. You can also configure the following parameters:
+
+- Mic octave offset: This is useful to sing in a different octave and still record notes with the same absolute pitch as in the song.
+- Mic delay (in milliseconds): There is always a delay from the mic input, to processing the signal, to recording it in the game. Adjust this option to synchronize your singing with the recording.
+- Button pitch: The midi note that is used when doing recording via button tapping. You can find a comparison of midi note, its English name, German name and frequency [over here](https://www.inspiredacoustics.com/en/MIDI_note_numbers_and_center_frequencies).
+
+The available microphones are the same as for the normal singing game. They are configured in the game's settings menu.
+
+Recorded notes are not directly added to the song. Instead they are added to a temporarly layer. Thereby, mic recording and button recording use different layers. Move the notes to the desired player via the right click context menu (e.g. "move to player 1").
+
+You can hide the notes from button / mic recording in the song editor options.
+
+## Record notes workflow
+
+A typical workflow for creating a song is to record notes via button tapping along with the singer. You can reduce the playback speed in the song editor options to achieve better results.
+
+This will create notes at the correct time in the song.
+
+Afterwards, move the recorded notes to the correct pitch.
+
+You might be able to find the correct pitch from sheet music on the internet, midi files, or by singing into the microphone.
+
+# Save the song txt file
+
+Click the button to save the song or hit `Ctrl+S`.
+
+A copy of the original song file is saved with a '.bak' extension if it does not exist yet. You can disable this behaviour in the song editor options.
+
+# Undo / redo
+
+You can undo / redo actions using the corresponding buttons.
+You can also undo / redo via `Ctrl+Z` / `Ctrl+Y`
+
+# Double BPM / Reduce BPM
+
+There are buttons to double (and even triple) the BPM for the song txt file. This will make the grid more fine grained to position notes more accurately.
+
+In contrast to this, the button "recude BPM" will cancel the greatest common divisor of the note position. As a result, the grid will be less fine grained.
+For example, consider a song with only two notes. The first ranges from beat 0 to 5 and the second from beat 10 to 15. Then they could be written as ranging from beat 0 to 1 and from beat 2 to 3 instead (the greatest common divisor is 5).
+
+# Set GAP to current playback position
+
+There is a button to set the GAP for the song txt file to the current playback position.
+
+The GAP is the pause between the audio file start, and the start of the singing. For example, consider a song with 3 seconds of piano intro before the singer begins. In this case, the #GAP tag in the txt file needs to be be set to 3000 (the value in the txt file is in milliseconds).
+
+This can be achieved in the editor by first clicking in the note area to the position 3 seconds in the song. Afterwards, click the button that sets the GAP to the playback position.
+
+# Create a new song
+
+Copy the files of an existing song as basis for a new song. Replace the audio file, image and video as needed. Then open the txt file, set the #BPM tag and other tags (e.g. #TITLE and #ARTIST) for your song. There are tools to find the BPM for a song, for example [tap for BPM](http://www.all8.com/tools/bpm.htm).
+
+Save the txt file in UTF-8 encoding.
+
+# Shortcut summary
+
+%TODO: add summary of shortcuts%
