@@ -221,9 +221,10 @@ public RectTransform parentForNewInstances;
 void Start() {
     RectTransform newInstance = GameObject.Instantiate(myCoolPrefab, parentForNewInstances.transform);
 
-    // Use the full size of the parent.
+    // Move anchors to use the full size of the parent.
     newInstance.anchorMin = new Vector2(0, 0);
     newInstance.anchorMax = new Vector2(1, 1);
+    // Move corners to anchors
     newInstance.anchoredPosition = Vector2.zero;
     newInstance.sizeDelta = Vector2.zero;
 
@@ -235,3 +236,36 @@ void Start() {
     }
 }
 ```
+
+### Make a horizontal bar that fills up over time (like a health bar)
+
+The hierarchy in the inspector should be:
+    HealthBarFrame
+        |- HealthBarFilling
+
+We want to position the HealthBarFilling inside of its parent. It should start left and extend to the right, where 0 is no width and 1 is complete width.
+
+    // This meant to be a script on the HealthBarFilling GameObject.
+    ...
+    private RectTransform rectTransform;
+
+    public float filling;
+
+    void Awake() {
+         rectTransform = GetComponent<RectTransform>();
+    }
+
+    void Update() {
+        if(filling < 1) {
+        filling += 0.05f;
+    }
+
+    private void SetFilling(float xPercent) {
+        // Move anchorMin to lower left corner of its parent
+        rectTransform.anchorMin = new Vector2(0, 0);
+        // Move anchorMax to use the full height of the parent, and the given percent value of its width
+        rectTransform.anchorMin = new Vector2(xPercent, 1);
+        // Move corners to anchors
+        rectTransform.anchoredPosition = Vector2.zero;
+        rectTransform.sizeDelta = Vector2.zero;
+    }
