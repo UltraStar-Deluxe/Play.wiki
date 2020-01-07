@@ -11,7 +11,7 @@ The editor works best when using audio files that are encoded as Ogg. If you hav
 
 # Overview
 
-%TODO add image%
+![img](images/song-editor/song-editor-overview.png)
 
 The editor UI has the following main parts:
 - Note Area: Shows the notes.
@@ -64,13 +64,14 @@ Position the mouse in the center of a selected note. Then drag the selected note
 
 As alternative, use `Shift+arrow key` to move notes.
 
-%TODO add image%
+![img](images/song-editor/note-handle-left-and-right.png)
 
 ## Stretch notes
 
 Position the mouse over the left side of a note. This will highlight its left handle. Similarly, hovering with the mouse over the right side of a note will highlight its right handle.
 
-%TODO add images%
+![img](images/song-editor/note-handle-left.png)
+![img](images/song-editor/note-handle-right.png)
 
 Notes can be changed in size by dragging these handles horizontally.
 
@@ -93,11 +94,15 @@ Recording notes from a microphone or via button click also creates new notes.
 
 ## Change lyrics
 
+![img](images/song-editor/note-edit-lyrics.png)
+
 Double click on a note to edit its lyrics.
 
 As alternative, when only a single note is selected you can hit `F2` to edit its lyrics.
 
 ## Split / merge notes
+
+![img](images/song-editor/note-split.png)
 
 Use the right click context menu on a note to split / merge it.
 
@@ -107,6 +112,8 @@ Merging notes performs the opposite operation.
 %TODO add image%
 
 ## Make golden / freestyle / normal
+
+![img](images/song-editor/note-context-menu.png)
 
 Use the context menu on a note to make it golden (gives double points), freestyle (pitch is irrelevant when singing, does not contribute to score), or normal.
 
@@ -172,14 +179,95 @@ There is a button to set the GAP for the song txt file to the current playback p
 
 The GAP is the pause between the audio file start, and the start of the singing. For example, consider a song with 3 seconds of piano intro before the singer begins. In this case, the #GAP tag in the txt file needs to be be set to 3000 (the value in the txt file is in milliseconds).
 
-This can be achieved in the editor by first clicking in the note area to the position 3 seconds in the song. Afterwards, click the button that sets the GAP to the playback position.
+This can be achieved by first clicking in the note area to move the playback position 3 seconds into the song. Afterwards, click the button that sets the GAP to the playback position.
 
 # Create a new song
 
 Copy the files of an existing song as basis for a new song. Replace the audio file, image and video as needed. Then open the txt file, set the #BPM tag and other tags (e.g. #TITLE and #ARTIST) for your song. There are tools to find the BPM for a song, for example [tap for BPM](http://www.all8.com/tools/bpm.htm).
 
-Save the txt file in UTF-8 encoding.
+Remove the notes from the txt file and save it in UTF-8 encoding.
+
+Open this song in the editor and start adding notes.
 
 # Shortcut summary
 
-%TODO: add summary of shortcuts%
+Scroll and zoom
+
+<table>
+<tr>
+<td>Left arrow</td><td>Scroll left in the note area</td>
+</tr>
+
+<tr>
+<td>Right arrow</td><td>Scroll right in the note area</td>
+</tr>
+
+<tr>
+<td>Mouse wheel</td><td>Scroll horizontal in the note area</td>
+</tr>
+
+<tr>
+<td>Ctrl+Mouse wheel</td><td>Zoom horizontal in the note area</td>
+</tr>
+
+<tr>
+<td>Shift+Mouse wheel</td><td>Scroll vertical in the note area</td>
+</tr>
+
+<tr>
+<td>Ctrl+Shift+Mouse wheel</td><td>Zoom vertical in the note area</td>
+</tr>
+</table>
+
+Edit notes
+
+<table>
+<tr>
+<td>Shift+Arrow keys</td><td>Move selected notes</td>
+</tr>
+
+<tr>
+<td>Ctrl+Arrow keys</td><td>Extend / shrink left side of selected notes</td>
+</tr>
+
+<tr>
+<td>Alt+Arrow keys</td><td>Extend / shrink right side of selected notes</td>
+</tr>
+
+
+<tr>
+<td>Tab</td><td>Select next note</td>
+</tr>
+
+<tr>
+<td>Shift+Tab</td><td>Select previous note</td>
+</tr>
+
+<tr>
+<td>Ctrl+C</td><td>Copy selected notes</td>
+</tr>
+
+<tr>
+<td>Ctrl+V</td><td>Paste selected notes</td>
+</tr>
+
+<tr>
+<td>F2</td><td>Edit lyrics of selected note (must select a single note)</td>
+</tr>
+</table>
+
+Editor controls
+
+<table>
+<tr>
+<td>Space</td><td>Toggle play / pause</td>
+</tr>
+
+<tr>
+<td>Ctrl+Arrow keys</td><td>Change playback position (fine grained)</td>
+</tr>
+
+<tr>
+<td>Ctrl+S</td><td>Save file</td>
+</tr>
+</table>
