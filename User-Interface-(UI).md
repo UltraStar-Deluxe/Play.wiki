@@ -240,32 +240,39 @@ void Start() {
 ### Make a horizontal bar that fills up over time (like a health bar)
 
 The hierarchy in the inspector should be:
-    HealthBarFrame
-        |- HealthBarFilling
 
-We want to position the HealthBarFilling inside of its parent. It should start left and extend to the right, where 0 is no width and 1 is complete width.
+    ScoreBarFrame
+        |- ScoreBarFilling
 
-    // This meant to be a script on the HealthBarFilling GameObject.
+We want to position the ScoreBarFilling inside of the frame. It should start left and extend to the right.
+
+    // This is meant to be a script on the ScoreBarFilling GameObject.
     ...
-    private RectTransform rectTransform;
+    public int score;
+    private int maxScore = 120;
 
-    public float filling;
+    private RectTransform rectTransform;
 
     void Awake() {
          rectTransform = GetComponent<RectTransform>();
     }
 
     void Update() {
-        if(filling < 1) {
-        filling += 0.05f;
+        if(score < maxScore) {
+            score++;
+            PositionRectTransform((float)score / maxScore);
+        }
     }
 
-    private void SetFilling(float xPercent) {
+    private void PositionRectTransform(float xPercent) {
         // Move anchorMin to lower left corner of its parent
         rectTransform.anchorMin = new Vector2(0, 0);
-        // Move anchorMax to use the full height of the parent, and the given percent value of its width
+        // Move anchorMax to use the full height of the parent, and use xPercent of its width
         rectTransform.anchorMin = new Vector2(xPercent, 1);
         // Move corners to anchors
         rectTransform.anchoredPosition = Vector2.zero;
         rectTransform.sizeDelta = Vector2.zero;
     }
+
+Understanding anchorMin and anchorMax is important.
+For practice, you can make the health bar start on the right side and extend it to the left side. You can also make a vertical bar that starts at the bottom and extends to the top. Or make it start in the middle and extend to both sides.
