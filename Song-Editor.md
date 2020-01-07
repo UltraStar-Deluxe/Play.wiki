@@ -109,8 +109,6 @@ Use the right click context menu on a note to split / merge it.
 Splitting a note will make it half its original length and create a new note that takes the space of the other half.
 Merging notes performs the opposite operation.
 
-%TODO add image%
-
 ## Make golden / freestyle / normal
 
 ![img](images/song-editor/note-context-menu.png)
