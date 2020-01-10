@@ -19,6 +19,7 @@
 * [[Classic Karaoke]]
 * [[Theming]]
 * [[Ultrastar .txt Tags|https://github.com/performous/performous/wiki/Ultrastar-.txt-Tags]]
+* [[Song Editor]]
 
 # Development
 * [[Contributing Guide|https://github.com/UltraStar-Deluxe/Play/blob/master/CONTRIBUTING.md]]
