@@ -22,7 +22,8 @@ The editor UI has the following main parts:
 
 # Play / pause audio
 
-Press `space` to toggle play / pause. The note area and overview area will follow the playback position when playing.
+Press `Space` or `P` to toggle play / pause. The note area and overview area will follow the playback position when playing.
+Press `Ctrl+Space` or `Ctrl+P` or `Keypad5` to play only the currently selected notes and stop automatically after the last selected note has been played.
 
 You can click in the note area and overview bar to change the playback position. When you click on a note then the playback position is set to the start of that note.
 
@@ -40,6 +41,10 @@ All these actions will scroll horizontally. You can scroll vertically (to see di
 
 You can zoom in the note area using `Ctrl+mouse wheel`. This will zoom horizontally. You can zoom vertically (to see more or less pitch values) via `Ctrl+Shift+mouse wheel`.
 
+As alternative, you can zoom horizontal via `Ctrl+'+'` and `Ctrl+'-'`. You can zoom vertical via `Ctrl+Shift+'+'` and `Ctrl+Shift+'-'`
+
+The viewport can be set to view all selected notes. To do so, first select the desired notes and afterwards use the right click context menu on the note area ("Fit horizontal to selection").
+
 **Navigate**
 
 You can click in the overview bar to jump to any position in the song.
@@ -52,7 +57,9 @@ Select notes by holding the left mouse button and dragging in the note area. All
 Hold `Shift` to add more notes to a selection. An existing selection is not removed while holding `Shift`.
 Similarly, hold `Ctrl+Shift` to remove notes from an existing selection.
 
-You can also use `Tab` to select the next note and `Shift+Tab` to select the previous note.
+You can also use `Tab` to select the next note and `Shift+Tab` to select the previous note. The same can be achieved via `Keypad4` and `Keypad6`.
+
+`Ctrl+A` selects all notes in the song.
 
 # Manipulate notes
 
@@ -63,6 +70,10 @@ To manipulate notes, you have to select them first.
 Position the mouse in the center of a selected note. Then drag the selected notes with the left mouse button to move them.
 
 As alternative, use `Shift+arrow key` to move notes.
+
+Inspired by the controls of the Yass song editor, you can also move notes left / right, using `Keypad1` / `Keypad3`. Similarly, you can move notes up / down using `KeypadMinus` / `KeypadPlus`.
+
+You can move notes a complete octave up / down via `Ctrl+Shift+ArrowUp` / `Ctrl+Shift+ArrowDown`.
 
 ![img](images/song-editor/note-handle-left-and-right.png)
 
@@ -76,6 +87,8 @@ Position the mouse over the left side of a note. This will highlight its left ha
 Notes can be changed in size by dragging these handles horizontally.
 
 As alternative, use `Ctrl+arrow key` to extend / shrink the left side of a note and use `Alt+arrow key` to extend / shrink the right side of a note.
+
+Inspired by the controls of the Yass song editor, you can also use `Keypad7` and `Keypad9` to shorten/lengthen notes.
 
 ## Adjust following notes
 
@@ -195,15 +208,27 @@ Scroll and zoom
 <tr>
 <td>Left arrow</td><td>Scroll left in the note area</td>
 </tr>
-
 <tr>
 <td>Right arrow</td><td>Scroll right in the note area</td>
 </tr>
 
 <tr>
-<td>Mouse wheel</td><td>Scroll horizontal in the note area</td>
+<td>Ctrl+'+'</td><td>Zoom in horizontal</td>
+</tr>
+<tr>
+<td>Ctrl+'-'</td><td>Zoom out horizontal</td>
 </tr>
 
+<tr>
+<td>Ctrl+Shift+'+'</td><td>Zoom in vertical</td>
+</tr>
+<tr>
+<td>Ctrl+Shift+'-'</td><td>Zoom out vertical</td>
+</tr>
+
+<tr>
+<td>Mouse wheel</td><td>Scroll horizontal in the note area</td>
+</tr>
 <tr>
 <td>Ctrl+Mouse wheel</td><td>Zoom horizontal in the note area</td>
 </tr>
@@ -211,7 +236,6 @@ Scroll and zoom
 <tr>
 <td>Shift+Mouse wheel</td><td>Scroll vertical in the note area</td>
 </tr>
-
 <tr>
 <td>Ctrl+Shift+Mouse wheel</td><td>Zoom vertical in the note area</td>
 </tr>
@@ -223,34 +247,57 @@ Edit notes
 <tr>
 <td>Shift+Arrow keys</td><td>Move selected notes</td>
 </tr>
-
 <tr>
 <td>Ctrl+Arrow keys</td><td>Extend / shrink left side of selected notes</td>
 </tr>
-
 <tr>
 <td>Alt+Arrow keys</td><td>Extend / shrink right side of selected notes</td>
 </tr>
 
+<tr>
+<td>Ctrl+Shift+Arrow up / Ctrl+Shift+Arrow down</td><td>Move selected notes one octave up / down</td>
+</tr>
 
 <tr>
 <td>Tab</td><td>Select next note</td>
 </tr>
-
 <tr>
 <td>Shift+Tab</td><td>Select previous note</td>
 </tr>
 
 <tr>
-<td>Ctrl+C</td><td>Copy selected notes</td>
+<td>Ctrl+A</td><td>Select all</td>
 </tr>
 
+<tr>
+<td>Ctrl+C</td><td>Copy selected notes</td>
+</tr>
 <tr>
 <td>Ctrl+V</td><td>Paste selected notes</td>
 </tr>
 
 <tr>
 <td>F2</td><td>Edit lyrics of selected note (must select a single note)</td>
+</tr>
+</table>
+
+Keypad Controls
+
+<table>
+<tr>
+<td>Keypad1 / Keypad3</td><td>Move selected notes left / right</td>
+</tr>
+<tr>
+<td>KeypadMinus / KeypadPlus</td><td>Move selected notes up / down</td>
+</tr>
+<tr>
+<td>Keypad7 / Keypad9</td><td>Shorten / lengthen selected notes</td>
+</tr>
+<tr>
+<td>Keypad4 / Keypad6</td><td>Select previous / next note</td>
+</tr>
+<tr>
+<td>Keypad5</td><td>Play selected notes</td>
 </tr>
 </table>
 
