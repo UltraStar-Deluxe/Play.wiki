@@ -2,7 +2,7 @@ UltraStar Play comes with an integrated editor for song files. UltraStar songs a
 
 # Open the editor
 
-You can open the editor from the Song Select Scene and from the Sing Scene by pressing `e` on your keyboard.
+You can open the editor from the Song Select Scene and from the Sing Scene by pressing `E` on your keyboard.
 
 # Audio file format
 
@@ -127,6 +127,8 @@ Merging notes performs the opposite operation.
 ![img](images/song-editor/note-context-menu.png)
 
 Use the context menu on a note to make it golden (gives double points), freestyle (pitch is irrelevant when singing, does not contribute to score), or normal.
+
+As alternative, use the keyboard button `G` / `F` / `N` to make notes golden / freestyle / normal.
 
 ## Copy and Paste notes
 
@@ -279,6 +281,10 @@ Edit notes
 <tr>
 <td>F2</td><td>Edit lyrics of selected note (must select a single note)</td>
 </tr>
+
+<tr>
+<td>G / F / N</td><td>Make selected notes "golden" / "freestyle" / "normal"</td>
+</tr>
 </table>
 
 Keypad Controls
@@ -304,6 +310,10 @@ Keypad Controls
 Editor controls
 
 <table>
+<tr>
+<td>E</td><td>Open song editor from song select or sing scene</td>
+</tr>
+
 <tr>
 <td>Space</td><td>Toggle play / pause</td>
 </tr>
