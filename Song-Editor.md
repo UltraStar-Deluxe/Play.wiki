@@ -171,6 +171,24 @@ Afterwards, move the recorded notes to the correct pitch.
 
 You might be able to find the correct pitch from sheet music on the internet, midi files, or by singing into the microphone.
 
+# Play MIDI sound for note
+
+On the left hand side is a virtual piano keyboard, which can aid in finding the correct pitch for a note in the song. Click on the keys to play the corresponding MIDI sound for that pitch.
+
+You can play the MIDI sound for a single note via `Ctrl+Left mouse button`. When hovering over a note and holding the `Ctrl` key, the cursor will change to indicate that a MIDI sound can be played.
+
+![img](images/song-editor/play-midi-sound-of-note-cursor.png)
+
+MIDI sounds for notes can also be played along with the normal music audio. This feature can be enabled / disabled in the options. Thereby, only the notes are played that are assigned to a player. No MIDI sound is played for notes on temporary layers, such as imported MIDI files or recorded notes.
+
+# Import MIDI files
+
+You can import notes from a MIDI file (.mid file extension).
+
+The imported notes are not added directly to the song. Instead, they are added to a temporary layer. You can arrange and modify the imported notes on this layer as needed. Afterwards, move them to the player who should sing them via the right click context menu (e.g. "Move to player 1").
+
+It might be easier to edit a MIDI file before importing it, for example to remove notes until only the voice track is left. There are various MIDI editors that can be used, including free and open-source software, such as [MidiEditor](https://www.midieditor.org/) ([GitHub](https://github.com/markusschwenk/midieditor/)).
+
 # Save the song txt file
 
 Click the button to save the song or hit `Ctrl+S`.
@@ -212,6 +230,7 @@ Remove the notes from the txt file and save it in UTF-8 encoding.
 
 Open this song in the editor and start adding notes.
 
+----------------------------------------------------------------------------------------------------------------------
 # Shortcut summary
 
 Scroll and zoom
