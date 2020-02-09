@@ -50,6 +50,9 @@ The viewport can be set to view all selected notes. To do so, first select the d
 You can click in the overview bar to jump to any position in the song.
 Similarly, you can click on the lyrics in the lyrics area to jump to the position of that note.
 
+The `Home` key will move the playback position to the start of the song.
+The `End` key will move the playback position to the end of the song.
+
 # Select notes
 
 Select notes by holding the left mouse button and dragging in the note area. All notes that are completely inside of the selection rectangle will be selected.
@@ -194,6 +197,13 @@ The GAP is the pause between the audio file start, and the start of the singing.
 
 This can be achieved by first clicking in the note area to move the playback position 3 seconds into the song. Afterwards, click the button that sets the GAP to the playback position.
 
+# Change the video offset (aka. VIDEOGAP)
+
+An offset for the video playback can be defined to synchronize video and audio.
+You can change this offset by dragging horizontally inside the video area.
+
+In the UltraStar txt file format, the video offset is saved as #VIDEOGAP in seconds.
+
 # Create a new song
 
 Copy the files of an existing song as basis for a new song. Replace the audio file, image and video as needed. Then open the txt file, set the #BPM tag and other tags (e.g. #TITLE and #ARTIST) for your song. There are tools to find the BPM for a song, for example [tap for BPM](http://www.all8.com/tools/bpm.htm).
@@ -315,11 +325,22 @@ Editor controls
 </tr>
 
 <tr>
+<td>Escape</td><td>Exit song editor or editing of lyrics</td>
+</tr>
+
+<tr>
 <td>Space</td><td>Toggle play / pause</td>
 </tr>
 
 <tr>
 <td>Ctrl+Arrow keys</td><td>Change playback position (fine grained)</td>
+</tr>
+
+<tr>
+<td>Home</td><td>Move playback position to start of the song</td>
+</tr>
+<tr>
+<td>End</td><td>Move playback position to end of the song</td>
 </tr>
 
 <tr>
