@@ -4,7 +4,7 @@
   * [[From Source|Compiling the game]]
   * [[Continuous Integration Builds]]
 * [[Songs]]
-* [[Keys]]
+* [[Keys|https://github.com/UltraStar-Deluxe/Play/wiki/Keyboard-Shortcuts-and-Controls]]
 * [[Gameplay]]
 * [[Tools]]
 
