@@ -39,3 +39,11 @@ Easy to use tool for converting media files. It is based on the free and open so
 Please see [Converting Song Media Files] for best practices regarding media file formats and file type conversion workflow.
 
 [project website](https://sourceforge.net/projects/ffmpegyag/)
+
+### Fre:ac
+Free & open-source tool for converting audio files. It can convert all audio files in a folder structure (including subfolders) to different formats while retaining the folder structure. This makes it easy to convert your MP3 library to OGG files for example.
+Please see [Converting Song Media Files] for best practices regarding media file formats and file type conversion workflow.
+
+Download at [freac.org](freac.org)
+
+Available on [GitHub](https://github.com/enzo1982/freac)
