@@ -12,6 +12,7 @@
 * [[Troubleshooting]]
 * [[Audio Configuration]]
 * [[Audio Equipment Guide]]
+* [[Command Line Parameters|https://github.com/UltraStar-Deluxe/Play/wiki/Command-Line-Parameters]]
 * [[Converting Song Media Files]]
 * [[Graphics Configurations]]
 * [[Player Configuration]]
