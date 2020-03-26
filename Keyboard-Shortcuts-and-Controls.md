@@ -2,6 +2,8 @@ The following names the shortcuts and possible inputs for the normal game. The c
 
 # Menus (main menu, options, etc.)
 
+`F11` : Toggle full-screen
+
 `Arrow keys` : Select button or other control
 
 `Enter` : Activate button or other control
