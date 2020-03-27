@@ -1,8 +1,12 @@
 The following names the shortcuts and possible inputs for the normal game. The controls of the integrated song editor can be found [here](https://github.com/UltraStar-Deluxe/Play/wiki/Song-Editor).
 
-# Menus (main menu, options, etc.)
+# Global
 
 `F11` : Toggle full-screen
+
+`F12` : Mute / unmute audio
+
+# Menus (main menu, options, etc.)
 
 `Arrow keys` : Select button or other control
 
