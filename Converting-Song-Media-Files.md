@@ -3,7 +3,7 @@
 UltraStar Play relies on the [Unity 2D framework](https://unity.com/solutions/2d) for reading and playing media files. The Unity framework targets various different classes of devices including windows, linux, macOS, iOS and Android for phones + tablets + TV, and also gaming consoles like Sony PlayStation and Microsoft Xbox. These various platforms offer different support for efficient and hardware accelerated media playback. Unfortunately, this results in a very limited amount of supported file formats, codecs and encodings for audio and video files if the game targets all those different devices.
 
 Thus, we suggest using these formats and encodings for media files which are to be used by UltraStar Play:
-* audio: **ogg vorbis** or wav or aac or mp3 (CBR)
+* audio: **ogg vorbis** or wav or mp3 (CBR)
 * video: **h264 mp4** or webm or vp8
 
 Depending on what media codec packs are installed on the system running UltraStar Play, more formats might be supported, but are not suitable for sharing or selling song packs with others. h265 encoded video is supported by the Unity framework, but nowadays many devices still don't support accelerated playback of this encoding, thus, use at your own risk.
