@@ -4,7 +4,7 @@
 
 or 
 
-- Use the in-game download feature to let UltraStar Play download and unpack a `zip` or `tar` archive
+- Use the in-game download feature to let UltraStar Play download and unpack a `tar` archive
 
 # Finding Songs
 
