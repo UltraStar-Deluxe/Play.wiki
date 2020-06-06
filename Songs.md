@@ -8,7 +8,7 @@ or
 
 # Finding Songs
 
-Archives that can be downloaded in-game:
+Archives that can be downloaded in-game (Settings > Game > Download):
 - https://42.usplay.net/ultrastar-songs-cc.tar (Creative Commons licensed songs)
 
 Other song repositories:
