@@ -54,6 +54,25 @@ The fields represent the following values:
 - Size Delta: `rectTransform.sizeDelta`, the size difference compared to the anchors (in pixels)
 - Size: `(rectTransform.rect.x, rectTransform.rect.y)`, the absolute size (in pixels)
 
+## Layout Groups
+
+Unity UI comes with a layout system and some Layout Groups, namely HorizontalLayoutGroup, VerticalLayoutGroup, GridLayoutGroup. These Layout Groups implicitly use values from the LayoutElement Component for calculations.
+
+Recommendations for typical layout:
+* Use menu items under `Tools/LayoutGroups` to create Layout Groups and Layout Element.
+    * This will add the corresponding Component to all GameObjects in the current selection.
+    * When using these menu items, the Components are configured so that the elements are evenly distributed in a HorizontalLayoutGroup / VerticalLayoutGroup.
+* Every GameObject that is a direct child of a HorizontalLayoutGroup or VerticalLayoutGroup should have a LayoutElement component.
+    * LayoutElement is used implicitly to calculate the layout. If it is not available then other (most of the time not desired) default values will be used.
+* Only use `Flexible Width` and `Flexible Height` of LayoutElement. Other values of LayoutElement should be checked and set to 0.
+    * This will result in a layout that adapts to different screen sizes.
+* GridLayoutGroupCellSizer specifies the number of rows and columns for a GridLayoutGroup.
+* Put the LayoutGroups on dedicated GameObjects with names HLayout, VLayout or GridLayout.
+* You can use an empty GameObject to add space (or padding / spacing of LayoutGroup).
+* Do not forget to set the anchors of the LayoutGroup's RectTransform (menu item `Tools/Anchors to corners`). Otherwise the LayoutGroup itself might not adapt to different screen resolutions.
+
+For more details on Unity Layout in general and advanced uses, see [Unity Layout Groups Explained](https://www.hallgrimgames.com/blog/2018/10/16/unity-layout-groups-explained)
+
 ## Creating UIs for Different Resolutions
 
 Most of the time you can think of a RectTransform as defined by its anchorMin and anchorMax where sizeDelta and anchoredPosition are zero. When sizeDelta and anchoredPosition are zero, then the corners of the RectTransform are at the position of its anchors. The anchors are defined relative to the parent. Thus, such a configuration defines the size and position relative to its parent, which results in a UI that scales with the parent.
