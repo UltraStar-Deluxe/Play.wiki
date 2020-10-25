@@ -23,7 +23,7 @@ Properties files is a simple file format for key-value-pairs. The key and value 
 The key (or name) of a color uses the same naming conventions as [I18N keys](https://github.com/UltraStar-Deluxe/Play/wiki/Translations,-Internationalization-(I18N)): use camelCase. Hierarchy in the name is separated by an underscore.
 
 The colors are specified as RGB or RGBA hexadecimal values with a leading hash (#)
-Example: `myCoolColor: #ff00ff`
+Example: `myCoolColor = #ff00ff`
 
 ## Referencing Colors
 It has been implemented that Colors can reference other colors (also from parent themes).
@@ -53,7 +53,7 @@ The R class holds constants to reference color names and files inside the Themes
 Example:
 ```
 Color32 myCoolColor = ThemeManager.GetColor(R.Color.myCoolColor);
-Sprite myCoolSprite = ThemeManager.GetColor(R.Image.myCoolSprite);
+Sprite myCoolSprite = ThemeManager.GetSprite(R.Image.myCoolSprite);
 ```
 
 To generate the R class, use the menu item `R class > Create all C# constants`.
