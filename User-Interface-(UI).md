@@ -75,7 +75,14 @@ For more details on Unity Layout in general and advanced uses, see [Unity Layout
 
 ## Creating UIs for Different Resolutions
 
-Most of the time you can think of a RectTransform as defined by its anchorMin and anchorMax where sizeDelta and anchoredPosition are zero. When sizeDelta and anchoredPosition are zero, then the corners of the RectTransform are at the position of its anchors. The anchors are defined relative to the parent. Thus, such a configuration defines the size and position relative to its parent, which results in a UI that scales with the parent.
+The CanvasScaler Component on the Canvas should be set to "Scale With Sceen Size".
+
+Furthermore, the anchors of a RectTransform should be set properly.
+The anchors are defined relative to the parent.
+This determines how a RectTransform scales with its parent, also when using different aspect ratios.
+
+Most of the time you can think of a RectTransform as defined by its anchorMin and anchorMax where sizeDelta and anchoredPosition are zero.
+When sizeDelta and anchoredPosition are zero, then the corners of the RectTransform are at the position of its anchors. Thus, such a configuration defines the size and position relative to its parent, which results in a UI that scales with the parent.
 
 ### Move "anchors to corners" and "corners to anchors"
 
@@ -102,20 +109,17 @@ A menu item has been added that performs this task. The action can also be trigg
 
 ### Test Different Resolutions
 
-Do not forget to test the behaviour of the UI with different aspect ratios in the Game View.
+Do not forget to test the behaviour of the UI with different aspect ratios and absolute resolutions in the Game View.
 
 [[images/ui/2020-01-06 20_04_10-main-scene-aspect-ratio-16-9.png]]
 
 [[images/ui/2020-01-06 20_04_09-main-scene-aspect-ratio-1-1.png]]
 
-### Text
+You should also simulate high DPI resolutions. Unity will calculate the positions and sizes for the high DPI and then scale the result in the game view of the Unity Editor to your monitor's DPI.
 
-The easiest way to make Text adapt to different resolutions is to tick the `Best fit` checkbox with a small `Min Size` and a big enough `Max Size`.
+[[images/ui/16x9-recording-options.png]]
 
-Take a look at this screenshot, which has been created on a HiDPI display:
-[[images/ui/ultrastar-play-recording-options-with-tiny-text.png]]
-
-The Buttons and Toggle were adapting well to the high resolution. However, the Text had a `Max Size` that was not sufficient for such a high resolution. As a result, the Text became too small in relation to the buttons.
+[[images/ui/16x9-4k-recording-options.png]]
 
 ## Instantiate a new RectTransform at runtime
 
@@ -159,6 +163,8 @@ There is an issue with the ContentSizeFitter component. It does not work with th
 
 [[images/ui/2020-01-06 21_13_11-scrollview-content-size-exceeds-viewport.png]]
 
+As alternative, use a TextMesh Pro InputField (TMP_InputField). The TextMesh Pro Components come with proper scrolling support. This Component is also used for the song editor lyrics.
+
 ## Event Handling with UniRx
 
 UltraStar Play is using the library [UniRx](https://github.com/neuecc/UniRx). It provides a reactive stream API for Unity, including the UI components. This makes writing code to update and listen to UI components easier and more consistent.
@@ -192,6 +198,17 @@ private void OnToggleValueChanged(bool newValue)
     settings.SongEditorSettings.SaveCopyOfOriginalFile = newValue;
 }
 ```
+
+## Sprite Atlas
+
+A Sprite Atlas is used as a performance optimization. The Unity engine needs less draw calls to render a scene when the images share the same texture. A SpriteAtlas is a collage of multiple images on a single texture such that these images can be rendered in a single draw call.
+
+This short video explains it on an example: https://www.youtube.com/watch?v=3hgkLcNeCes
+
+Another issue that prevents combination of draw calls (even when images use the same texture) is the order of rendering.
+The order in which the Canvas is rendered is determined by the order of the GameObjects. A new batch is needed every time the texture changes in the hierarchy.
+
+Note that this includes Text Components because the texture of the font is different than the texture of the SpriteAtlas.
 
 ## Exercises
 
