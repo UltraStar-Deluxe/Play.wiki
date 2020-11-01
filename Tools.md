@@ -42,7 +42,7 @@ Please see [Converting Song Media Files] for best practices regarding media file
 
 ### Fre:ac
 Free & open-source tool for converting audio files. It can convert all audio files in a folder structure (including subfolders) to different formats while retaining the folder structure. This makes it easy to convert your MP3 library to OGG files for example.
-Please see [Converting Song Media Files] for best practices regarding media file formats and file type conversion workflow.
+Please see [Converting Song Media Files](https://github.com/UltraStar-Deluxe/Play/wiki/Converting-Song-Media-Files) for best practices regarding media file formats and file type conversion workflow.
 
 Download at [freac.org](freac.org)
 
