@@ -1,15 +1,50 @@
 UltraStar Play comes with an integrated editor for song files. UltraStar songs are simple txt files along with the audio file and optionally a video and cover / background image.
 
+# Content
+
+- [Content](#content)
+- [Open the editor](#open-the-editor)
+- [Editor overview](#editor-overview)
+  - [Workflow](#workflow)
+- [Play / pause audio](#play--pause-audio)
+- [Scroll, zoom, navigate](#scroll-zoom-navigate)
+- [Manipulate notes](#manipulate-notes)
+  - [Select notes](#select-notes)
+  - [Move notes](#move-notes)
+  - [Stretch notes](#stretch-notes)
+  - [Adjust following notes](#adjust-following-notes)
+  - [Delete notes](#delete-notes)
+  - [Add new notes](#add-new-notes)
+  - [Edit Lyrics on Note](#edit-lyrics-on-note)
+  - [Split / merge notes](#split--merge-notes)
+  - [Make golden / freestyle / normal](#make-golden--freestyle--normal)
+  - [Copy and paste notes](#copy-and-paste-notes)
+  - [Move notes to another singer](#move-notes-to-another-singer)
+- [Record notes](#record-notes)
+- [Edit lyrics](#edit-lyrics)
+- [MIDI](#midi)
+  - [Play sound for note](#play-sound-for-note)
+  - [Import MIDI files](#import-midi-files)
+- [Song properties and actions](#song-properties-and-actions)
+  - [BPM](#bpm)
+    - [Increase BPM](#increase-bpm)
+    - [Reduce BPM](#reduce-bpm)
+    - [Apply new BPM](#apply-new-bpm)
+  - [GAP](#gap)
+  - [Video Offset (aka. VIDEOGAP)](#video-offset-aka-videogap)
+  - [Add space between notes](#add-space-between-notes)
+  - [Save](#save)
+  - [Undo / redo](#undo--redo)
+- [Create a new song](#create-a-new-song)
+- [Troubleshooting](#troubleshooting)
+  - [Audio file format](#audio-file-format)
+- [Shortcut summary](#shortcut-summary)
+
 # Open the editor
 
 You can open the editor from the Song Select Scene and from the Sing Scene by pressing `E` on your keyboard.
 
-# Audio file format
-
-The editor works best when using audio files that are encoded as Ogg. If you have issues with MP3 files in the editor then convert the file to Ogg first and change the #MP3 tag in the song txt file accordingly (e.g. `#MP3:my-cool-song.ogg` instead 
-`#MP3:my-cool-song.mp3`).
-
-# Overview
+# Editor overview
 
 ![img](images/song-editor/song-editor-overview.png)
 
@@ -19,6 +54,16 @@ The editor UI has the following main parts:
 - Video Area: Shows the video for the song, or a cover / background image for the song.
 - Overview Area (for the complete song): Shows the waveform of the audio file, the position in the song and the viewport of the note area. Also, the overview area shows an overview of the notes.
 - Button bar at the top. Some buttons, such as the `Options` button opens a menu with further controls.
+
+## Workflow
+
+A typical workflow for creating a song is to
+- Record notes via button tapping
+- Move notes to correct pitch
+    - You might be able to find the correct pitch from sheet music on the internet, midi files, or by singing into the microphone.
+- Assign notes to player
+- Copy and paste parts for other verse / chorus
+- Add lyrics
 
 # Play / pause audio
 
@@ -53,7 +98,9 @@ Similarly, you can click on the lyrics in the lyrics area to jump to the positio
 The `Home` key will move the playback position to the start of the song.
 The `End` key will move the playback position to the end of the song.
 
-# Select notes
+# Manipulate notes
+
+## Select notes
 
 Select notes by holding the left mouse button and dragging in the note area. All notes that are completely inside of the selection rectangle will be selected.
 
@@ -63,10 +110,6 @@ Similarly, hold `Ctrl+Shift` to remove notes from an existing selection.
 You can also use `Tab` to select the next note and `Shift+Tab` to select the previous note. The same can be achieved via `Keypad4` and `Keypad6`.
 
 `Ctrl+A` selects all notes in the song.
-
-# Manipulate notes
-
-To manipulate notes, you have to select them first.
 
 ## Move notes
 
@@ -103,12 +146,13 @@ Delete selected notes via `Del` keyboard button or via the right click context m
 
 ## Add new notes
 
-You can create new notes via right click context menu on the note area.
+New notes can be added in various ways:
+- Copy and paste notes
+- Split an existing note
+- Record notes via microphone or button tapping
+- Use the right click context menu on the note area
 
-As alternative, you can also split an existing note to create a new one.
-Recording notes from a microphone or via button click also creates new notes.
-
-## Change lyrics
+## Edit Lyrics on Note
 
 ![img](images/song-editor/note-edit-lyrics.png)
 
@@ -133,7 +177,7 @@ Use the context menu on a note to make it golden (gives double points), freestyl
 
 As alternative, use the keyboard button `G` / `F` / `N` to make notes golden / freestyle / normal.
 
-## Copy and Paste notes
+## Copy and paste notes
 
 Hit `Ctrl+C` to copy selected notes. The copied notes will follow the playback position. Thus, change the playback position to where the notes should be inserted. Insert the copied notes via `Ctrl+V`.
 
@@ -149,11 +193,14 @@ You can hide the notes for a singer in the song editor options.
 
 # Record notes
 
-You can record notes either by singing into a microphone or by tapping a keyboard button (F8 button). Choose the desired method in the song editor options. You can also configure the following parameters:
+You can record notes either by singing into a microphone or by tapping a keyboard button (F8 button). Choose the desired method in the song editor options.
+
+You can also configure the following parameters:
 
 - Mic octave offset: This is useful to sing in a different octave and still record notes with the same absolute pitch as in the song.
 - Mic delay (in milliseconds): There is always a delay from the mic input, to processing the signal, to recording it in the game. Adjust this option to synchronize your singing with the recording.
 - Button pitch: The midi note that is used when doing recording via button tapping. You can find a comparison of midi note, its English name, German name and frequency [over here](https://www.inspiredacoustics.com/en/MIDI_note_numbers_and_center_frequencies).
+- Playback speed of the song. Reduce this for more precise button tapping.
 
 The available microphones are the same as for the normal singing game. They are configured in the game's settings menu.
 
@@ -161,17 +208,24 @@ Recorded notes are not directly added to the song. Instead they are added to a t
 
 You can hide the notes from button / mic recording in the song editor options.
 
-## Record notes workflow
+# Edit lyrics
 
-A typical workflow for creating a song is to record notes via button tapping along with the singer. You can reduce the playback speed in the song editor options to achieve better results.
+The Lyrics Area allows to edit the text of the whole song using few special characters.
 
-This will create notes at the correct time in the song.
+- A **semicolon** separates **syllables** that should be placed on different notes
+- A **space** character separates **words**
+    - Spaces are shown as dots (&#x2022;)
+    - The space is added to the end of the previous note (instead of the beginning of the following note)
+- A **line break** separates **phrases**
+    - Line breaks are shown as arrow (&#x21B5;)
 
-Afterwards, move the recorded notes to the correct pitch.
+It is also possible to prepare the lyrics in an external text editor and just paste the result into the Lyrics Area.
 
-You might be able to find the correct pitch from sheet music on the internet, midi files, or by singing into the microphone.
+![img](images/song-editor/lyrics-area-edit-mode.png)
 
-# Play MIDI sound for note
+# MIDI
+
+## Play sound for note
 
 On the left hand side is a virtual piano keyboard, which can aid in finding the correct pitch for a note in the song. Click on the keys to play the corresponding MIDI sound for that pitch.
 
@@ -181,7 +235,7 @@ You can play the MIDI sound for a single note via `Ctrl+Left mouse button`. When
 
 MIDI sounds for notes can also be played along with the normal music audio. This feature can be enabled / disabled in the options. Thereby, only the notes are played that are assigned to a player. No MIDI sound is played for notes on temporary layers, such as imported MIDI files or recorded notes.
 
-# Import MIDI files
+## Import MIDI files
 
 You can import notes from a MIDI file (.mid file extension).
 
@@ -189,25 +243,21 @@ The imported notes are not added directly to the song. Instead, they are added t
 
 It might be easier to edit a MIDI file before importing it, for example to remove notes until only the voice track is left. There are various MIDI editors that can be used, including free and open-source software, such as [MidiEditor](https://www.midieditor.org/) ([GitHub](https://github.com/markusschwenk/midieditor/)).
 
-# Save the song txt file
+# Song properties and actions
 
-Click the button to save the song or hit `Ctrl+S`.
+## BPM
 
-A copy of the original song file is saved with a '.bak' extension if it does not exist yet. You can disable this behaviour in the song editor options.
-
-# Undo / redo
-
-You can undo / redo actions using the corresponding buttons.
-You can also undo / redo via `Ctrl+Z` / `Ctrl+Y`
-
-# Double BPM / Reduce BPM
-
+### Increase BPM
 There are buttons to double (and even triple) the BPM for the song txt file. This will make the grid more fine grained to position notes more accurately.
 
+### Reduce BPM
 In contrast to this, the button "recude BPM" will cancel the greatest common divisor of the note position. As a result, the grid will be less fine grained.
 For example, consider a song with only two notes. The first ranges from beat 0 to 5 and the second from beat 10 to 15. Then they could be written as ranging from beat 0 to 1 and from beat 2 to 3 instead (the greatest common divisor is 5).
 
-# Set GAP to current playback position
+### Apply new BPM
+This will set a new BPM value but preserve the position and length of notes in milliseconds.
+
+## GAP
 
 There is a button to set the GAP for the song txt file to the current playback position.
 
@@ -215,20 +265,47 @@ The GAP is the pause between the audio file start, and the start of the singing.
 
 This can be achieved by first clicking in the note area to move the playback position 3 seconds into the song. Afterwards, click the button that sets the GAP to the playback position.
 
-# Change the video offset (aka. VIDEOGAP)
+## Video Offset (aka. VIDEOGAP)
 
 An offset for the video playback can be defined to synchronize video and audio.
 You can change this offset by dragging horizontally inside the video area.
 
 In the UltraStar txt file format, the video offset is saved as #VIDEOGAP in seconds.
 
+## Add space between notes
+
+The "Add Space Between Notes" action will shorten notes that are directly adjacent to one another.
+Thereby, the minimum amount of space that is created between notes is given in beats.
+
+In a well made UltraStar song, the notes are not placed directly adjacent to one another because the player needs time to breathe.
+
+## Save
+
+Click the button to save the song txt file or hit `Ctrl+S`.
+
+A copy of the original song file is saved with a '.bak' extension if it does not exist yet. You can disable this behaviour in the song editor options.
+
+## Undo / redo
+
+You can undo / redo actions using the corresponding buttons.
+You can also undo / redo via `Ctrl+Z` / `Ctrl+Y`
+
 # Create a new song
 
-Copy the files of an existing song as basis for a new song. Replace the audio file, image and video as needed. Then open the txt file, set the #BPM tag and other tags (e.g. #TITLE and #ARTIST) for your song. There are tools to find the BPM for a song, for example [tap for BPM](http://www.all8.com/tools/bpm.htm).
+- Copy an existing song as basis for a new song.
+- Replace the audio file, image and video as needed.
+- Open the txt file, set the most important tags: #MP3 (also for non-mp3 files such as ogg), #BPM, #TITLE, #ARTIST
+    - There are tools to find the BPM for a song, for example [tap for BPM](http://www.all8.com/tools/bpm.htm).
+- Remove the notes from the txt file
+- Save it in UTF-8 encoding
+- Restart UltraStar Play. Then open this newly created, empty song in the editor and add some notes
 
-Remove the notes from the txt file and save it in UTF-8 encoding.
+# Troubleshooting
 
-Open this song in the editor and start adding notes.
+## Audio file format
+
+The editor works best when using audio files that are encoded as Ogg. If you have issues with MP3 files in the editor then convert the file to Ogg first and change the #MP3 tag in the song txt file accordingly (e.g. `#MP3:my-cool-song.ogg` instead 
+`#MP3:my-cool-song.mp3`).
 
 ----------------------------------------------------------------------------------------------------------------------
 # Shortcut summary
