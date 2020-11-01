@@ -1,4 +1,6 @@
-Internationalization has been prepared using '.properties' files, which are often used in Java projects.
+Internationalization has been prepared using '.properties' files, which are well known in Java projects.
+
+The files are located in `UltraStar Play/Assets/StreamingAssets/I18N`
 
 # Properties files
 
