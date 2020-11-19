@@ -52,8 +52,9 @@ To get the correct license request for the Unity installation of the docker imag
         - activate Windows Subsystem for Linux 2 (WSL)
         - install docker desktop and activate the WSL 2 backend
         - install and start an Ubuntu version from the Windows Store
+        - [see here](https://docs.microsoft.com/en-us/windows/wsl/tutorials/wsl-containers) for details
 - pull the docker image `docker pull gableroux/unity3d:2020.1.5f1`
-- Create the following file as `run_docker.sh` (if you only have a console, then you can use "nano" command line editor)
+- Create the following file as `run_docker.sh` (if you only have a console, then you can use "nano" command line editor `nano "run_docker.sh"`)
 
 ```
 UNITY_VERSION=2020.1.5f1
