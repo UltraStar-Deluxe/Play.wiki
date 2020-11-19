@@ -76,7 +76,7 @@ Note that UNITY_SERIAL is not relevant. The example value works fine.
 You should find output similar to the following:
 [screenshot]
 
-- copy the XML content of the request (without <?xml version="1.0" encoding="UTF-8"?>)
+- copy the XML content of the request (without `<?xml version="1.0" encoding="UTF-8"?>`)
 - save the request as `Unity_v2020.alf` (or similar for your version)
 
 Using this file, you can continue with the manual activation on https://license.unity3d.com/manual
