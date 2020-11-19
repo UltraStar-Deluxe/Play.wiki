@@ -32,14 +32,16 @@ Manual Unity license activation is done in two steps
         - if you get an error message: `Non-whitespace before first tag. Line: 0 Column: 1 Char: 㼼` then read the workaround from this thread: https://forum.unity.com/threads/i-cant-create-a-unity-license.1001648/
 
 The activated license must then be stored in TravisCI in the UNITY_LICENSE_CONTENT environment variable as base64 encoded text (without line breaks)
-    - using bash: `base64 -w 0 "./Unity_v2020.x.ulf"`
-    - or using Powershell:
+
+- using bash: `base64 -w 0 "./Unity_v2020.x.ulf"`
+- or using Powershell:
+
 ```
 $byteArray = [IO.File]::ReadAllBytes('Unity_v2020.x-uniinject-buildbot.ulf')
 [Convert]::ToBase64String($byteArray) > '.\Unity_v2020.x.ulf.base64'
 ```
 
-[before_script.sh](https://github.com/UltraStar-Deluxe/Play/blob/master/tools/travis/before_script.sh) will decode the base64 string and then save the activated license file to the correct location for the Unity installation in the docker build.
+During a build, [before_script.sh](https://github.com/UltraStar-Deluxe/Play/blob/master/tools/travis/before_script.sh) will decode the base64 string and then save the activated license file to the correct location for the Unity installation of the docker image.
 
 ### Get License Request 
 
