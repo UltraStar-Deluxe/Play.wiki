@@ -25,9 +25,9 @@ The Unity license is bound to a specific hardware configuration and Unity versio
 Thus, when changing the docker image for a new Unity version, then a new license has to be activated and stored in TravisCI (environment variable UNITY_LICENSE_CONTENT).
 
 Manual Unity license activation is done in two steps
-(1) get license request (.alf file)
+- get license request (.alf file)
     - this file contains the hardware configuration and so on for which Unity will create a license
-(1) get activated license response (.ulf file)
+- get activated license response (.ulf file)
     - https://license.unity3d.com/manual upload the .alf file
         - if you get an error message: `Non-whitespace before first tag. Line: 0 Column: 1 Char: 㼼` then read the workaround from this thread: https://forum.unity.com/threads/i-cant-create-a-unity-license.1001648/
 
