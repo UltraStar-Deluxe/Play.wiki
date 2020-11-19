@@ -74,7 +74,7 @@ Note that UNITY_SERIAL is not relevant. The example value works fine.
 - execute the following command from inside the running docker image `/opt/Unity/Editor/Unity -logFile /dev/stdout -batchmode -nographics -manualActivation -username "$UNITY_USERNAME" -password "$UNITY_PASSWORD"`
 
 You should find output similar to the following:
-[screenshot]
+![screenshot](images/license-request.png)
 
 - copy the XML content of the request (without `<?xml version="1.0" encoding="UTF-8"?>`)
 - save the request as `Unity_v2020.alf` (or similar for your version)
