@@ -7,7 +7,10 @@ The configration can be found in [.travis.yml](https://github.com/UltraStar-Delu
 For any event targeting the master branch, Travis will run the before_install steps, then the job task. For every build target, it will pull a docker container with installed Unity and try to build the Project.
 
 Unity build is based on https://github.com/Unity-CI/unity3d-ci-example and also uses the docker container template from that github organization.
-See here for available docker images: https://hub.docker.com/r/gableroux/unity3d/tags
+See here for available docker images:
+
+- https://hub.docker.com/r/unityci/editor/tags (newer)
+- https://hub.docker.com/r/gableroux/unity3d/tags (older)
 
 Unity license content is stored in the secrets area of TravisCI project configuration. Thereby, the content is encoded as base64 because Travis had issues with some of the characters of the original file.
 
