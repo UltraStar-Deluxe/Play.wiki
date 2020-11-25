@@ -41,6 +41,8 @@ buttonColor_pressed = $accentColor
 Some text editors can show colors directly next to the hex value, which makes editing colors easier.
 For example, Visual Studio Code has this feature.
 
+![edit-color-in-vs-code](images/vscode-color-editor.png)
+
 # Themeables
 The Themable Component and its subclasses are used to reference theme resources.
 
