@@ -25,6 +25,7 @@
 * [[Introduction to Unity|https://github.com/UltraStar-Deluxe/Play/wiki/First-Steps-With-the-Unity-Game-Engine]]
 * [[User Interface (UI)|https://github.com/UltraStar-Deluxe/Play/wiki/User-Interface-(UI)]]
 * [[Repository Folder Structure|https://github.com/UltraStar-Deluxe/Play/blob/master/CONTRIBUTING.md#repository-folder-structure]]
+* [[Logging (Serilog)|https://github.com/UltraStar-Deluxe/Play/wiki/Logging-(Serilog)]]
 * [[Translations|https://github.com/UltraStar-Deluxe/Play/wiki/Translations,-Internationalization-(I18N)]]
 * [[Theming]]
 * [[Code Walkthrough]]
