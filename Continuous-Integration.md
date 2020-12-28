@@ -66,7 +66,6 @@ docker run -it --rm \
 -e "UNITY_USERNAME=ultrastar.play.buildbot@gmail.com" \
 -e "UNITY_PASSWORD=THE_PASSWORD" \
 -e "UNITY_SERIAL=AN-EXAM-PLE-SERIA-LKEY-1234" \
--e "TEST_PLATFORM=linux" \
 -e "WORKDIR=/root/project" \
 -v "$(pwd):/root/project" \
 gableroux/unity3d:$UNITY_VERSION \
