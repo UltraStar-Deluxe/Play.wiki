@@ -41,7 +41,7 @@ The activated license must then be stored in TravisCI in the UNITY_LICENSE_CONTE
 - or using Powershell:
 
 ```
-$byteArray = [IO.File]::ReadAllBytes('Unity_v2020.x-uniinject-buildbot.ulf')
+$byteArray = [IO.File]::ReadAllBytes('Unity_v2020.x.ulf')
 [Convert]::ToBase64String($byteArray) > '.\Unity_v2020.x.ulf.base64'
 ```
 
