@@ -75,7 +75,7 @@ bash
 Note that UNITY_SERIAL is not relevant. The example value works fine.
 
 - execute the file to start the docker image `sh run_docker.sh`
-- execute the following command from inside the running docker image `/opt/Unity/Editor/Unity -logFile /dev/stdout -batchmode -nographics -manualActivation -username "$UNITY_USERNAME" -password "$UNITY_PASSWORD"`
+- execute the following command from inside the running docker image `/opt/unity/Editor/Unity -logFile /dev/stdout -batchmode -nographics -manualActivation -username "$UNITY_USERNAME" -password "$UNITY_PASSWORD"`
 
 You should find output similar to the following:
 ![screenshot](images/license-request.png)
