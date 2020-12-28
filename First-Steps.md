@@ -23,6 +23,8 @@ See the [releases](https://github.com/UltraStar-Deluxe/Play/releases) page to do
 * Tick the **Use for singing** checkbox of the recording device that you want to use.
     * These devices will be available during **song select**.
 
+For information how to use your smartphone as recording device see [here](https://github.com/UltraStar-Deluxe/Play/wiki/Audio-Configuration).
+
 ## Add songs
 
 **Download default song archive:**
