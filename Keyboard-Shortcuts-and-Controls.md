@@ -16,27 +16,25 @@ The following names the shortcuts and possible inputs for the normal game. The c
 
 # Song Select
 
-`Left / right arrow keys` : Select song
+`Left / right` : Select song
 
-`Enter` : Start song <br/>
-When the search is enabled, it will hide the search. <br/>
-When a Checkbox is selected (e.g. from a player) then it will toggle the Checkbox.
+`Up / down` : Select control
+
+`Enter` : Start song / use control
 
 `Tab` : Toggle selected players
 
-`Ctrl` : Toggle search
+`Ctrl+F` : Toggle search
 
-`Alt` : While held down, perform quick search by song title. <br/>
-While the `Alt` button is pressed, typing letters quickly on the keyboard will jump to the first song whose title starts with the typed letters. <br/>
-Example: Hold `Alt` and hit `s` followed by `u` followed by `n`. This will jump to the first song in the list that starts with "sun", such as "sunny day", "sunset" or "sunken eyes"
+`Ctrl+E` : Open song editor
 
-`E` : Open song editor
+`Type character` : Jumps to matching song
 
 # Sing Scene
 
 `P` or `Space` : Pause
 
-`E` : Open song editor
+`Ctrl+E` : Open song editor
 
 `Escape` : Exit the song
 
@@ -44,12 +42,6 @@ Example: Hold `Alt` and hit `s` followed by `u` followed by `n`. This will jump 
 
 `S` : Skip to next lyrics
 
-# Singing Results Scene
-
-`Any key` : continue to next scene
-
 # Highscore Scene (after singing results)
 
-`Left / right arrow keys` : See highscores of different difficulty
-
-`Enter` or `Escape` : Continue to next scene
+`Left / right` : See highscores of different difficulty
