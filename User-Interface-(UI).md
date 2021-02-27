@@ -13,15 +13,17 @@ The current user interface of UltraStar Play uses the [Unity UI system](https://
 
 In earlier versions of Unity the so called [Immediate Mode GUI (IMGUI)](https://docs.unity3d.com/Manual/GUIScriptingGuide.html) was the only officially supported UI system. IMGUI is a code-driven GUI system that is mainly intended as a tool for programmers. It should only be used for debugging purposes.
 
-### UIElements
+### UIToolkit
 
-A new UI system called [UIElements](https://docs.unity3d.com/2020.1/Documentation/Manual/UIElements.html) is developed by Unity at the moment. UIElements is not yet released for in-game UI (only for Editor UI). In [this blog post](https://forum.unity.com/threads/uielements-roadmap-update.784388/), they decided to postpone a preview release for in-game UIElements until Unity version 2020.1.
+A new UI system called [UIToolkit](https://docs.unity3d.com/2020.1/Documentation/Manual/UIElements.html) (formerly UIElements) is developed by Unity at the moment. UIToolkit should be released for in-game UI in 2021 or 2022.
 
-When UIElements is ready it will probably the way to go when creating in-game UI. UIElements implements a subset of CSS (notably flexbox layout from the yoga project). From the documentation:
+UIToolkit implements a subset of CSS (notably flexbox layout from the yoga project). From the documentation:
 
 > UIElements is still in active development. It is poised to become the recommended UI toolkit for both in-game and Unity Editor UI development. Until then, there are some features that are available in Unity UI and IMGUI that are not in UIElements.
 
-Thus for now the UI of UltraStar Play will be developed with uUI.
+Thus, at the moment most of the UI of UltraStar Play has been developed with uUI.
+
+However, the MainScene has already been implemented using a preview release of UIToolkit.
 
 # First steps with Unity UI
 <a name="unity-ui"></a>
