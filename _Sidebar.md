@@ -27,7 +27,7 @@
 * [[Repository Folder Structure|https://github.com/UltraStar-Deluxe/Play/blob/master/CONTRIBUTING.md#repository-folder-structure]]
 * [[Logging (Serilog)|https://github.com/UltraStar-Deluxe/Play/wiki/Logging-(Serilog)]]
 * [[Translations|https://github.com/UltraStar-Deluxe/Play/wiki/Translations,-Internationalization-(I18N)]]
-* [[Input System|https://github.com/UltraStar-Deluxe/Play/wiki/Input-System-(InputActions)]]
+* [[Input System (InputActions)|https://github.com/UltraStar-Deluxe/Play/wiki/Input-System-(InputActions)]]
 * [[Theming]]
 * [[Code Walkthrough]]
 * [[Coding Style|https://github.com/UltraStar-Deluxe/Play/blob/master/CONTRIBUTING.md#code-style]]
