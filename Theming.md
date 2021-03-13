@@ -1,10 +1,4 @@
-Creation of Themes has been prepared in the project for
-- Colors
-    - See ThemeableColor, ThemeableHue, ThemeableSelectable
-- Images
-    - See ThemeableImage
-- Audio
-    - See ThemeableAudio
+NOTE: Theming will change again once UltraStar Play migrates to the new [UIToolkit](https://docs.unity3d.com/2020.2/Documentation/Manual/UIElements.html).
 
 # Theme Hierarchy
 A theme can have a parent theme. This way, themes form a hierarchy.
@@ -27,7 +21,7 @@ Example: `myCoolColor = #ff00ff`
 
 ## Referencing Colors
 It has been implemented that Colors can reference other colors (also from parent themes).
-Use the dolar sign to reference another color name.
+Use the dollar sign to reference another color name.
 Example:
 ```
 mainColor = #ff00ff
