@@ -52,12 +52,19 @@ public class MyCoolScript : MonoBehaviour, INeedInjection
 
 ## Using translations in the UI
 
+- The I18NManager (one of the CommonSceneObjects) has a button in the Inspector to reload all translations in the current scene.
+- For debugging, the I18NManager has a checkbox in the Inspector to use a different langauge than the system language (this option is only respected when running the game inside the Unity Editor).
+
+### Legacy Unity UI (uUI)
 Using translations is demonstrated in the I18NDemoScene.
 - Add the I18NText script to a GameObject with a Text component and specify the key for the text that should be displayed.
 - If the string has parameters, then create a script that extends I18NText and overwrite `GetTranslationArguments`.
 - An I18NText has a button in the Inspector to reload its translation.
-- The I18NManager has a button in the Inspector to reload all translations of I18NText instances in the current scene.
-- For debugging, the I18NManager has a checkbox in the Inspector to use a different langauge than the system language (this option is only respected when running the game inside the Unity Editor).
+
+### UIToolkit
+- Implement the ITranslator interface.
+    - The I18NManager will call this method to update translations
+- For an example see MainSceneUiControl
 
 ## Contributing translations
 
