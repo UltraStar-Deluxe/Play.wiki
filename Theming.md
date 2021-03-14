@@ -1,4 +1,4 @@
-NOTE: Theming will change again once UltraStar Play migrates to the new [UIToolkit](https://docs.unity3d.com/2020.2/Documentation/Manual/UIElements.html).
+NOTE: Theming will change again once UltraStar Play migrates to the new [UIToolkit](https://docs.unity3d.com/2020.2/Documentation/Manual/UIElements.html) (see #231).
 
 # Theme Hierarchy
 A theme can have a parent theme. This way, themes form a hierarchy.
