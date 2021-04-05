@@ -1,7 +1,7 @@
 You can find the log in the following folder:
-- **Linux:**   ~/.config/unity3d/Karaoke/UltraStar Play/Logs
-- **macOS:**   ~/Library/Logs/Karaoke/UltraStar Play/Logs
-- **Windows:** C:\Users\username\AppData\LocalLow\Karaoke\UltraStar Play\Logs
+- **Linux:**   `~/.config/unity3d/Karaoke/UltraStar Play/Logs`
+- **macOS:**   `~/Libary/Application Support/Karaoke/UltraStar Play/Logs`
+- **Windows:** `C:\Users\username\AppData\LocalLow\Karaoke\UltraStar Play\Logs`
 
 UltraStar Play uses [Serilog](https://serilog.net/) as logging library.
 
