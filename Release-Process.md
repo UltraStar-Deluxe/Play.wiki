@@ -11,7 +11,7 @@
 - As "Tag version" use the Semantic Version preceded by a "v".
     - Example value: `v1.2.3`
     - Note that, when creating a release from master, a tag is created automatically when the release is published.
-- Choose something appropiate as release name:
+- Choose something appropriate as release name:
     - Example value: `UltraStar Play v1.2.3`
 - Check "This is a pre-release"
 - Add description
