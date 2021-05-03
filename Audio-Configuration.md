@@ -2,8 +2,14 @@
 
 You can use an Android or iOS device as microphone on your PC.
 
-## WO Mic
+## Companion App
+The [UltraStar Play Companion App](https://github.com/UltraStar-Deluxe/PlayCompanion/releases) connects automatically to the main game.
 
+* Connect to the same WLAN as the main game
+* Check the recording options of the main game. Your Companion App should be listed.
+* Start recording ;)
+
+## WO Mic
 [WO Mic](https://wolicheng.com/womic/) allows you to use an Android or iOS device as microphone in Windows, Linux and MacOS.
 Only one such connection is possible at a time.
 
@@ -22,13 +28,11 @@ For UltraStar Play, Bluetooth connection is sufficient.
     * A "Delay" around 300 ms has been found to work fine.
 
 ## EZ Mic
-
 [EZ Mic](https://www.ez-mic.com) is an alternative to WO Mic.
 
 Note however that EZ Mic does not provide unlimited usage in the free version.
 
 ## Audio Jack Connection
-
 Connecting the audio jack of the smartphone with the microphone input jack of the PC/Laptop is another option.
 
 This requires a male-male audio cable.
@@ -47,5 +51,4 @@ If your PC/Laptop does not have a microphone input jack, then a USB-adapter migh
 <img width="10%" src="https://images-na.ssl-images-amazon.com/images/I/61nVIv4OqIL._AC_SX450_.jpg"></img>
 
 ## Other alternatives
-
 See [wikiHow](https://www.wikihow.com/Use-Your-Phone-As-a-Mic) for further alternatives.
