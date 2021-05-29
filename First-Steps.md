@@ -34,7 +34,7 @@ For information how to use your smartphone as recording device see [here](https:
     * Click `Start Download` and wait for the download to finish.
     * Restart UltraStar Play
 
-**Add existing song folder:**
+**Or add an existing song folder:**
 
 * Go to `Settings > Game`
     * Add entries to your existing *song folders*.
