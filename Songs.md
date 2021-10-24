@@ -12,10 +12,11 @@ Archives that can be downloaded in-game (Settings > Game > Download):
 - https://42.usplay.net/ultrastar-songs-cc.tar (Creative Commons licensed songs)
 
 Other song repositories:
+- UltraStar Database: https://usdb.eu/
+- UltraStar-es (has also non-spanish songs): https://ultrastar-es.org/en/canciones
 - Index of all UltraStar songs available in several databases (as of 2017): https://usdb.hehoe.de/
 - Performous: http://performous.org/songs
 - USDB (txt files only): http://usdb.animux.de/
-- UltraStar-es (has also non-spanish songs): https://ultrastar-es.org/en/canciones
 - UltraStar Altervista (italian): http://ultrastar.altervista.org/
 
 Performous comes with a tool that can be used for extracting your SingStar DVDs: [SingStar ripper](https://github.com/performous/performous/wiki/SingStar-ripper)
