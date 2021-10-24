@@ -1,7 +1,5 @@
 # Getting Started
-* Download & Install
-  * [[Binaries|https://github.com/UltraStar-Deluxe/Play/releases]]
-  * [[From Source|Compiling the game]]
+* [[Download & Install|https://github.com/UltraStar-Deluxe/Play/wiki/Download-and-Install]]
 * [[First Steps|https://github.com/UltraStar-Deluxe/Play/wiki/First-Steps]]
 * [[Songs]]
 * [[Controls and Shortcuts|https://github.com/UltraStar-Deluxe/Play/wiki/Keyboard-Shortcuts-and-Controls]]
