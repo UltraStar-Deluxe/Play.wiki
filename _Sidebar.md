@@ -1,5 +1,5 @@
 # Getting Started
-* [[Download & Install|https://github.com/UltraStar-Deluxe/Play/wiki/Download-and-Install]]
+* [[Download and Install|https://github.com/UltraStar-Deluxe/Play/wiki/Download-and-Install]]
 * [[First Steps|https://github.com/UltraStar-Deluxe/Play/wiki/First-Steps]]
 * [[Songs]]
 * [[Controls and Shortcuts|https://github.com/UltraStar-Deluxe/Play/wiki/Keyboard-Shortcuts-and-Controls]]
