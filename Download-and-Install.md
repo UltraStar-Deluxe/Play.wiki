@@ -1,4 +1,4 @@
-# Download and Install
+# Download and Install UltraStar Play
 Download the latest version for your operating system from [here](https://github.com/UltraStar-Deluxe/Play/releases/latest).
 
 ### Installation - Windows
