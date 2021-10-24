@@ -1,4 +1,4 @@
-# Download and Install Binary Release
+# Download and Install
 Download the latest version for your operating system from [here](https://github.com/UltraStar-Deluxe/Play/releases/latest).
 
 ### Installation - Windows
