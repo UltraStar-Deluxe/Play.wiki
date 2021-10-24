@@ -1,6 +1,8 @@
 ## Download UltraStar Play
 
-See the [releases](https://github.com/UltraStar-Deluxe/Play/releases) page to download UltraStar Play.
+Download the latest release from [here](https://github.com/UltraStar-Deluxe/Play/wiki/Download-and-Install).
+
+See the wiki for detailed [installation instructions](https://github.com/UltraStar-Deluxe/Play/wiki/Download-and-Install).
 
 ## Add player profiles
 
