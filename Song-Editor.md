@@ -42,7 +42,8 @@ UltraStar Play comes with an integrated editor for song files. UltraStar songs a
 
 # Open the editor
 
-You can open the editor from the Song Select Scene and from the Sing Scene by pressing `E` on your keyboard.
+You can open the editor from the Song Select Scene and from the Sing Scene by pressing `Ctrl+E` on your keyboard.
+As alternative, you can use the right click context menu (long press on mobile) to open the song editor.
 
 # Editor overview
 
