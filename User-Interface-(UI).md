@@ -5,6 +5,8 @@ If you are new to Unity, you might want to start with an [introduction to Unity]
 
 There are different [UI toolkits](https://docs.unity3d.com/Manual/UIToolkits.html) in Unity, namely `Unity UI`, `IMGUI` and `UIElements`.
 
+**NOTE: UltraStar Play is currently migrating from uUI to UIToolkit (#231)**
+
 ### Unity UI (uUI)
 
 The current user interface of UltraStar Play uses the [Unity UI system](https://docs.unity3d.com/Manual/UISystem.html) (aka. uUI) that has been introduced with Unity 4.6 ([see below](#unity-ui)).
@@ -23,10 +25,12 @@ UIToolkit implements a subset of CSS (notably flexbox layout from the yoga proje
 
 Thus, at the moment most of the UI of UltraStar Play has been developed with uUI.
 
-However, the MainScene has already been implemented using a preview release of UIToolkit.
+**NOTE: UltraStar Play is currently migrating from old Unity UI to UIToolkit (#231)**
 
 # First steps with Unity UI
 <a name="unity-ui"></a>
+
+**NOTE: UltraStar Play is currently migrating from old Unity UI to UIToolkit (#231)**
 
 If you are new to the Unity UI then you should first read some intoductory tutorials and documentation:
 - https://noobtuts.com/unity/ui
