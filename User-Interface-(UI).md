@@ -1,7 +1,7 @@
 This guide has been written for people who want to contribute to UltraStar Play. A basic understanding of the Unity Editor is assumed.
 If you are new to Unity, you might want to start with an [introduction to Unity](https://github.com/UltraStar-Deluxe/Play/wiki/First-Steps-With-the-Unity-Game-Engine).
 
-# UI Toolkits: Unity UI, IMGUI, UIElements
+# UI Systems: Unity UI, IMGUI, UIToolkit
 
 There are different [UI systems](https://docs.unity3d.com/Manual/UIToolkits.html) in Unity, namely component based `Unity UI`, `IMGUI`, and the new `UIToolkit` (formerly called `UIElements`).
 
