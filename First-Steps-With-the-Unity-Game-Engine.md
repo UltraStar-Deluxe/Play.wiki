@@ -2,7 +2,7 @@ UltraStar Play is built on top of the Unity3D platform. If you want to contribut
 
 - Official Unity manual: https://docs.unity3d.com/Manual/UnityOverview.html
     - start with [installing Unity](https://docs.unity3d.com/Manual/GettingStartedInstallingHub.html) and [the main windows in the Unity Editor](https://docs.unity3d.com/Manual/UsingTheEditor.html)
-    - afterwards, continue with [Scenes](https://docs.unity3d.com/Manual/CreatingScenes.html), [GameObjects](https://docs.unity3d.com/Manual/GameObjects.html), [Transforms](https://docs.unity3d.com/Manual/Transforms.html) (note that the current UI is using a special [RectTransform](https://docs.unity3d.com/Manual/class-RectTransform.html)), [Prefabs](https://docs.unity3d.com/Manual/Prefabs.html)
+    - afterwards, continue with [Scenes](https://docs.unity3d.com/Manual/CreatingScenes.html), [GameObjects](https://docs.unity3d.com/Manual/GameObjects.html), [Prefabs](https://docs.unity3d.com/Manual/Prefabs.html)
 
 - Tutorial: [Introduction to Unity](https://www.raywenderlich.com/7514-introduction-to-unity-getting-started-part-1-2) from raywenderlich.com
     - content: download and install Unity, most important windows, GameObjects and their Components and how to manipulate them in the Unity Editor
