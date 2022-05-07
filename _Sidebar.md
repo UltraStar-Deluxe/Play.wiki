@@ -30,7 +30,6 @@
 * [[Code Walkthrough]]
 * [[Coding Style|https://github.com/UltraStar-Deluxe/Play/blob/master/CONTRIBUTING.md#code-style]]
 * [[Debugging|https://code.visualstudio.com/docs/other/unity]]
-* [[Development Model|https://github.com/UltraStar-Deluxe/Play/blob/master/CONTRIBUTING.md#contributing]]
 * [[Dependency Injection / UniInject|https://github.com/UltraStar-Deluxe/Play/wiki/Dependency-Injection-and-UniInject]]
 * [[Continuous Integration]]
 * [[Release Process]]
