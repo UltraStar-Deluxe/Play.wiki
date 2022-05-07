@@ -15,7 +15,6 @@ Unzip the archive and start the `UltraStar Play` executable — no further insta
         chmod +x UltraStar\ Play.app && chmod +x UltraStar\ Play.app/Contents/MacOS/UltraStar\ Play
         xattr -dr com.apple.quarantine UltraStar\ Play.app
         ```
-      
 
 ### Installation - Android
 Download the apk file. Then open the apk file from your browser app or file system app to install it.
@@ -28,12 +27,12 @@ Download the apk file. Then open the apk file from your browser app or file syst
 Follow these steps to compile and run the Unity project from source code:
 
 ### Install Unity
-- Install Unity 2021.1.1f1
-    - select to also install an IDE (Visual Studio Code or Visual Studio)
+- Install Unity. The required version can be found [here](https://github.com/UltraStar-Deluxe/Play/blob/master/UltraStar%20Play/ProjectSettings/ProjectVersion.txt).
+    - Select an IDE (e.g. Visual Studio Code or Visual Studio)
 
 ### Clone the Git Repository
 - Install Git
-    - On Windows, we recommend [GitForWindows](https://gitforwindows.org/)
+    - On Windows, [GitForWindows](https://gitforwindows.org/) is recommended
     - You may also want to install a Git client, for example [Github Desktop](https://desktop.github.com/)
 - Clone the UltraStar Play [Git repository](https://github.com/UltraStar-Deluxe/Play): `git clone https://github.com/UltraStar-Deluxe/Play.git`
 
