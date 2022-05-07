@@ -15,8 +15,7 @@
     - Example value: `UltraStar Play v1.2.3`
 - Check "This is a pre-release"
 - Add description
-- Add the build artifacts for the different platforms of the last successful Travis build
-    - Download link for the build artifact can be found at the end of each successful build log on Travis
+- Add the build artifacts for the different platforms of the last successful build
     - Make sure that the file name includes the platform, e.g., `UltraStarPlay-v1.2.3-Android.apk`
 
 Afterwards, make a release party 😀 🎤 🎉 
