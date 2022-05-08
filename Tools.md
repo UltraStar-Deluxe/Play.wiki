@@ -30,6 +30,12 @@ Composer is a song editor for creating (and converting) notes for music games in
 
 [Project website](https://performous.org/composer)
 
+## SingStar Ripper
+
+This is a tool to extract the songs of a SingStar DVD.
+
+[Available on GitHub](https://github.com/performous/performous/wiki/SingStar-ripper)
+
 ## Other tools
 ### Spleeter
 Python library based on Tensorflow to split a mixed audio file into vocal track, drum track, bass track and other track.
