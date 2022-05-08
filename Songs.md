@@ -1,17 +1,33 @@
 # Adding songs
 
-- Copy files manually to one of your configured song folders
+Copy files manually to one of your configured song folders
 
 or 
 
-- Use the in-game download feature to let UltraStar Play download and unpack a `tar` archive
+Use the in-game download feature to let UltraStar Play download and unpack a ZIP or TAR file.
 
 # Finding Songs
 
-Archives that can be downloaded in-game (Settings > Game > Download):
-- https://42.usplay.net/ultrastar-songs-cc.tar (Creative Commons licensed songs)
+### Downloading Archives
+ZIP and TAR files can be downloaded in-game. These are extracted automatically after download.
 
-Other song repositories:
+In particular a GitHub repository with songs can be downloaded as ZIP file.
+
+Example archives that can be downloaded in-game:
+- https://github.com/UltraStar-Deluxe/songs-stream/archive/refs/heads/main.zip
+    - GitHub repository with few Creative Commons licensed songs.
+    - This archive does not contain media files. Instead, the songs link to media files of the [UltraStar-Deluxe/songs](https://github.com/UltraStar-Deluxe/songs) repository for streaming. As a result, this archive has a small initial download size.
+- https://github.com/UltraStar-Deluxe/songs/archive/refs/heads/main.zip
+    - GitHub repository with several Creative Commons licensed songs.
+    - This archive includes all media files.
+- https://42.usplay.net/ultrastar-songs-cc.tar
+    - Copy of the [UltraStar-Deluxe/songs](https://github.com/UltraStar-Deluxe/songs) archive (see above) but as a TAR file.
+
+### Song Websites
+There are several third party websites that offer UltraStar song downloads.
+
+Please bear in mind that any song, video, lyrics, music score, etc. may be copyright protected in your country.
+
 - UltraStar Database: https://usdb.eu/
 - UltraStar-es (has also non-spanish songs): https://ultrastar-es.org/en/canciones
 - Index of all UltraStar songs available in several databases (as of 2017): https://usdb.hehoe.de/
@@ -19,16 +35,17 @@ Other song repositories:
 - USDB (txt files only): http://usdb.animux.de/
 - UltraStar Altervista (italian): http://ultrastar.altervista.org/
 
-Performous comes with a tool that can be used for extracting your SingStar DVDs: [SingStar ripper](https://github.com/performous/performous/wiki/SingStar-ripper)
-
 # Creating Songs
 UltraStar Play has an [integrated song editor](https://github.com/UltraStar-Deluxe/Play/wiki/Song-Editor).
 
-There are also various other tools, for example:
+There are also various other tools to create or convert songs, for example:
 - [UltraStar Creator](https://sourceforge.net/projects/usc/)
 - [Performous Composer](http://performous.org/composer)
 - [Yass](https://yass-along.com/)
 - [UltraTools](https://sourceforge.net/projects/ultratools/)
+- [SingStar ripper](https://github.com/performous/performous/wiki/SingStar-ripper)
+
+For details see the wiki page about [tools](https://github.com/UltraStar-Deluxe/Play/wiki/Tools).
 
 # Supported Song Formats
 UltraStar Play at the moment supports songs in **UltraStar txt** format only. This is a simple song format and there are thousands of already created songs.
