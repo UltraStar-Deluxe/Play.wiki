@@ -6,6 +6,7 @@ You need
 * Unity (currently 2021.2.0f1)
 * XCode (13.4)
 * Apple Developer account (using your Apple ID)
+* iPhone (connected to your Mac)
 
 1. Open Unity Hub and add "Play" ("Play Companion") to your projects via "Open" -> "Add project from disk".
 <img width="1021" alt="image" src="https://user-images.githubusercontent.com/1497707/169321147-74744224-ac71-4844-8205-465e4f566bf9.png">
