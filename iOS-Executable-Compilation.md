@@ -22,6 +22,6 @@ You need
 
 5. Once Unity is done creating the XCode project (this will again take quite a while), it will automatically be opened in XCode for a final compilation. The automatic compilation in XCode will most likely fail, because some settings have to be changed.
 
-6. In the upper left corner, select the project navigator (blue folder), below it select "Unity-iPhone", then select "Targets" -> "Unity iPhone" and then in the tab "Signing & Capabilities", enable "Automatically manage signing" (confirm), delete "In-App purchase" by clicking on the recycle bin and select your Developer profile as the Developer Team:
+6. In the upper left corner, select the project navigator (blue folder), below it select "Unity-iPhone", then select "Targets" -> "Unity iPhone" and then in the tab "Signing & Capabilities", enable "Automatically manage signing" (confirm), delete "In-App purchase" by clicking on the recycle bin and select your Developer profile as Team:
 ![image](https://user-images.githubusercontent.com/1497707/169327774-40ce5097-fa28-4adb-91a3-3ae2b2943511.png)
 
