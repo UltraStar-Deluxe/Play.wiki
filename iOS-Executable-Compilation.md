@@ -3,10 +3,15 @@ Building an executable for iOS devices (iPhone, iPad, etc.) requires further com
 The following explains the required steps to create an app file for iOS (not to be confused with the app file of macOS or tvOS).
 
 You need
-* Unity
-* XCode
-* Apple Developer account
+* Unity (currently 2021.2.0f1)
+* XCode (13.4)
+* Apple Developer account (using your Apple ID)
 
 1. Open Unity Hub and add "Play" ("Play Companion") to your projects via "Open" -> "Add project from disk".
 <img width="1021" alt="image" src="https://user-images.githubusercontent.com/1497707/169321147-74744224-ac71-4844-8205-465e4f566bf9.png">
 
+2. Open "Play" ("Play Companion") by selecting it from the list of projects
+<img width="738" alt="image" src="https://user-images.githubusercontent.com/1497707/169322104-23d735dd-048d-4908-9779-8e97b0097a0f.png">
+
+3. Once Unity has finished loading the project, goto File -> Build Settings..., select iOS under Platforms and click on Switch Platform
+<img width="639" alt="image" src="https://user-images.githubusercontent.com/1497707/169323228-4c92ead4-bacb-4741-afc9-3950383c5180.png">
