@@ -19,4 +19,8 @@ You need
 4. Once Unity has finished switching the platform (compiling C# Scripts takes quite a while), click on "Build and Run" and select/create a new build directory for the iOS build, e.g. "iOS".
 <img width="796" alt="image" src="https://user-images.githubusercontent.com/1497707/169324308-f1335e78-9211-49de-95ad-7c8611cb7576.png">
 
-5. Once Unity is done creating the XCode project (this will again take quite a while), it will automatically be opened in XCode for a final compilation.
+5. Once Unity is done creating the XCode project (this will again take quite a while), it will automatically be opened in XCode for a final compilation. The automatic compilation in XCode will most likely fail, because some settings have to be changed.
+
+6. In the upper left corner, select the project navigator (blue folder), below it select "Unity-iPhone", then select "Targets" -> "Unity iPhone" and then in the tab "Signing & Capabilities", enable "Automatically manage signing" (confirm), delete "In-App purchase" by clicking on the recycle bin and select your Developer profile as the Developer Team:
+![image](https://user-images.githubusercontent.com/1497707/169327774-40ce5097-fa28-4adb-91a3-3ae2b2943511.png)
+
