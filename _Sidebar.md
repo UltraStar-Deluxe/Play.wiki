@@ -27,6 +27,7 @@
 * [[Input System (InputActions)|https://github.com/UltraStar-Deluxe/Play/wiki/Input-System-(InputActions)]]
 * [[Theming]]
 * [[Code Walkthrough]]
+* [[iOS Executable Compilation|https://github.com/UltraStar-Deluxe/Play/wiki/iOS-Executable-Compilation]]
 * [[Debugging|https://code.visualstudio.com/docs/other/unity]]
 * [[Dependency Injection / UniInject|https://github.com/UltraStar-Deluxe/Play/wiki/Dependency-Injection-and-UniInject]]
 * [[Continuous Integration]]
