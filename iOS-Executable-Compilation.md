@@ -13,10 +13,10 @@ You need
 2. Open "Play" ("Play Companion") by selecting it from the list of projects
 <img width="738" alt="image" src="https://user-images.githubusercontent.com/1497707/169322104-23d735dd-048d-4908-9779-8e97b0097a0f.png">
 
-3. Once Unity has finished loading the project, goto "File" -> "Build Settings...", select "iOS" under "Platforms" and click on "Switch Platform"
+3. Once Unity has finished loading the project (this may take a while), goto "File" -> "Build Settings...", select "iOS" under "Platforms" and click on "Switch Platform"
 <img width="639" alt="image" src="https://user-images.githubusercontent.com/1497707/169323228-4c92ead4-bacb-4741-afc9-3950383c5180.png">
 
 4. Once Unity has finished switching the platform (compiling C# Scripts takes quite a while), click on "Build and Run" and select/create a new build directory for the iOS build, e.g. "iOS".
 <img width="796" alt="image" src="https://user-images.githubusercontent.com/1497707/169324308-f1335e78-9211-49de-95ad-7c8611cb7576.png">
 
-5. Once Unity is done creating the XCode project, it will automatically be opened in XCode for a final compilation.
+5. Once Unity is done creating the XCode project (this will again take quite a while), it will automatically be opened in XCode for a final compilation.
