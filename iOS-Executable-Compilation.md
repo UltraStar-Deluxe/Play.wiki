@@ -25,7 +25,7 @@ You need
 6. In the upper left corner, select the project navigator (blue folder), below it select "Unity-iPhone", then select "Targets" -> "Unity iPhone" and then in the tab "Signing & Capabilities", enable "Automatically manage signing" (confirm), delete "In-App purchase" by clicking on the recycle bin and select your Developer profile as Team:
 ![image](https://user-images.githubusercontent.com/1497707/169327774-40ce5097-fa28-4adb-91a3-3ae2b2943511.png)
 
-7. From the menu, select "Product" -> "Build" to trigger a new build. Again, this will take quite a while.
+7. From the menu, select "Product" -> "Build" to trigger a new build. Again, this will take quite a while. If this builds without errors, hit the "Play" Button to transfer and start the app on your iPhone.
 
-8. On your iPhone, goto "Settings" ("Einstellungen") -> "General" ("Allgemein") -> "VPN and device management?" (VPN und Geräteverwaltung), you should see your developer app. Click on it and trust yourself as a developer.
+8. In case the previous step fails: On your iPhone, goto "Settings" ("Einstellungen") -> "General" ("Allgemein") -> "VPN and device management?" (VPN und Geräteverwaltung), you should see your developer app. Click on it and trust yourself as a developer.
 ![IMG_0001](https://user-images.githubusercontent.com/1497707/169337917-77adba48-2750-45a5-96d1-6b419cbf43f5.PNG)
