@@ -28,4 +28,5 @@ You need
 7. From the menu, select "Product" -> "Build" to trigger a new build. Again, this will take quite a while. If this builds without errors, hit the "Play" Button to transfer and start the app on your iPhone.
 
 8. In case the previous step fails: On your iPhone, goto "Settings" ("Einstellungen") -> "General" ("Allgemein") -> "VPN and device management?" (VPN und Geräteverwaltung), you should see your developer app. Click on it and trust yourself as a developer.
+
 ![IMG_0001](https://user-images.githubusercontent.com/1497707/169337917-77adba48-2750-45a5-96d1-6b419cbf43f5.PNG)
