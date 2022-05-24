@@ -41,8 +41,9 @@ Please bear in mind that any song, video, lyrics, music score, etc. may be copyr
 - Performous: http://performous.org/songs
 - USDB (txt files only): http://usdb.animux.de/
 - UltraStar Altervista (italian): http://ultrastar.altervista.org/
+- My Little Karaoke: https://mylittlekaraoke.com
+    - Includes a large collection of songs from the My Little Pony series, as well as many community created songs. The songs must be downloaded using an installer for an UltraStar Deluxe distribution. However, most songs are compatible with UltraStar Play as well.
 
-### Song Websites
 # Creating Songs
 UltraStar Play has an [integrated song editor](https://github.com/UltraStar-Deluxe/Play/wiki/Song-Editor).
 
