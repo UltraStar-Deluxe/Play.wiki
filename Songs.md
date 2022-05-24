@@ -11,7 +11,7 @@ Use the in-game download feature to let UltraStar Play download and unpack a ZIP
 ### Downloading Archives
 ZIP and TAR files can be downloaded in-game. These are extracted automatically after download.
 
-In particular a GitHub repository with songs can be downloaded as ZIP file.
+In particular, any GitHub repository with songs can be downloaded as ZIP file.
 
 Example archives that can be downloaded in-game:
 - https://github.com/UltraStar-Deluxe/songs-stream/archive/refs/heads/main.zip
@@ -22,6 +22,13 @@ Example archives that can be downloaded in-game:
     - This archive includes all media files.
 - https://42.usplay.net/ultrastar-songs-cc.tar
     - Copy of the [UltraStar-Deluxe/songs](https://github.com/UltraStar-Deluxe/songs) archive (see above) but as a TAR file.
+
+### GitHub Repositories with UltraStar Songs (txt files only)
+The following repositories do not include audio or video files. They contain only the UltraStar txt file with notes and lyrics.
+
+- [razzertronic/usdx-songs](https://github.com/razzertronic/usdx-songs)
+- [derco0n/UltrastarSongs](https://github.com/derco0n/UltrastarSongs)
+- [Vasil-Pahomov/UltraStarSongs](https://github.com/Vasil-Pahomov/UltraStarSongs)
 
 ### Song Websites
 There are several third party websites that offer UltraStar song downloads.
@@ -35,6 +42,7 @@ Please bear in mind that any song, video, lyrics, music score, etc. may be copyr
 - USDB (txt files only): http://usdb.animux.de/
 - UltraStar Altervista (italian): http://ultrastar.altervista.org/
 
+### Song Websites
 # Creating Songs
 UltraStar Play has an [integrated song editor](https://github.com/UltraStar-Deluxe/Play/wiki/Song-Editor).
 
@@ -59,7 +67,7 @@ Best results are achieved using **ogg** for audio and **mp4** (h264) for video.
 
 For details and other supported formats that might work on your system see [here](https://github.com/UltraStar-Deluxe/Play/wiki/Converting-Song-Media-Files).
 
-## Limitations
+## Limitations / Known Issues
 
 UltraStar Play at the moment does not support
 
