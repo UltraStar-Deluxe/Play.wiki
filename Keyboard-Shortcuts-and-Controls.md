@@ -1,4 +1,8 @@
-The following names the shortcuts and possible inputs for the normal game. The controls of the integrated song editor can be found [here](https://github.com/UltraStar-Deluxe/Play/wiki/Song-Editor).
+The following is a non-exhaustive list of shortcuts and available inputs for the main game.
+
+Note however that UltraStar Play supports gamepad and touch input as well as input from keyboard and mouse.
+
+Please find the controls of the integrated song editor [here](https://github.com/UltraStar-Deluxe/Play/wiki/Song-Editor).
 
 # Global
 

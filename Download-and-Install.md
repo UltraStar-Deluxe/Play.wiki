@@ -45,3 +45,8 @@ Follow these steps to compile and run the Unity project from source code:
 ### Build and Run
 - Open the `UltraStar Play` folder of the cloned repository from the previously installed Unity Editor
 - Open the menu "File" and select Build&Run
+
+### System Requirements
+- Windows 7 SP1+, macOS 10.13+, Ubuntu 18.04+, Android 4.4 (API 19)+, iOS 12+
+    - For more details, see the [Unity documentation](https://docs.unity3d.com/Manual/system-requirements.html#player)
+- Speakers and microphones (e.g. headset, USB mic, UltraStar Play Companion App, [WO Mic](https://wolicheng.com/womic), etc.)

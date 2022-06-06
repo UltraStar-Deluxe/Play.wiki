@@ -1,15 +1,21 @@
 Internationalization has been prepared using '.properties' files, which are well known in Java projects.
 
-The files are located in `UltraStar Play/Assets/StreamingAssets/I18N`
+The files are located in `UltraStar Play/Packages/playshared/Runtime/Resources/Translations`
+
+Note that the main game and Companion App use the same files.
 
 # Properties files
-
 Properties files contain key-value pairs (e.g. `mainScene_button_hello = Hello world!`)
 
 Properties files are named by convention without additional suffix for the default properties file (typically with English translation).
 For other languages, a suffix with a [two letter country code](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) is added to the file name. For example, there is `messages.properties` for the (default) English texts and `messages_de.properties` for the German texts.
 
 If a translation for a key is missing or there is no properties file for the current language, then the default from the properties file without two letter language code suffix is used. Thus, the fallback will be the English text.
+
+## Add a language
+Add a properties file with the translations. Name the file using the corresponding two letter country code as suffix.
+
+The game will load the new file after restart such that the new language will be available.
 
 ## Using translations from code
 

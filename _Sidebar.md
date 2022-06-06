@@ -1,35 +1,30 @@
 # Getting Started
-* [[Download and Install|https://github.com/UltraStar-Deluxe/Play/wiki/Download-and-Install]]
-* [[First Steps|https://github.com/UltraStar-Deluxe/Play/wiki/First-Steps]]
-* [[Songs]]
-* [[Controls and Shortcuts|https://github.com/UltraStar-Deluxe/Play/wiki/Keyboard-Shortcuts-and-Controls]]
-* [[Song Editor]]
-* [[Tools]]
+* [First Steps](https://github.com/UltraStar-Deluxe/Play/wiki/First-Steps)
+* [Download and Install](https://github.com/UltraStar-Deluxe/Play/wiki/Download-and-Install)
+* [Songs](https://github.com/UltraStar-Deluxe/Play/wiki/Songs)
+* [Controls and Shortcuts](https://github.com/UltraStar-Deluxe/Play/wiki/Keyboard-Shortcuts-and-Controls)
+* [Tools](https://github.com/UltraStar-Deluxe/Play/wiki/Tools)
 
-# Documentation
-* [[Command Line Parameters|https://github.com/UltraStar-Deluxe/Play/wiki/Command-Line-Parameters]]
-* [[Converting Song Media Files]]
-* [[Ultrastar .txt Tags|https://github.com/performous/performous/wiki/Ultrastar-.txt-Tags]]
-* [[Audio Configuration]]
-* [[Audio Equipment Guide]]
-* [[Graphics Configurations]]
-* [[Player Configuration]]
-* [[Microphone Pass-through]]
-* [[Classic Karaoke]]
-* [[Troubleshooting]]
+# User Documentation
+* [Audio Configuration](https://github.com/UltraStar-Deluxe/Play/wiki/Audio-Configuration)
+* [Command Line Parameters](https://github.com/UltraStar-Deluxe/Play/wiki/Command-Line-Parameters)
+* [Converting Media Files](https://github.com/UltraStar-Deluxe/Play/wiki/Converting-Media-Files)
+* [Song Editor](https://github.com/UltraStar-Deluxe/Play/wiki/Song-Editor)
+* [Ultrastar txt File Format](https://github.com/UltraStar-Deluxe/Play/wiki/UltraStar-txt-File-Format)
 
 # Development
-* [[Contributing Guide|https://github.com/UltraStar-Deluxe/Play/blob/master/CONTRIBUTING.md]]
-* [[Introduction to Unity|https://github.com/UltraStar-Deluxe/Play/wiki/First-Steps-With-the-Unity-Game-Engine]]
-* [[User Interface (UI)|https://github.com/UltraStar-Deluxe/Play/wiki/User-Interface-(UI)]]
-* [[Logging (Serilog)|https://github.com/UltraStar-Deluxe/Play/wiki/Logging-(Serilog)]]
-* [[Translations|https://github.com/UltraStar-Deluxe/Play/wiki/Translations,-Internationalization-(I18N)]]
-* [[Input System (InputActions)|https://github.com/UltraStar-Deluxe/Play/wiki/Input-System-(InputActions)]]
-* [[Theming]]
-* [[Code Walkthrough]]
-* [[iOS Executable Compilation|https://github.com/UltraStar-Deluxe/Play/wiki/iOS-Executable-Compilation]]
-* [[Debugging|https://code.visualstudio.com/docs/other/unity]]
-* [[Dependency Injection / UniInject|https://github.com/UltraStar-Deluxe/Play/wiki/Dependency-Injection-and-UniInject]]
-* [[Continuous Integration]]
-* [[Release Process]]
-* [[GitHub Guide|https://guides.github.com/introduction/git-handbook/]]
+* [Contribution Guide](https://github.com/UltraStar-Deluxe/Play/blob/master/CONTRIBUTING.md)
+* [Introduction to Unity](https://github.com/UltraStar-Deluxe/Play/wiki/First-Steps-With-the-Unity-Game-Engine)
+* [Folder Structure](https://github.com/UltraStar-Deluxe/Play/wiki/Folder-Structure)
+* [Code Style](https://github.com/UltraStar-Deluxe/Play/wiki/Code-Style)
+* [Translations](https://github.com/UltraStar-Deluxe/Play/wiki/Translations,-Internationalization-(I18N))
+* [Implementation Specifics](https://github.com/UltraStar-Deluxe/Play/wiki/Implementation-Specifics)
+* [User Interface (UI)](https://github.com/UltraStar-Deluxe/Play/wiki/User-Interface-(UI))
+* [Logging (Serilog)](https://github.com/UltraStar-Deluxe/Play/wiki/Logging-(Serilog))
+* [Debugging](https://code.visualstudio.com/docs/other/unity)
+* [Input System (InputActions)](https://github.com/UltraStar-Deluxe/Play/wiki/Input-System-(InputActions))
+* [Theming](https://github.com/UltraStar-Deluxe/Play/wiki/Theming)
+* [Dependency Injection (UniInject)](https://github.com/UltraStar-Deluxe/Play/wiki/Dependency-Injection-and-UniInject)
+* [Continuous Integration](https://github.com/UltraStar-Deluxe/Play/wiki/Continuous-Integration)
+* [Release Process](https://github.com/UltraStar-Deluxe/Play/wiki/Release-Process)
+* [iOS Executable Compilation](https://github.com/UltraStar-Deluxe/Play/wiki/iOS-Executable-Compilation)
