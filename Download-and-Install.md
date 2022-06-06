@@ -23,11 +23,12 @@ Download the apk file. Then open the apk file from your browser app or file syst
     - (b) install software from your current app (typically your browser app or file system app)
     - Note that these steps are needed because the pre-release apk is not yet available as a trusted app verified by the Google Play Store
 
-# Download and Install from Source Code
+# Download and Build from Source Code
 Follow these steps to compile and run the Unity project from source code:
 
 ### Install Unity
-- Install Unity. The required version can be found [here](https://github.com/UltraStar-Deluxe/Play/blob/master/UltraStar%20Play/ProjectSettings/ProjectVersion.txt).
+- Install Unity.
+    - The required version can be found [here](https://github.com/UltraStar-Deluxe/Play/blob/master/UltraStar%20Play/ProjectSettings/ProjectVersion.txt).
     - Select an IDE (e.g. Visual Studio Code or Visual Studio)
 
 ### Clone the Git Repository
@@ -37,14 +38,16 @@ Follow these steps to compile and run the Unity project from source code:
 - Clone the UltraStar Play [Git repository](https://github.com/UltraStar-Deluxe/Play): `git clone https://github.com/UltraStar-Deluxe/Play.git`
 
 ### Download Dependencies
-- Run the `tools/download-dependencies/download-dependencies.sh` shell script
-    - If you are on Windows, you can run this script from `git-bash` or a similar Unix shell emulation (e.g. Cygwin, Cmder, ...). Call the script as `sh download-dependencies.sh`
+- Run the `tools/setup.sh` shell script
+    - Run the script from the `tools` folder. The script uses relative paths, which are messed up when run from another folder.
+    - Call the script as `sh setup.sh`.
+    - If you are on Windows, you can run this script from `git-bash` or a similar Unix shell emulation (e.g. Cygwin, Cmder, ...). 
         - Note that `git-bash` is installed as part of [GitForWindows](https://gitforwindows.org/)
-    - This script will download code into `UltraStar Play/Assets/Plugins`
+    - This script will create files in `UltraStar Play/Assets/Plugins` respectively `UltraStar Play Companion/Assets/Plugins`
 
 ### Build and Run
-- Open the `UltraStar Play` folder of the cloned repository from the previously installed Unity Editor
-- Open the menu "File" and select Build&Run
+- Start the Unity editor and open the `UltraStar Play` or `UltraStar Play Companion` project
+- Open `File > Build Settings`. In the dialog that opens, select the desired target platform and click `Build and Run`.
 
 ### System Requirements
 - Windows 7 SP1+, macOS 10.13+, Ubuntu 18.04+, Android 4.4 (API 19)+, iOS 12+
