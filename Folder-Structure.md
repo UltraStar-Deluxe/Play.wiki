@@ -12,6 +12,8 @@ Common code of these projects is placed in a Unity package `/UltraStar Play/Pack
 The `playshared` package is then referenced in the `Packages/manifest.json` file of other Unity projects.
 
 ### Folder Structure
+Top level structure:
+
 | Where | What |
 |---|---|
 | / | Main repo folder. Try to not add any new files here, but instead place them in a fitting subfolder. |
@@ -20,7 +22,10 @@ The `playshared` package is then referenced in the `Packages/manifest.json` file
 | /UltraStar Play Companion/ | Unity project of the Companion App |
 | /UltraStar Play/Packages/playshared | Unity package with common code of main game and Companion App |
 
-Inside a Unity project (and the package for common code):
+Inside a Unity project (or inside the package for common code):
+
+| Where | What |
+|---|---|
 | ./Assets/Editor/ | [Special folder](https://docs.unity3d.com/Manual/SpecialFolders.html) for code that extends the Unity Editor. Also, our unit tests and integration tests go here |
 | ./Assets/Plugins/ | Third party libraries |
 | ./Assets/Scenes/ | Unity scene files with their related assets |
