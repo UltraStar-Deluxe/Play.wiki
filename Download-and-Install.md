@@ -23,6 +23,13 @@ Download the apk file. Then open the apk file from your browser app or file syst
     - (b) install software from your current app (typically your browser app or file system app)
     - Note that these steps are needed because the pre-release apk is not yet available as a trusted app verified by the Google Play Store
 
+### Installation - iOS
+Sadly, installing the pre-release app for iOS is not as easy as it is on other platforms.
+You can try one of the following solutions:
+- [Sideloadly](https://sideloadly.io/): Available for Windows and MacOS. Some users say that this is the easiest solution for iOS ([#311](https://github.com/UltraStar-Deluxe/Play/issues/311)).
+- [Apple Configurator](https://support.apple.com/apple-configurator): Available for MacOS. Can be used to [install apps on iPhone, iPad, etc.](https://support.apple.com/guide/deployment/depb45db6241/web)
+- Build the project from source (see below) and upload it to your connected device. Note that the iOS build requires MacOS and [additional compilation steps](https://github.com/UltraStar-Deluxe/Play/wiki/iOS-Executable-Compilation) after the Unity build has finished.
+
 # Download and Build from Source Code
 Follow these steps to compile and run the Unity project from source code:
 
