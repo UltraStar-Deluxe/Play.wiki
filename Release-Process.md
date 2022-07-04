@@ -20,4 +20,4 @@ Before creating a new release, make sure the semantic version has been set and c
 - Add the build artifacts for the different platforms of the last successful build
     - Make sure that the file name includes the platform, e.g., `UltraStarPlay-v1.2.3-Android.apk`
 
-Afterwards, make a release party 😀 🎤 🎉 
+Afterwards, have a release party 😀 🎤 🎉 
