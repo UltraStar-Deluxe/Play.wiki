@@ -1,6 +1,6 @@
 ## Download UltraStar Play
 
-Download the latest release from [here](https://github.com/UltraStar-Deluxe/Play/wiki/Download-and-Install).
+Download the latest release from [here](https://github.com/UltraStar-Deluxe/Play/releases/latest).
 
 See the wiki for detailed [installation instructions](https://github.com/UltraStar-Deluxe/Play/wiki/Download-and-Install).
 
