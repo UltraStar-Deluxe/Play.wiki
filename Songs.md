@@ -61,12 +61,12 @@ UltraStar Play at the moment supports songs in **UltraStar txt** format only. Th
 
 The UltraStar txt files should be encoded in **UTF-8**.
 
-You can find details about the format [here](https://thebrickyblog.wordpress.com/2011/01/27/ultrastar-txt-files-in-more-depth/) and [here](https://github.com/performous/performous/wiki/Ultrastar-.txt-Tags).
+You can find details about the format [here](https://github.com/UltraStar-Deluxe/Play/wiki/UltraStar-txt-File-Format).
 
 ## Supported Media Formats
-Best results are achieved using **ogg** for audio and **mp4** (h264) for video.
+Best results are achieved using **ogg** or **mp3** for audio and **mp4** (h264) for video.
 
-For details and other supported formats that might work on your system see [here](https://github.com/UltraStar-Deluxe/Play/wiki/Converting-Song-Media-Files).
+For details and other supported formats that might work on your system see [here](https://github.com/UltraStar-Deluxe/Play/wiki/Supported-Media-File-Formats).
 
 ## Limitations / Known Issues
 
