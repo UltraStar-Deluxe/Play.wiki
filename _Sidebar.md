@@ -6,10 +6,10 @@
 * [Tools](https://github.com/UltraStar-Deluxe/Play/wiki/Tools)
 
 # User Documentation
-* [Audio Configuration](https://github.com/UltraStar-Deluxe/Play/wiki/Audio-Configuration)
-* [Command Line Parameters](https://github.com/UltraStar-Deluxe/Play/wiki/Command-Line-Parameters)
 * [Supported Media File Formats](https://github.com/UltraStar-Deluxe/Play/wiki/Supported-Media-File-Formats)
+* [Audio Configuration](https://github.com/UltraStar-Deluxe/Play/wiki/Audio-Configuration)
 * [Song Editor](https://github.com/UltraStar-Deluxe/Play/wiki/Song-Editor)
+* [Command Line Parameters](https://github.com/UltraStar-Deluxe/Play/wiki/Command-Line-Parameters)
 * [Ultrastar txt File Format](https://github.com/UltraStar-Deluxe/Play/wiki/UltraStar-txt-File-Format)
 
 # Development
