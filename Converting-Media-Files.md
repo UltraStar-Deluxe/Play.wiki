@@ -1,25 +1,31 @@
 ## Supported Formats
 
-UltraStar Play relies on the [Unity 2D framework](https://unity.com/solutions/2d) for reading and playing media files. The Unity framework targets various different classes of devices including windows, linux, macOS, iOS and Android for phones + tablets + TV, and also gaming consoles like Sony PlayStation and Microsoft Xbox. These various platforms offer different support for efficient and hardware accelerated media playback. Unfortunately, this results in a very limited amount of supported file formats, codecs and encodings for audio and video files if the game targets all those different devices.
-
-Thus, we suggest using these formats and encodings for media files which are to be used by UltraStar Play:
-* audio: **ogg vorbis** or wav or mp3 (CBR)
+For UltraStar Play, we suggest using the following formats and encodings for media files:
+* audio: **mp3** or **ogg vorbis**
 * video: **h264 mp4** or webm or vp8
 
-Depending on what media codec packs are installed on the system running UltraStar Play, more formats might be supported, but are not suitable for sharing or selling song packs with others. h265 encoded video is supported by the Unity framework, but nowadays many devices still don't support accelerated playback of this encoding, thus, use at your own risk.
+UltraStar Play is built using the [Unity game enging](https://unity.com).
 
-Details about what formats are supported by the Unity framework runtime can be found [here](https://docs.unity3d.com/Manual/VideoSources-FileCompatibility.html#CompatibilityWithTargetPlatforms).
+Unity targets a plethora of devices including desktop (Windows, Linux, MacOS), mobile (iOS, Android), TV (Apple or Android), and consoles (PlayStation, XBox, Nintendo Switch). These platforms come with a differing support of media files.
+Unfortunately, this results in a smaller amount of cross-platform supported file formats and codecs.
 
-## Encoding Hints
+Depending on the hardware and software of a particular device, more formats may be supported.
+But in general, other formats are less suited for cross-platform support and thus also less suited to distribute songs for UltraStar Play.
 
-In general, the limited media file formats support should not be a problem for various communities which are currently using UltraStar Deluxe, Vocaluxe or Performous. The general workflow for preparing songs before sharing them might change a bit: start with audio files with best available original audio quality and avoid converting the audio files. Every time you convert an audio file to some not lossless format, you reduce the audio file quality. If you have to convert them (for example because YASS does not support OGG or flac - %TODO: check this%), use a high target bits per second rate / quality, thus reducing loss of audio quality while converting. The best would be to only use some lossless audio file format while working/cutting on the song files, creating ultrastar txt files and so on; and then just once before publishing the song pack, convert all the audio files to (for example, whatever you desire) 192Kb/s cbr (coded bit rate) ogg vorbis.
+For details about supported formats by Unity see [here](https://docs.unity3d.com/Manual/VideoSources-FileCompatibility.html#CompatibilityWithTargetPlatforms).
 
 ## Tools for Conversion
 
 An easy to use tool for converting media files is [FFmpegYAG](https://sourceforge.net/projects/ffmpegyag/). It is based on the free and open source ffmpeg library, which supports almost all common formats, supports cutting video and audio files, supports separation of video and audio streams from video files, and is quite fast.
 
-An easy to use tool for converting audio files is [fre:ac](https://freac.org). It can convert all audio files in a folder structure to another format while retaining the folder structure. This makes it easy to convert MP3 files to Ogg files and vice versa.
+An easy to use tool for converting audio files is [fre:ac](https://freac.org). It can convert all audio files in a folder structure to another format while retaining the folder structure.
+
+NOTE: Converting an audio file reduces the quality in most formats due to compression. This is also true for mp3 and ogg formats. Thus, try to minimize the number of conversions to keep a high audio quality.
 
 ## Changing the UltraStar Song txt File
 
-After the media files have been converted, they must be referenced in the UltraStar song txt file. For example, you might need to change the `#MP3` tag to point to an Ogg file. Thus `#MP3:My-Cool-Song.mp3` becomes `#MP3:My-Cool-Song.ogg`. Note that the tag is still called `#MP3` even for non-mp3 files.
+After the media files have been converted, they must be referenced in the UltraStar song txt file.
+
+For example, you might need to change the `#VIDEO` tag to point to an mp4 file such that `#VIDEO:My-Cool-Song.avi` (avi file) becomes `#VIDE:My-Cool-Song.mp4` (mp4 file).
+
+Note that the `#MP3` tag is also used for non-mp3 files, for example `#MP3:My-Cool-Song.ogg` (ogg file).
