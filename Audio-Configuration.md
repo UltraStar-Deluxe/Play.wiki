@@ -1,5 +1,45 @@
-# Smartphone as Microphone
+# Microphone Configuration
+The microphones that are used for singing must be explicitly selected before one can play.
+UltraStar Play does not guess which microphones are eligible.
 
+For example, on a laptop the integrated microphone are typically not selected to use for singing karaoke.
+
+Even on mondern mobile devices there is often more than one mic (e.g. top and bottom microphones).
+
+Thus, the mics used for singing need to be selected before one can play.
+
+## Assigning Mics to Players
+
+This is done automatically.
+
+A free mic that has been selected for singing will be assigned automatically to a player when choosing the players for the next round.
+
+## Mic Delay
+A delay needs to be configured to consider the time from
+
+- playing the audio file in game
+- to having the audio signal on the speaker and hearing it
+    - prefer wired speakers to keep this latency neglectable
+- to having the sound of your voice on the mic
+- to having the mic's audio signal reach the game and processing it
+
+This delay can be configured per microphone.
+
+### Automatic Mic Delay Configuration
+
+There is a button for automatic configuration of the mic delay.
+
+It will play some notes and analyze its pitch using your mic.
+This will measure the round-trip time from playing audio to analyzing mic input.
+
+# Speaker Configuration
+Prefer wired speakers over wireless speakers.
+
+Bluetooth and other wireless speakers typically have a higher latency. This means there is a larger gap between playing the music in game and hearing it in your ears. This may shift the timing of your singing, and thus the timing of the note recording in game.
+
+One can try to increase the configured mic delay to counter the increased latency of wireless speakers. However, this is not optimal.
+
+# Smartphone as Microphone
 You can use an Android or iOS device as microphone on your PC.
 
 ## Companion App
