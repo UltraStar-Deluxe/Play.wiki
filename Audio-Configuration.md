@@ -1,10 +1,11 @@
 # Microphone Configuration
 
-* Tick the **Use for singing** checkbox of the recording device that you want to use.
-    * These devices will be available during **song select**.
-    * The microphones that are used for singing must be explicitly selected before one can play. UltraStar Play does not guess which microphones are eligible.
-        * For example, on a laptop the integrated microphone are typically not selected to use for singing karaoke.
-        * Even on mondern mobile devices there is often more than one mic (e.g. top and bottom microphones).
+Tick the **Use for singing** checkbox of the recording device that you want to use.
+
+* These devices will be available during **song select**.
+* The microphones that are used for singing must be explicitly selected before one can play. UltraStar Play does not guess which microphones are eligible.
+    * For example, on a laptop the integrated microphone are typically not selected to use for singing karaoke.
+    * Even on mondern mobile devices there is often more than one mic (e.g. top and bottom microphones).
 
 ## Mic Delay
 Use **Delay** until the timing of the note recording matches your singing.
