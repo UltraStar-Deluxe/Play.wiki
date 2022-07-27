@@ -1,21 +1,19 @@
 # Microphone Configuration
-The microphones that are used for singing must be explicitly selected before one can play.
-UltraStar Play does not guess which microphones are eligible.
 
-For example, on a laptop the integrated microphone are typically not selected to use for singing karaoke.
-
-Even on mondern mobile devices there is often more than one mic (e.g. top and bottom microphones).
-
-Thus, the mics used for singing need to be selected before one can play.
-
-## Assigning Mics to Players
-
-This is done automatically.
-
-A free mic that has been selected for singing will be assigned automatically to a player when choosing the players for the next round.
+* Tick the **Use for singing** checkbox of the recording device that you want to use.
+    * These devices will be available during **song select**.
+    * The microphones that are used for singing must be explicitly selected before one can play. UltraStar Play does not guess which microphones are eligible.
+    * For example, on a laptop the integrated microphone are typically not selected to use for singing karaoke.
+    * Even on mondern mobile devices there is often more than one mic (e.g. top and bottom microphones).
 
 ## Mic Delay
-A delay needs to be configured to consider the time from
+Use **Delay** until the timing of the note recording matches your singing.
+
+* Delay in UltraStar Play is typically between 100ms and 300 ms.
+* Hint: a too big delay typically feels better than a too small delay.
+* Hint: Hold `Shift` key to increase the stepping amount
+
+The delay needs to be configured to consider the time from
 
 - playing the audio file in game
 - to having the audio signal on the speaker and hearing it
@@ -23,14 +21,26 @@ A delay needs to be configured to consider the time from
 - to having the sound of your voice on the mic
 - to having the mic's audio signal reach the game and processing it
 
-This delay can be configured per microphone.
-
 ### Automatic Mic Delay Configuration
 
 There is a button for automatic configuration of the mic delay.
 
 It will play some notes and analyze its pitch using your mic.
 This will measure the round-trip time from playing audio to analyzing mic input.
+
+## Mic Amplification
+Use **Amplification** until the device accepts input from you in normal voice volume.
+
+## Mic Noise Suppression
+Use **Noise Suppression** if the device is mistaken ambient noise for singing.
+
+This will ignore input below the configured threshold volume.
+
+## Assigning Mics to Players
+
+This is done automatically.
+
+A free mic that has been selected for singing will be assigned automatically to a player when choosing the players for the next round.
 
 # Speaker Configuration
 Prefer wired speakers over wireless speakers.
