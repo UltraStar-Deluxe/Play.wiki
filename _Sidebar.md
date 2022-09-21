@@ -2,11 +2,11 @@
 * [First Steps](https://github.com/UltraStar-Deluxe/Play/wiki/First-Steps)
 * [Download and Install](https://github.com/UltraStar-Deluxe/Play/wiki/Download-and-Install)
 * [Songs](https://github.com/UltraStar-Deluxe/Play/wiki/Songs)
-* [Controls and Shortcuts](https://github.com/UltraStar-Deluxe/Play/wiki/Keyboard-Shortcuts-and-Controls)
-* [Tools](https://github.com/UltraStar-Deluxe/Play/wiki/Tools)
 * [FAQ](https://github.com/UltraStar-Deluxe/Play/wiki/Frequently-Asked-Questions-(FAQ))
 
 # User Documentation
+* [Controls and Shortcuts](https://github.com/UltraStar-Deluxe/Play/wiki/Keyboard-Shortcuts-and-Controls)
+* [Tools](https://github.com/UltraStar-Deluxe/Play/wiki/Tools)
 * [Supported Media File Formats](https://github.com/UltraStar-Deluxe/Play/wiki/Supported-Media-File-Formats)
 * [Audio Configuration](https://github.com/UltraStar-Deluxe/Play/wiki/Audio-Configuration)
 * [Song Editor](https://github.com/UltraStar-Deluxe/Play/wiki/Song-Editor)
