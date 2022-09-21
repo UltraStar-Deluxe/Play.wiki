@@ -14,6 +14,7 @@
 - If you have all files of an UltraStar song, you can
     - add a new song folder in the settings that points to your UltraStar song
     - or add your UltraStar song to an existing song folder
+- You can create the txt file for a new UltraStar song using the integrated song editor of UltraStar Play.
 
 ### Is there a database to download new songs?
 
