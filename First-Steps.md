@@ -4,6 +4,8 @@ Download the latest release from [here](https://github.com/UltraStar-Deluxe/Play
 
 See the wiki for detailed [installation instructions](https://github.com/UltraStar-Deluxe/Play/wiki/Download-and-Install).
 
+See our [FAQ page](https://github.com/UltraStar-Deluxe/Play/wiki/Frequently-Asked-Questions-(FAQ)) for additional questions and answers.
+
 ## Add player profiles
 
 * Go to `Settings > Player Profiles`
