@@ -3,7 +3,15 @@
 ### Where can I find more songs?
 
 - The wiki names some sources for songs: https://github.com/UltraStar-Deluxe/Play/wiki/Songs#finding-songs
-- However, usually some effort is required to get these working.
+    - However, usually some effort is required to get these working.
+
+- UltraStar Play by default is distributed without any audio/video/lyrics content. We only develop the software, not the content.
+    - Third parties can create and distribute content. For example, third parties may sell song packages for their region according to license requirements.
+    - For develoment and testing, we use either self-made content or Creative Commons licensed content. This is what you typically see in published screenshots of the game.
+
+The file format is open and very easily structured, so that creating custom content is easy and fast. Thus, a bunch of other game software projects also support the file format. (Bearbeitet)
+22. Oktober 2022
+
 
 ### How to add songs?
 
