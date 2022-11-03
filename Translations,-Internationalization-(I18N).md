@@ -1,10 +1,34 @@
-Internationalization has been prepared using '.properties' files, which are well known in Java projects.
+# POEditor
+The online translation service [poeditor.com](https://poeditor.com) has been integrated with UltraStar Play to help contributors translate the project.
+
+It provides a clean web UI, quality checks, and semi-automatic translation.
+When using POEditor, you do not need to care about translation file formats because POEditor hides these implementation details.
+
+Use POEditor to
+- translate the [UltraStar Play game](https://poeditor.com/join/project/uIcOTCA0TY)
+- translate the [UltraStar Play website](https://poeditor.com/join/project/8fW72iG1uM)
+
+Of course, using poeditor.com to translate UltraStar Play is free for you.
+
+In case you do not want to use POEditor and instead want to edit the raw translation files, then read on.
+
+# Translate UltraStar Play website
+Internationalization for the [UltraStar website](https://github.com/UltraStar-Deluxe/ultrastar-play.github.io) has been prepared using `.yml` files.
+
+The files are located in `ultrastar-play.github.io/public/locales/`
+
+Behind the scenes, next-i18next uses these files to generate static HTML pages for every language.
+
+To add a new language, the file `next-i18next.config.js` needs to be edited, more specifically the `locales` array.
+
+# Translate UltraStar Play game and Companion App
+Internationalization for the [UltraStar Play game and Companion App](https://github.com/UltraStar-Deluxe/Play) has been prepared using `.properties` files, which are well known in Java projects.
 
 The files are located in `UltraStar Play/Packages/playshared/Runtime/Resources/Translations`
 
 Note that the main game and Companion App use the same files.
 
-# Properties files
+## Properties file format
 Properties files contain key-value pairs (e.g. `mainScene_button_hello = Hello world!`)
 
 Properties files are named by convention without additional suffix for the default properties file (typically with English translation).
@@ -12,12 +36,12 @@ For other languages, a suffix with a [two letter country code](https://en.wikipe
 
 If a translation for a key is missing or there is no properties file for the current language, then the default from the properties file without two letter language code suffix is used. Thus, the fallback will be the English text.
 
-## Add a language
+### Add a language
 Add a properties file with the translations. Name the file using the corresponding two letter country code as suffix.
 
 The game will load the new file after restart such that the new language will be available.
 
-## Using translations from code
+### Using translations from code
 
 Handling strings can be a tricky task because the compiler cannot check for typos etc. Furthermore refactoring, find references, and similar coding tools do not work well with strings.
 This is why the R.String class holds the name of all translation properties in handy C# fields.
@@ -56,23 +80,17 @@ public class MyCoolScript : MonoBehaviour, INeedInjection
 }
 ```
 
-## Using translations in the UI
+### Using translations in the UI
 
 - The I18NManager (one of the CommonSceneObjects) has a button in the Inspector to reload all translations in the current scene.
 - For debugging, the I18NManager has a checkbox in the Inspector to use a different langauge than the system language (this option is only respected when running the game inside the Unity Editor).
-
-### Legacy Unity UI (uUI)
-Using translations is demonstrated in the I18NDemoScene.
-- Add the I18NText script to a GameObject with a Text component and specify the key for the text that should be displayed.
-- If the string has parameters, then create a script that extends I18NText and overwrite `GetTranslationArguments`.
-- An I18NText has a button in the Inspector to reload its translation.
 
 ### UIToolkit
 - Implement the ITranslator interface.
     - The I18NManager will call this method to update translations
 - For an example see MainSceneUiControl
 
-## Contributing translations
+### Contributing translations
 
 Take a look at the `I18N-README.txt` file in the repository if you want to edit or contribute translations.
 
