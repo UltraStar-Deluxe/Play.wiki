@@ -49,7 +49,7 @@ The file format is open and very easily structured, so that creating custom cont
 
 ### How to assign different channels of a recording device to different players?
 - This is not possible at the moment because of Unity API restrictions.
-    - If you know how to implement it, feel free to comment on the feature request [#85](https://github.com/UltraStar-Deluxe/Play/issues/85)
+    - However, the PortAudio library could be used to solve this issue on desktop platforms, for details see [#85](https://github.com/UltraStar-Deluxe/Play/issues/85)
 - However, you can configure as many mics as you have devices. For example, from a headset, USB microphone, or [smartphone](https://github.com/UltraStar-Deluxe/Play/wiki/Audio-Configuration#smartphone-as-microphone).
 
 ### How to use SingStar Wireless Microphones?
