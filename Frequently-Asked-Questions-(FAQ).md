@@ -1,3 +1,26 @@
+- [Songs](#songs)
+  - [Where can I find more songs?](#where-can-i-find-more-songs)
+  - [How to add songs?](#how-to-add-songs)
+  - [Is there a database to download new songs?](#is-there-a-database-to-download-new-songs)
+  - [Can I share songs?](#can-i-share-songs)
+  - [Can I use songs from YouTube?](#can-i-use-songs-from-youtube)
+- [Platforms](#platforms)
+  - [How to install it on iOS / iPhone / iPad?](#how-to-install-it-on-ios--iphone--ipad)
+  - [Does it run on Raspberry Pi?](#does-it-run-on-raspberry-pi)
+- [Configuration](#configuration)
+  - [How to assign different channels of a recording device to different players?](#how-to-assign-different-channels-of-a-recording-device-to-different-players)
+  - [How to use SingStar Wireless Microphones?](#how-to-use-singstar-wireless-microphones)
+- [Contribution](#contribution)
+  - [Is there are a way to support your work with a donation or another way?](#is-there-are-a-way-to-support-your-work-with-a-donation-or-another-way)
+  - [Is there a guide how to import the project into Unity?](#is-there-a-guide-how-to-import-the-project-into-unity)
+- [Why UltraStar Play? How is it different from UltraStar Deluxe (USDX)?](#why-ultrastar-play-how-is-it-different-from-ultrastar-deluxe-usdx)
+- [Known Issues](#known-issues)
+  - [File permissions on macOS](#file-permissions-on-macos)
+  - [Microphone channels](#microphone-channels)
+  - [Encoding of non-English characters](#encoding-of-non-english-characters)
+  - [Media file formats](#media-file-formats)
+  - [Samsung Desktop Experience (DeX)](#samsung-desktop-experience-dex)
+
 ## Songs
 
 ### Where can I find more songs?
@@ -73,3 +96,27 @@ The file format is open and very easily structured, so that creating custom cont
 
 - USDX and USPlay are two separate games with different goals.
     - The goal for UltraStar Play was never to implement all features that are supported by UltraStar Deluxe. USDX has a bit of feature creep and is not easy to do microphone configuration and so on. There is no need to copy that into UltraStar Play, which has more of a focus on typical gaming consoles, smartphones, smart TVs and similar platforms.
+
+## Known Issues
+
+### File permissions on macOS
+- There is a known issue (#249, #256) with file permissions on macOS. To fix it, see the [wiki](https://github.com/UltraStar-Deluxe/Play/wiki/Download-and-Install#installation---macos).
+
+### Microphone channels
+- Specific microphone channels cannot be selected for singing.
+    - This affects in particular SingStar Wireless microphones.
+
+### Encoding of non-English characters 
+- Songs files with non-English characters may have issues when not in UTF-8 encoding.
+    - To fix this, please save the `txt` files of your songs in UTF-8 encoding.
+
+### Media file formats
+- Using a video file as audio file is not supported yet. This means you need to have an audio file in addition to your video file.
+- `mp4` files are not supported on Linux. However, you can use `webm` respectively `vp8` video files as alternative.
+- `mp3` files with variable bit rate are out of sync after doing `skip to next lyrics`.
+    - This is because of a Unity bug that is currently beeing worked on by the Unity team. 
+
+### Samsung Desktop Experience (DeX)
+- Buttons do not work or the game is extremely slow when running from Samsung DeX.
+    - This is because of a Unity bug that is currently beeing worked on by the Unity team.
+    - However, the game works fine when started normally on the Android device without using Samsung DeX.
