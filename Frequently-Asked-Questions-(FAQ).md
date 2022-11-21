@@ -99,6 +99,9 @@ The file format is open and very easily structured, so that creating custom cont
 
 ## Known Issues
 
+### Plus character in file path
+- Audio, video, and image files with a plus character in their path will not work.
+
 ### File permissions on macOS
 - There is a known issue (#249, #256) with file permissions on macOS. To fix it, see the [wiki](https://github.com/UltraStar-Deluxe/Play/wiki/Download-and-Install#installation---macos).
 
