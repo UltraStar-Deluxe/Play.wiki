@@ -15,6 +15,7 @@
   - [Is there a guide how to import the project into Unity?](#is-there-a-guide-how-to-import-the-project-into-unity)
 - [Why UltraStar Play? How is it different from UltraStar Deluxe (USDX)?](#why-ultrastar-play-how-is-it-different-from-ultrastar-deluxe-usdx)
 - [Known Issues](#known-issues)
+  - [Plus character in file paths](#plus-character-in-file-path)
   - [File permissions on macOS](#file-permissions-on-macos)
   - [Microphone channels](#microphone-channels)
   - [Encoding of non-English characters](#encoding-of-non-english-characters)
