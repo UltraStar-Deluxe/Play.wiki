@@ -15,11 +15,12 @@
   - [Is there a guide how to import the project into Unity?](#is-there-a-guide-how-to-import-the-project-into-unity)
 - [Why UltraStar Play? How is it different from UltraStar Deluxe (USDX)?](#why-ultrastar-play-how-is-it-different-from-ultrastar-deluxe-usdx)
 - [Known Issues](#known-issues)
-  - [Plus character in file paths](#plus-character-in-file-path)
+  - [Plus character in file path](#plus-character-in-file-path)
   - [File permissions on macOS](#file-permissions-on-macos)
   - [Microphone channels](#microphone-channels)
   - [Encoding of non-English characters](#encoding-of-non-english-characters)
   - [Media file formats](#media-file-formats)
+  - [Companion App in song editor](#companion-app-in-song-editor)
   - [Samsung Desktop Experience (DeX)](#samsung-desktop-experience-dex)
 
 ## Songs
@@ -30,11 +31,9 @@
 
 - UltraStar Play by default is distributed without any audio/video/lyrics content. We only develop the software, not the content.
     - Third parties can create and distribute content. For example, third parties may sell song packages for their region according to license requirements.
-    - For develoment and testing, we use either self-made content or Creative Commons licensed content. This is what you typically see in published screenshots of the game.
+    - For development and testing, we use either self-made content or Creative Commons licensed content. This is what you typically see in published screenshots of the game.
 
-The file format is open and very easily structured, so that creating custom content is easy and fast. Thus, a bunch of other game software projects also support the file format. (Bearbeitet)
-22. Oktober 2022
-
+The file format is open and very easily structured, so that creating custom content is easy and fast. This is why some similar games also support this file format.
 
 ### How to add songs?
 - An UltraStar song consists of at least
@@ -66,7 +65,7 @@ The file format is open and very easily structured, so that creating custom cont
 ### Does it run on Raspberry Pi?
 
 - No, Unity does not compile to Raspberry Pi.
-- Someone tried to [install Android](https://www.instructables.com/Raspberry-Pi-Running-Unity) on Rasperry Pi to run Unity games. However, this is not recommended.
+- Someone tried to [install Android](https://www.instructables.com/Raspberry-Pi-Running-Unity) on Raspberry Pi to run Unity games. However, this is not recommended.
 
 
 ## Configuration
@@ -107,7 +106,7 @@ The file format is open and very easily structured, so that creating custom cont
 - There is a known issue (#249, #256) with file permissions on macOS. To fix it, see the [wiki](https://github.com/UltraStar-Deluxe/Play/wiki/Download-and-Install#installation---macos).
 
 ### Microphone channels
-- Specific microphone channels cannot be selected for singing.
+- Specific microphone channels can't yet be selected for singing.
     - This affects in particular SingStar Wireless microphones.
 
 ### Encoding of non-English characters 
@@ -118,9 +117,12 @@ The file format is open and very easily structured, so that creating custom cont
 - Using a video file as audio file is not supported yet. This means you need to have an audio file in addition to your video file.
 - `mp4` files are not supported on Linux. However, you can use `webm` respectively `vp8` video files as alternative.
 - `mp3` files with variable bit rate are out of sync after doing `skip to next lyrics`.
-    - This is because of a Unity bug that is currently beeing worked on by the Unity team. 
+    - This is because of a Unity bug that is currently being worked on by the Unity team. 
+
+### Companion App in song editor
+- Note recording in the song editor does not yet work together with the Companion App. Use a regular microphone instead.
 
 ### Samsung Desktop Experience (DeX)
 - Buttons do not work or the game is extremely slow when running from Samsung DeX.
-    - This is because of a Unity bug that is currently beeing worked on by the Unity team.
+    - This is because of a Unity bug that is currently being worked on by the Unity team.
     - However, the game works fine when started normally on the Android device without using Samsung DeX.
