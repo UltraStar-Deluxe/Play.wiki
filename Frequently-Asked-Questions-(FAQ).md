@@ -15,13 +15,6 @@
   - [Is there a guide how to import the project into Unity?](#is-there-a-guide-how-to-import-the-project-into-unity)
 - [Why UltraStar Play? How is it different from UltraStar Deluxe (USDX)?](#why-ultrastar-play-how-is-it-different-from-ultrastar-deluxe-usdx)
 - [Known Issues](#known-issues)
-  - [Plus character in file path](#plus-character-in-file-path)
-  - [File permissions on macOS](#file-permissions-on-macos)
-  - [Microphone channels](#microphone-channels)
-  - [Encoding of non-English characters](#encoding-of-non-english-characters)
-  - [Media file formats](#media-file-formats)
-  - [Companion App in song editor](#companion-app-in-song-editor)
-  - [Samsung Desktop Experience (DeX)](#samsung-desktop-experience-dex)
 
 ## Songs
 
@@ -99,30 +92,4 @@ The file format is open and very easily structured, so that creating custom cont
 
 ## Known Issues
 
-### Plus character in file path
-- Audio, video, and image files with a plus character in their path will not work.
-
-### File permissions on macOS
-- There is a known issue (#249, #256) with file permissions on macOS. To fix it, see the [wiki](https://github.com/UltraStar-Deluxe/Play/wiki/Download-and-Install#installation---macos).
-
-### Microphone channels
-- Specific microphone channels can't yet be selected for singing.
-    - This affects in particular SingStar Wireless microphones.
-
-### Encoding of non-English characters 
-- Songs files with non-English characters may have issues when not in UTF-8 encoding.
-    - To fix this, please save the `txt` files of your songs in UTF-8 encoding.
-
-### Media file formats
-- Using a video file as audio file is not supported yet. This means you need to have an audio file in addition to your video file.
-- `mp4` files are not supported on Linux. However, you can use `webm` respectively `vp8` video files as alternative.
-- `mp3` files with variable bit rate are out of sync after doing `skip to next lyrics`.
-    - This is because of a Unity bug that is currently being worked on by the Unity team. 
-
-### Companion App in song editor
-- Note recording in the song editor does not yet work together with the Companion App. Use a regular microphone instead.
-
-### Samsung Desktop Experience (DeX)
-- Buttons do not work or the game is extremely slow when running from Samsung DeX.
-    - This is because of a Unity bug that is currently being worked on by the Unity team.
-    - However, the game works fine when started normally on the Android device without using Samsung DeX.
+Visit the [wiki page for Known Issues](https://github.com/UltraStar-Deluxe/Play/wiki/Known-Issues)
