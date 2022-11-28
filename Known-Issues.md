@@ -22,7 +22,7 @@ Known issues in v0.8.0
 ## UltraStar Songs
 
 ### Plus character in file path
-- Audio, video, and image files will not work if there is a plus character and space character in their path .
+- Audio, video, and image files will not work if there is a plus character and space character in their path because of a Unity bug.
 
 ### Encoding of non-English characters 
 - Songs files with non-English characters may have issues when not in a Unicode encoding.
@@ -37,8 +37,9 @@ Known issues in v0.8.0
 ## Configuration
 
 ### Microphone channels
-- Specific microphone channels can't yet be selected for singing.
-    - This affects in particular SingStar Wireless microphones.
+- Specific microphone channels can't yet be selected for singing
+    - This affects in particular SingStar Wireless microphones
+    - A solution to this issue is currently being worked on
 
 ## Song Editor
 
