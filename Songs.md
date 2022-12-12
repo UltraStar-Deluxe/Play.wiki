@@ -1,10 +1,21 @@
+# Song format
+- An UltraStar song consists of at least
+    - (a) an audio file
+    - (b) a txt file (plain text file) with information about the song (audio file, artist, title, lyrics, notes, etc.)
+    - other files are optional (cover image, background video, etc.)
+
 # Adding songs
+### Download archive
+- Use can use the download feature to let UltraStar Play download and unpack a song package (ZIP or TAR archive).
+    - There is a [demo song package](https://github.com/UltraStar-Deluxe/songs) with Creative Commons licensed songs that can be downloaded this way
 
-Copy files manually to one of your configured song folders
+### Add existing songs
+- If you already have all files of an UltraStar song, you can
+    - add a new song folder in the settings that points to your UltraStar song
+    - or add your UltraStar song to an existing song folder
 
-or 
-
-Use the in-game download feature to let UltraStar Play download and unpack a ZIP or TAR file.
+### Create own songs
+- You can create the txt file for a new UltraStar song using the integrated song editor of UltraStar Play.
 
 # Finding Songs
 
