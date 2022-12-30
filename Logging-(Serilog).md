@@ -1,5 +1,7 @@
 UltraStar Play uses [Serilog](https://serilog.net/) as logging library.
 
+See also the [wiki page](https://github.com/UltraStar-Deluxe/Play/wiki/Log-Files) for the log file location.
+
 ### Using Serilog
 
 The Serilog logger has been configured in `Log.cs` and can be accessed using the static field `Log.Logger`:
