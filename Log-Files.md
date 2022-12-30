@@ -1,3 +1,7 @@
+Log files are text files that help developers understand and debug issues.
+
+When you open a bug report, it is always a good idea to attach a log file so developers can better determine what went wrong.
+
 You can find the log files of UltraStar Play depending on your operating system in the following folder:
 
 - **Linux:**   `~/.config/unity3d/ultrastar/UltraStar Play/Logs`
