@@ -4,7 +4,7 @@ For UltraStar Play, we suggest using the following formats and encodings for med
 * audio: **mp3** or **ogg vorbis**
 * video: **h264/AVC1 mp4** or webm or vp8
 
-UltraStar Play is built using the [Unity game enging](https://unity.com).
+UltraStar Play is built using the [Unity game engine](https://unity.com).
 
 Unity targets a plethora of devices including desktop (Windows, Linux, MacOS), mobile (iOS, Android), TV (Apple or Android), and consoles (PlayStation, XBox, Nintendo Switch). These platforms come with a differing support of media files.
 Unfortunately, this results in a smaller amount of cross-platform supported file formats and codecs.
