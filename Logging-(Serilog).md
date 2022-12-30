@@ -1,11 +1,3 @@
-You can find the log in the following folder:
-- **Linux:**   `~/.config/unity3d/Karaoke/UltraStar Play/Logs`
-- **macOS:**   `~/Libary/Application Support/Karaoke/UltraStar Play/Logs`
-- **Windows:** `C:\Users\username\AppData\LocalLow\Karaoke\UltraStar Play\Logs`
-- **Android:** `/storage/emulated/0/Android/data/com.Karaoke.UltraStarPlay/files/Logs`
-    - _Note:_ This path must be accessed from another device via USB connection. The contents of this location are private. This means no app on the Android device can read the data created by another app.
-    - Example path for a Galaxy S10e device accessed from a Windows PC: `My Computer\Galaxy S10e\Phone\Android\data\com.Karaoke.UltraStarPlay\files\Logs`
-
 UltraStar Play uses [Serilog](https://serilog.net/) as logging library.
 
 ### Using Serilog
