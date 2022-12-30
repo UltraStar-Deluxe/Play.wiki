@@ -2,7 +2,7 @@
 
 For UltraStar Play, we suggest using the following formats and encodings for media files:
 * audio: **mp3** or **ogg vorbis**
-* video: **h264 mp4** or webm or vp8
+* video: **h264/AVC1 mp4** or webm or vp8
 
 UltraStar Play is built using the [Unity game enging](https://unity.com).
 
