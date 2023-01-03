@@ -57,9 +57,9 @@ The file format is open and very easily structured, so that creating custom cont
 
 ### Does it run on Raspberry Pi?
 
-- No, Unity does not compile to Raspberry Pi.
-- Someone tried to [install Android](https://www.instructables.com/Raspberry-Pi-Running-Unity) on Raspberry Pi to run Unity games. However, this is not recommended.
-
+- No, there is no dedicated binary for Raspberry Pi because Unity does not support this platform.
+- However, someone successfully installed Android on Raspberry Pi to run UltraStar Play.
+    - See [#356](https://github.com/UltraStar-Deluxe/Play/issues/356) "installed LineageOS from KonstaKANG on the Raspberry Pi and installed the Android version of UltraStar Play."
 
 ## Configuration
 
