@@ -102,18 +102,23 @@ The following lists UltraStar txt tags. Note that the list is not exhaustive and
 
 - #RELATIVE
     - Boolean value (YES/NO) that indicates whether the note timestamps are relative to the previous note (YES) or to the start of the song (NO). Default is NO.
-        - This tag is not supported by UltraStar Play. UltraStar Play always assumed a value of NO, i.e., non-relative beat positions.
+    - This tag is not supported by UltraStar Play. UltraStar Play always assumed a value of NO, i.e., non-relative beat positions.
 
 - #GAP
-	- **Milliseconds** to shift the timing of ALL the notes. Positive numbers delay the notes, negative numbers do the opposite.
-        - Example: Using `#GAP:10000` in the txt file will shift notes by 10 seconds.
+    - **Milliseconds** to shift the timing of ALL the notes. Positive numbers delay the notes, negative numbers do the opposite.
+    - Example: Using `#GAP:10000` in the txt file will shift notes by 10 seconds.
 
 - #VIDEOGAP
     - **Seconds** to delay the video playback.
         - Example: Using `#VIDEOGAP:5` will cause the video to start after the music has been playing for 5 seconds.
 
 - #PREVIEWSTART
-	- While selected in the song browser, a short preview of the song will play, starting at this many seconds in. Defaults to halfway through the song.
+    - While selected in the song browser, a short preview of the song will play, starting at this many **seconds** in. Defaults to halfway through the song.
+
+- #MEDLEYSTARTBEAT
+    - First **beat** to sing when the song was started as medley. A countdown is shown **before** this beat.
+- #MEDLEYENDBEAT:
+    - Last **beat** to sing when the song was started as medley. Afterwards, the next medley song will be started.
 
 - #DUETSINGERP1
 - #DUETSINGERP2
