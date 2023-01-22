@@ -1,6 +1,8 @@
 # Download and Install UltraStar Play
 Download the latest version for your operating system from [here](https://github.com/UltraStar-Deluxe/Play/releases/latest).
 
+Expand the "Assets" section at the bottom of the release if needed.
+
 ### Installation - Windows
 Unzip the archive and start `UltraStar Play.exe` — no further installation needed.
 
@@ -17,11 +19,17 @@ Unzip the archive and start the `UltraStar Play` executable — no further insta
         ```
 
 ### Installation - Android
-Download the apk file. Then open the apk file from your browser app or file system app to install it.
-- If prompted, allow permissions to
-    - (a) install software from unkown sources
-    - (b) install software from your current app (typically your browser app or file system app)
-    - Note that these steps are needed because the pre-release apk is not yet available as a trusted app verified by the Google Play Store
+- The app is available as open test release on the Google Play Store:
+    - UltraStar Play: https://play.google.com/store/apps/details?id=com.ultrastar.UltraStarPlay
+    - Companion App: https://play.google.com/store/apps/details?id=com.ultrastar.UltraStarPlayCompanion
+    - Note that the apps can not yet be found by searching the Google Play store because it is a test release. Thus, you need to directly open the link to the app.
+
+- As alternative to Google Play,
+    - download the apk file from the release page
+    - then open the downloaded apk file from your browser app or file system app to install it
+    - If prompted, allow permissions to
+        - (a) install software from unkown sources
+        - (b) install software from your current app (typically your browser app or file system app)
 
 ### Installation - iOS
 Sadly, installing the pre-release app for iOS is not as easy as it is on other platforms.
