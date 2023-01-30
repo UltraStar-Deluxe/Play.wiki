@@ -26,7 +26,6 @@
 * [User Interface (UI)](https://github.com/UltraStar-Deluxe/Play/wiki/User-Interface-(UI))
 * [Logging (Serilog)](https://github.com/UltraStar-Deluxe/Play/wiki/Logging-(Serilog))
 * [Debug Console](https://github.com/UltraStar-Deluxe/Play/wiki/Debug-Console)
-* [Debugging](https://code.visualstudio.com/docs/other/unity)
 * [Input System (InputActions)](https://github.com/UltraStar-Deluxe/Play/wiki/Input-System-(InputActions))
 * [Dependency Injection (UniInject)](https://github.com/UltraStar-Deluxe/Play/wiki/Dependency-Injection-and-UniInject)
 * [Continuous Integration](https://github.com/UltraStar-Deluxe/Play/wiki/Continuous-Integration)
