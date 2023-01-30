@@ -13,6 +13,7 @@
 * [Song Editor](https://github.com/UltraStar-Deluxe/Play/wiki/Song-Editor)
 * [Command Line Parameters](https://github.com/UltraStar-Deluxe/Play/wiki/Command-Line-Parameters)
 * [Ultrastar txt File Format](https://github.com/UltraStar-Deluxe/Play/wiki/UltraStar-txt-File-Format)
+* [Themes](https://github.com/UltraStar-Deluxe/Play/wiki/Themes)
 
 # Development
 * [Roadmap](https://github.com/UltraStar-Deluxe/Play/wiki/Roadmap)
@@ -26,7 +27,6 @@
 * [Logging (Serilog)](https://github.com/UltraStar-Deluxe/Play/wiki/Logging-(Serilog))
 * [Debugging](https://code.visualstudio.com/docs/other/unity)
 * [Input System (InputActions)](https://github.com/UltraStar-Deluxe/Play/wiki/Input-System-(InputActions))
-* [Theming](https://github.com/UltraStar-Deluxe/Play/wiki/Theming)
 * [Dependency Injection (UniInject)](https://github.com/UltraStar-Deluxe/Play/wiki/Dependency-Injection-and-UniInject)
 * [Continuous Integration](https://github.com/UltraStar-Deluxe/Play/wiki/Continuous-Integration)
 * [Release Process](https://github.com/UltraStar-Deluxe/Play/wiki/Release-Process)
