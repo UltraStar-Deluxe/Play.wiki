@@ -12,6 +12,7 @@
 ### Add existing songs
 - If you already have all files of an UltraStar song, you can
     - add a new song folder in the settings that points to your UltraStar song
+        - Android requires songs to be stored in special folders for security reasons. The required folder is named in the song library options.
     - or add your UltraStar song to an existing song folder
 
 ### Create own songs
