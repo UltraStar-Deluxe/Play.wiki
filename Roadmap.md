@@ -4,7 +4,7 @@ See the [UltraStar Play kanban](https://github.com/orgs/UltraStar-Deluxe/project
 ### Steam release
 A primary goal at the moment is to release UltraStar Play on [Steam](https://store.steampowered.com/) for a fair price.
 
-This could finance further development. And with enough income commercially licensed song packages could become feasible.
+This could finance further development. And with enough income, it could be feasible to release commercially licensed song packages.
 
 ### Private Repository
 Development of most features will be done in a private repository for a while until the Steam sales have compensated their costs. Hope this is OK for you.
