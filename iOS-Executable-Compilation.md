@@ -3,7 +3,7 @@ Building an executable for iOS devices (iPhone, iPad, etc.) requires further com
 The following explains the required steps to create an app file for iOS (not to be confused with the app file of macOS or tvOS).
 
 You need
-* Unity (currently 2021.2.0f1)
+* Unity (required version can be found [here](https://github.com/UltraStar-Deluxe/Play/blob/master/UltraStar%20Play/ProjectSettings/ProjectVersion.txt))
 * XCode (13.4)
 * Apple Developer account (using your Apple ID)
 * iPhone (connected to your Mac)
