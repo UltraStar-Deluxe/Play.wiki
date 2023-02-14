@@ -12,10 +12,11 @@ Unzip the archive and start the `UltraStar Play` executable — no further insta
 ### Installation - MacOS
 - Unzip the archive and execute the `UltraStar Play.app` file.
 - There is a known issue ([#249](https://github.com/UltraStar-Deluxe/Play/issues/249), [#256](https://github.com/UltraStar-Deluxe/Play/issues/256)) with file permissions on some MacOS versions.
-    - To fix it, run the following commands from a terminal:
+    - To fix it, run the following commands from a terminal (change `UltraStarPlay-v0.9.0-macOS.app` as needed):
         ```
-        chmod +x UltraStar\ Play.app && chmod +x UltraStar\ Play.app/Contents/MacOS/UltraStar\ Play
-        xattr -dr com.apple.quarantine UltraStar\ Play.app
+        chmod +x UltraStarPlay-v0.9.0-macOS.app
+        chmod +x UltraStarPlay-v0.9.0-macOS.app/Contents/MacOS/UltraStar\ Play
+        xattr -dr com.apple.quarantine UltraStarPlay-v0.9.0-macOS.app
         ```
 
 ### Installation - Android
