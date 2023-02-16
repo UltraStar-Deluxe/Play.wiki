@@ -63,6 +63,8 @@ Follow these steps to compile and run the Unity project from source code:
 
 ### Build and Run
 - Start the Unity editor and open the `UltraStar Play` or `UltraStar Play Companion` project
+- Open the main scene `Assets/Scene/Main/MainScene.scene`
+    - If you do not have any scene open then the build may fail with an error message such as `No TranslationManager found. Not creating properties file constants.`
 - Open `File > Build Settings`. In the dialog that opens, select the desired target platform and click `Build and Run`.
 
 ### System Requirements
