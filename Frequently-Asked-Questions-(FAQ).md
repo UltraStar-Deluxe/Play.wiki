@@ -14,6 +14,7 @@
   - [Is there are a way to support your work with a donation or another way?](#is-there-are-a-way-to-support-your-work-with-a-donation-or-another-way)
   - [Is there a guide how to import the project into Unity?](#is-there-a-guide-how-to-import-the-project-into-unity)
 - [Why UltraStar Play? How is it different from UltraStar Deluxe (USDX)?](#why-ultrastar-play-how-is-it-different-from-ultrastar-deluxe-usdx)
+- [Why Melody Mania? How is it different from UltraStar Play?](#why-melody-mania-how-is-it-different-from-ultrastar-play)
 - [Known Issues](#known-issues)
 
 ## Songs
@@ -89,6 +90,11 @@ The file format is open and very easily structured, so that creating custom cont
 
 - USDX and USPlay are two separate games with different goals.
     - The goal for UltraStar Play was never to implement all features that are supported by UltraStar Deluxe. USDX has a bit of feature creep and is not easy to do microphone configuration and so on. There is no need to copy that into UltraStar Play, which has more of a focus on typical gaming consoles, smartphones, smart TVs and similar platforms.
+
+## Why Melody Mania? How is it different from UltraStar Play?
+- Melody Mania is a commercial fork of UltraStar Play to finance further developments.
+- Melody Mania includes additional features and assets, some of which cannot be made available under MIT license. For example, it includes assets from the [Unity Asset Store](https://assetstore.unity.com/).
+- The name Melody Mania was chosen because sadly the name UltraStar Play could not be used due to legal (brand) reasons.
 
 ## Known Issues
 
