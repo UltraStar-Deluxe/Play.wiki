@@ -122,4 +122,6 @@ The following lists UltraStar txt tags. Note that the list is not exhaustive and
 
 - #DUETSINGERP1
 - #DUETSINGERP2
+- #P1
+- #P2
     - Custom names for players P1 and P2 of the song.
