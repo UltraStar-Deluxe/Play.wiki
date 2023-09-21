@@ -49,9 +49,10 @@ Please bear in mind that any song, video, lyrics, music score, etc. may be copyr
 
 - UltraStar Database: https://usdb.eu/
 - UltraStar-es (has also non-spanish songs): https://ultrastar-es.org/en/canciones
+- USDB (txt files only): http://usdb.animux.de/
+    - [usdb_syncer](https://github.com/bohning/usdb_syncer/releases) is a tool that can be used to download songs from [usdb.animux.de](http://usdb.animux.de/), including the audio, video, and image files when specified in the txt file.
 - Index of all UltraStar songs available in several databases (as of 2017): https://usdb.hehoe.de/
 - Performous: http://performous.org/songs
-- USDB (txt files only): http://usdb.animux.de/
 - UltraStar Altervista (italian): http://ultrastar.altervista.org/
 - My Little Karaoke: https://mylittlekaraoke.com
     - Includes a large collection of songs from the My Little Pony series, as well as many community created songs. The songs must be downloaded using an installer for an UltraStar Deluxe distribution. However, most songs are compatible with UltraStar Play as well.
