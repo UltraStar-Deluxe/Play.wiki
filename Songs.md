@@ -49,7 +49,7 @@ Please bear in mind that any song, video, lyrics, music score, etc. may be copyr
 
 - UltraStar-es (has also non-spanish songs): https://ultrastar-es.org/en/canciones
 - usdb.eu: https://usdb.eu/
-- usdb.animux (txt files only): http://usdb.animux.de/
+- usdb.animux.de (txt files only): http://usdb.animux.de/
     - [usdb_syncer](https://github.com/bohning/usdb_syncer/releases) is a tool that can be used to download songs from [usdb.animux.de](http://usdb.animux.de/), including the audio, video, and image files when specified in the txt file.
 - Index of all UltraStar songs available in several databases (as of 2017): https://usdb.hehoe.de/
 - Performous: http://performous.org/songs
