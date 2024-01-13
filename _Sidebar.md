@@ -1,10 +1,10 @@
-# Getting Started
+# 👋🏻 Getting Started
 * [First Steps](https://github.com/UltraStar-Deluxe/Play/wiki/First-Steps)
 * [Download and Install](https://github.com/UltraStar-Deluxe/Play/wiki/Download-and-Install)
 * [FAQ](https://github.com/UltraStar-Deluxe/Play/wiki/Frequently-Asked-Questions-(FAQ))
 * [Known Issues](https://github.com/UltraStar-Deluxe/Play/wiki/Known-Issues)
 
-# User Documentation
+# 📘 User Documentation
 * [Songs](https://github.com/UltraStar-Deluxe/Play/wiki/Songs)
 * [Controls and Shortcuts](https://github.com/UltraStar-Deluxe/Play/wiki/Keyboard-Shortcuts-and-Controls)
 * [Tools](https://github.com/UltraStar-Deluxe/Play/wiki/Tools)
@@ -15,7 +15,7 @@
 * [Ultrastar txt File Format](https://github.com/UltraStar-Deluxe/Play/wiki/UltraStar-txt-File-Format)
 * [Themes](https://github.com/UltraStar-Deluxe/Play/wiki/Themes)
 
-# Development
+# ⚙️ Development
 * [Roadmap](https://github.com/UltraStar-Deluxe/Play/wiki/Roadmap)
 * [Contribution Guide](https://github.com/UltraStar-Deluxe/Play/blob/master/CONTRIBUTING.md)
 * [Introduction to Unity](https://github.com/UltraStar-Deluxe/Play/wiki/First-Steps-With-the-Unity-Game-Engine)
