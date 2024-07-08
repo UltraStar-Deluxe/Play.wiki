@@ -2,11 +2,14 @@
 See the [UltraStar Play kanban](https://github.com/orgs/UltraStar-Deluxe/projects/1) for an overview of the issues that are selected for development and their current progress.
 
 ### Steam release
-A primary goal at the moment is to release UltraStar Play on [Steam](https://store.steampowered.com/) for a fair price.
+A commercial continuation of UltraStar Play has been released on Steam under the name Melody Mania.
+It takes the game to the next level with improves visuals and extended features [Steam](https://store.steampowered.com/app/2394070/Melody_Mania/).
 
-This could finance further development. And with enough income, it could be feasible to release commercially licensed song packages.
+### Development of Melody Mania
+Development of Melody Mania happens in a private repository. From time to time, its code may be merged back into UltraStar Play.
+However, not everything Melody Mania has to offer can be included in UltraStar Play. This is because Melody Mania includes additional assets from the Unity Asset Store for improved visuals and features. Unfortunately, these assets are not compatible with the MIT license of UltraStar Play.
+Hope this is OK for you.
 
-### Private Repository
-Development of most features will be done in a private repository for a while until the Steam sales have compensated their costs. Hope this is OK for you.
+For a comparison, of Melody Mania and UltraStar Play see [melodymania.org](https://melodymania.org/melody-mania-vs-ultrastar-play)
 
 Happy singing!
