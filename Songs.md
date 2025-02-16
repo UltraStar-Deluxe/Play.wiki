@@ -20,6 +20,16 @@
 
 # Finding Songs
 
+### Song Downloaders
+There are several third party tools that can download UltraStar songs from third-party websites.
+
+- [USDB Syncer](https://github.com/bohning/usdb_syncer)
+    - Simple to use app that can downloads songs from [usdb.animux.de](https://usdb.animux.de/)
+- [UltraScrap](https://github.com/Martiinii/UltraScrap-cli)
+    - Command line tool that downloads songs from [usdb.animux.de](https://usdb.animux.de/)
+- [UltraSinger](https://github.com/rakuri255/UltraSinger)
+    - Creates an UltraStar song via AI from a YouTube video
+
 ### Downloading Archives
 ZIP and TAR files can be downloaded in-game. These are extracted automatically after download.
 
