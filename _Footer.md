@@ -1,2 +1,2 @@
-Did you found what you're looking for? If you still got questions look into ❔[Common FAQ](https://www.open-music-games.org/help/frequently-asked-questions) or go to 💬[UltraStar Play Discord](https://discord.gg/PAUJFKCGbb).
-There is also a 👋🏻[central help desk](https://discord.gg/tNEXZw2QJX) of **UltraStar/Vocaluxe/Performous-Community** on Discord.
+Still having questions or looking for general help with UltraStar games? Please see ❔[Common FAQ](https://www.open-music-games.org/help/frequently-asked-questions) or go to 💬[UltraStar Play Discord](https://discord.gg/PAUJFKCGbb).
+There is also a 👋🏻[central help desk](https://discord.gg/tNEXZw2QJX) for **UltraStar, Vocaluxe, and Performous Communities** on Discord.
