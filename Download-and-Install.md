@@ -53,19 +53,24 @@ Follow these steps to compile and run the Unity project from source code:
     - You may also want to install a Git client, for example [Github Desktop](https://desktop.github.com/)
 - Clone the UltraStar Play [Git repository](https://github.com/UltraStar-Deluxe/Play): `git clone https://github.com/UltraStar-Deluxe/Play.git`
 
-### Download Dependencies
-- Run the `tools/setup.sh` shell script
-    - Run the script from the `tools` folder. The script uses relative paths, which are messed up when run from another folder.
-    - Call the script as `sh setup.sh`.
-    - If you are on Windows, you can run this script from `git-bash` or a similar Unix shell emulation (e.g. Cygwin, Cmder, ...). 
-        - Note that `git-bash` is installed as part of [GitForWindows](https://gitforwindows.org/)
-    - This script will create files in `UltraStar Play/Assets/Plugins` respectively `UltraStar Play Companion/Assets/Plugins`
-
 ### Build and Run
-- Start the Unity editor and open the `UltraStar Play` or `UltraStar Play Companion` project
-- Open the main scene `Assets/Scene/Main/MainScene.unity`
-    - If you do not have any scene open then the build may fail with an error message such as `No TranslationManager found. Not creating properties file constants.`
-- Open `File > Build Settings`. In the dialog that opens, select the desired target platform and click `Build and Run`.
+- Run the `build.sh` (Linux / macOS) respectively `build.ps1` (Windows) script
+    - Run the script from the project root folder. The script uses relative paths, which are messed up when started from another folder.
+    - Call the script with an invalid target to see available options, e.g., `build.sh help`.
+    - The build uses [Nuke build tool](https://nuke.build/) under the hood. It requires [dotnet](https://dotnet.microsoft.com/en-us/download/dotnet-framework) to be installed.
+- First, restore dependencis
+    - Main Game: `build.sh RestoreMainGameDependencies`
+    - Companion App: `build.sh RestoreCompanionAppDependencies`
+- Second, build the project. Note that the command depends on the target platform (Windows, Linux, Android, etc.)
+    - Main Game for Windows: `build.sh BuildMainGameWindows64`
+    - Companion App for Android: `build.sh BuildCompanionAppAndroidApk`
+
+### Open in Unity Editor
+- After restoring dependencies (see above), you can open the projects in Unity editor.
+    - Select the `UltraStar Play` respectively `UltraStar Play Companion` folder.
+    - Open the main scene `Assets/Scene/Main/MainScene.unity`
+- You can build the project from within the Unity editor.
+    - Menu items have been prepared for this, e.g., `Tools > Build > Windows64`.
 
 ### System Requirements
 - Windows 7 SP1+, macOS 10.13+, Ubuntu 18.04+, Android 4.4 (API 19)+, iOS 12+
