@@ -1,9 +1,4 @@
-Log files are text files that help developers understand and debug issues.
-
-When you open a bug report, it is always a good idea to attach a log file so developers can better determine what went wrong.
-
-### Copy Log
-You can copy the log directly in the game using the corresponding button in the development options.
+See https://ultrastar-play.com/learn/report-issues#log-files
 
 ### Log File Location
 You can find the log files of UltraStar Play depending on your operating system in the following folder:

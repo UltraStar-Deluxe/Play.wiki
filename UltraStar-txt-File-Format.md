@@ -1,3 +1,5 @@
+See https://usdx.eu/format/
+
 UltraStar `txt` files are plain text files for karaoke songs.
 They hold informations about the notes and lyrics to sing, as well as some metadata about the song (e.g. artist, title, year, genre, video file).
 

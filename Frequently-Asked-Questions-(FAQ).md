@@ -46,15 +46,15 @@ The file format is open and very easily structured, so that creating custom cont
 - There is no official platform to share UltraStar songs due to copyright issues.
 
 ### Can I use songs from YouTube?
-- No, not directly. YouTube does not allow to use their content this way. And Unity does not support streaming from YouTube directly.
+- No, not in UltraStar Play.
+- [Melody Mania](https://melodymania.org/) has an embedded browser to play with videos on the internet.
 
 ## Platforms
 
 ### How to install it on iOS / iPhone / iPad?
 
 - UltraStar Play is not yet available on the Apple App Store.
-- [Pre-Release v0.5.0](https://github.com/UltraStar-Deluxe/Play/releases/tag/v0.5.0) includes an iOS build. 
-- See the wiki for [installation instructions](https://github.com/UltraStar-Deluxe/Play/wiki/Download-and-Install#installation---ios).
+- Melody Mania Companion App is available on the Apple App Store: https://apps.apple.com/us/app/melody-mania-companion/id6476068878
 
 ### Does it run on Raspberry Pi?
 
@@ -62,22 +62,14 @@ The file format is open and very easily structured, so that creating custom cont
 - However, someone successfully installed Android on Raspberry Pi to run UltraStar Play.
     - See [#356](https://github.com/UltraStar-Deluxe/Play/issues/356) "installed LineageOS from KonstaKANG on the Raspberry Pi and installed the Android version of UltraStar Play."
 
-## Configuration
-
-### How to assign different channels of a recording device to different players?
-- This is not possible at the moment because of Unity API restrictions.
-    - However, the PortAudio library could be used to solve this issue on desktop platforms, for details see [#85](https://github.com/UltraStar-Deluxe/Play/issues/85)
-- However, you can configure as many mics as you have devices. For example, from a headset, USB microphone, or [smartphone](https://github.com/UltraStar-Deluxe/Play/wiki/Audio-Configuration#smartphone-as-microphone).
-
-### How to use SingStar Wireless Microphones?
-- At the moment it is only possible to use one of the mics due to a limitation of the Unity game engine.
-    - Unity does not allow to record different channels of a device (see above), which is needed for the SingStar Wireless microphones.
-- However, you can configure as many mics as you have devices. For example, from a headset, USB microphone, or [smartphone](https://github.com/UltraStar-Deluxe/Play/wiki/Audio-Configuration#smartphone-as-microphone).
-
 ## Contribution
 
-### Is there are a way to support your work with a donation or another way?
-- Yes, see the [GitHub Sponsors](https://github.com/sponsors/achimmihca) page of the developer who does (by far!) most of the work.
+### Is there are a way to support your work?
+- Yes, you can support this project by
+- buying its commercial continuation [Melody Mania](https://melodymania.org) on [Steam](https://store.steampowered.com/app/2394070/Melody_Mania)
+- buying from the partner [merch shop](https://karaoke.style)
+- becoming a [GitHub Sponsor](https://github.com/sponsors/achimmihca)
+- sending a small thank you via [PayPal](https://paypal.me/anstdev)
 
 ### Is there a guide how to import the project into Unity?
 - Yes, see [CONTRIBUTING.md](https://github.com/UltraStar-Deluxe/Play/blob/master/CONTRIBUTING.md#how-to-download-and-run-ultrastar-play-from-source)
@@ -92,7 +84,7 @@ The file format is open and very easily structured, so that creating custom cont
     - The goal for UltraStar Play was never to implement all features that are supported by UltraStar Deluxe. USDX has a bit of feature creep and is not easy to do microphone configuration and so on. There is no need to copy that into UltraStar Play, which has more of a focus on typical gaming consoles, smartphones, smart TVs and similar platforms.
 
 ## Why Melody Mania? How is it different from UltraStar Play?
-- Melody Mania is a commercial fork of UltraStar Play to finance further developments.
+- Melody Mania is a commercial continuation of UltraStar Play to finance further developments and bring the game to the next level.
 - Melody Mania includes additional features and assets, some of which cannot be made available under MIT license. For example, it includes assets from the [Unity Asset Store](https://assetstore.unity.com/).
 - The name Melody Mania was chosen because sadly the name UltraStar Play could not be used due to legal (brand) reasons.
 

@@ -1,6 +1,6 @@
 # Set Semantic Version
 
-- The [Semantic Version](https://semver.org/) must be set in `Edit > Project Settings... > Player > Version`.
+- The [Semantic Version](https://semver.org/) must be set in `Edit > Project Settings > Player > Version`.
     - Example value: `1.2.3`
     - This value will automatically be copied to the `VERSION.txt` file on build.
 - Note that the semantic version is the one used by the NewVersionChecker.

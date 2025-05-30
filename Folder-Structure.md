@@ -17,7 +17,7 @@ Top level structure:
 | Where | What |
 |---|---|
 | / | Main repo folder. Try to not add any new files here, but instead place them in a fitting subfolder. |
-| /tools/ | Any build scripts, templates, helper stuff for devs, code checking stuff, lint templates. |
+| /NukeBuild/ | Files of [Nuke build tool](https://nuke.build/), i.e., a small dotnet project to build the project. |
 | /UltraStar Play/ | Unity project of the main game |
 | /UltraStar Play Companion/ | Unity project of the Companion App |
 | /UltraStar Play/Packages/playshared | Unity package with common code of main game and Companion App |
@@ -30,11 +30,5 @@ Inside a Unity project (or inside the package for common code):
 | ./Assets/Plugins/ | Third party libraries |
 | ./Assets/Scenes/ | Unity scene files with their related assets |
 | ./Assets/Common/ | Assets that are used only in this Unity project in multiple scenes or are not related to any scene |
-| ./Assets/Common/Audio/ | Common sound files and code related to audio processing and pitch detection |
-| ./Assets/Common/Graphics/ | Common visual assets, e.g. icons, background images |
-| ./Assets/Common/Input/ | InputAction configuration and code for input handling |
-| ./Assets/Common/Model/ | Code related to the data model and related (single instance) manager classes |
-| ./Assets/Common/Network/ | Code related to network communication (e.g. with Companion App) |
-| ./Assets/Common/Network/Dto | "Data transfer objects", i.e., classes that are (de)serialized to JSON to exchange messages |
 | ./Assets/Common/R/ | Generated classes that hold constants to reference resources |
-| ./Assets/Common/Util/ |  Rather generic utility code that is not specific to this karaoke game |
+| ./Assets/Common/Utils/ |  Rather generic utility code that is not specific to this karaoke game |

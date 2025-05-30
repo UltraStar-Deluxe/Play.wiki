@@ -1,17 +1,3 @@
-# POEditor
-The online translation service [poeditor.com](https://poeditor.com) has been integrated with UltraStar Play to help contributors translate the project.
-
-It provides a clean web UI, quality checks, and semi-automatic translation.
-When using POEditor, you do not need to care about translation file formats because POEditor hides these implementation details.
-
-Use POEditor to
-- translate the [UltraStar Play game](https://poeditor.com/join/project/uIcOTCA0TY)
-- translate the [UltraStar Play website](https://poeditor.com/join/project/8fW72iG1uM)
-
-Of course, using poeditor.com to translate UltraStar Play is free for you.
-
-In case you do not want to use POEditor and instead want to edit the raw translation files, then read on.
-
 # Translate UltraStar Play website
 Internationalization for the [UltraStar website](https://github.com/UltraStar-Deluxe/ultrastar-play.github.io) has been prepared using `.yml` files.
 
@@ -29,7 +15,7 @@ The files are located in `UltraStar Play/Packages/playshared/Runtime/Resources/T
 Note that the main game and Companion App use the same files.
 
 ## Properties file format
-Properties files contain key-value pairs (e.g. `mainScene_button_hello = Hello world!`)
+Properties files contain key-value pairs (e.g. `mainScene_button_hello: Hello world!`)
 
 Properties files are named by convention without additional suffix for the default properties file (typically with English translation).
 For other languages, a suffix with a [two letter country code](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) is added to the file name. For example, there is `messages.properties` for the (default) English texts and `messages_de.properties` for the German texts.
@@ -80,18 +66,7 @@ public class MyCoolScript : MonoBehaviour, INeedInjection
 }
 ```
 
-### Using translations in the UI
-
-- The I18NManager (one of the CommonSceneObjects) has a button in the Inspector to reload all translations in the current scene.
-- For debugging, the I18NManager has a checkbox in the Inspector to use a different langauge than the system language (this option is only respected when running the game inside the Unity Editor).
-
-### UIToolkit
-- Implement the ITranslator interface.
-    - The I18NManager will call this method to update translations
-- For an example see MainSceneUiControl
-
-### Contributing translations
-
-Take a look at the `I18N-README.txt` file in the repository if you want to edit or contribute translations.
-
-If you add new translations to the original properties file, then do not forget to update the R class by using the corresponding menu item in the Unity Editor.
+### UI Toolkit
+- Use translation key with `$` prefix in UXML files.
+    - These will be replaced at runtime when the VisualElement is added to the scene.
+    - Example: `<ui:Button text="$mainScene_button_sing" name="startButton" />`

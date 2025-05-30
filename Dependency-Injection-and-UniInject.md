@@ -1,5 +1,7 @@
 UltraStar Play uses the [UniInject](https://github.com/achimmihca/UniInject) project for dependency injection. You can find an introduction and basic exmples on its GitHub page.
 
+The idea is a unified approach to inject GameObjects, UI Elements, and custom code objects.
+
 # UniInject in UltraStar Play
 
 ## SceneInjectionManager
@@ -16,3 +18,12 @@ Another IBinder instance is typically the "...Controller" class for a scene. It 
 
 The SingScene is an example of a more complex injection context.
 Each PlayerController creates a new Injector and binds player-specific objects. For example, the PlayerProfile and MicProfile are added to this Injector. These objects are then injected into the player-specific instances of UI classes, microphone recording classes, etc.
+
+### Binding UI Elements
+
+UniInject has dedicated annotations and mechanisms to resolve UI Elements.
+
+The search is done from the Root Visual Element that is specified in the injection context.
+Note that this might differ from the rootVisualElement of the current UI Document.
+
+- TODO: add example code snippet

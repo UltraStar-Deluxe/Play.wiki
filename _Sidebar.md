@@ -22,7 +22,7 @@
 * [Folder Structure](https://github.com/UltraStar-Deluxe/Play/wiki/Folder-Structure)
 * [Code Style](https://github.com/UltraStar-Deluxe/Play/wiki/Code-Style)
 * [Translations](https://github.com/UltraStar-Deluxe/Play/wiki/Translations,-Internationalization-(I18N))
-* [Implementation Specifics](https://github.com/UltraStar-Deluxe/Play/wiki/Implementation-Specifics)
+* [Implementation Details](https://github.com/UltraStar-Deluxe/Play/wiki/Implementation-Details)
 * [User Interface (UI)](https://github.com/UltraStar-Deluxe/Play/wiki/User-Interface-(UI))
 * [Logging (Serilog)](https://github.com/UltraStar-Deluxe/Play/wiki/Logging-(Serilog))
 * [Debug Console](https://github.com/UltraStar-Deluxe/Play/wiki/Debug-Console)

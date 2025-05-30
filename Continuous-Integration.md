@@ -16,6 +16,8 @@ Pull Requests run the tests, but do not create an executable every time.
 
 # Unity License
 
+- TODO: new versions of game-ci should fetch the Unity license as needed based on Unity account credentials
+
 Each Unity license is bound to a specific hardware configuration and Unity version.
 
 Thus, when upgrading the Unity version, then a new license has to be activated and stored as `UNITY_LICENSE` [variable for GitHub Actions](https://github.com/UltraStar-Deluxe/Play/settings/secrets/actions) .

@@ -1,11 +1,11 @@
 This guide has been written for people who want to contribute to UltraStar Play. A basic understanding of the Unity Editor is assumed.
 If you are new to Unity, you might want to start with an [introduction to Unity](https://github.com/UltraStar-Deluxe/Play/wiki/First-Steps-With-the-Unity-Game-Engine).
 
-# UI Systems: Unity UI, IMGUI, UIToolkit
+# Unity UI Systems
 
-There are different [UI systems](https://docs.unity3d.com/Manual/UIToolkits.html) in Unity, namely component based `Unity UI`, `IMGUI`, and the new `UIToolkit` (formerly called `UIElements`).
+There are different [UI systems](https://docs.unity3d.com/Manual/UIToolkits.html) in Unity, namely the new `UI Toolkit` (formerly called `UIElements`), the component based `Unity UI` (aka. uGUI, uUI), and `IMGUI`.
 
-UltraStar Play is using the Unity's new UIToolkit.
+UltraStar Play is using the Unity's new `UI Toolkit`.
 The workflow is very similar to web development with HTML and CSS.
 
 ### UIToolkit
@@ -15,7 +15,7 @@ The newest UI system in Unity is called [UIToolkit](https://docs.unity3d.com/202
 UIToolkit implements a subset of CSS, notably flexbox layout and styling by [selectors](https://www.w3schools.com/cssref/css_selectors.asp).
 Further, UXML files define the structure of the UI hierarchy, just like HTML does in web development.
 
-### Unity UI (uUI)
+### Unity UI
 
 The old user interface of UltraStar Play was developed with the component based [Unity UI system](https://docs.unity3d.com/Manual/UISystem.html) (aka. uUI) that has been introduced with Unity 4.6 ([see below](#unity-ui)).
 

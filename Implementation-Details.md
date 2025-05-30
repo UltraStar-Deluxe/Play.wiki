@@ -8,24 +8,23 @@ It holds the single instances of manager classes (e.g. `SettingsManager`) and ot
 # Singleton Pattern / Single Instance Classes
 The singleton pattern has been implemented a little different in UltraStar Play than one might expect.
 
-It has been implemented using [tags](https://docs.unity3d.com/Manual/Tags.html) that identify the instances in the object hierarchy. An instance of the GameObject with this tag is added to the CommonSceneObjects prefab to make it available in every scene.
+There is a single DontDestroyOnLoadManager, which has a static method to find other singleton objects.
+Therefore, other singletons should be children of this object.
+
+As the name suggests, DontDestroyOnLoadManager uses dontDestroyOnLoad, i.e., it is not destroyed on scene changes.
+
+
 Afterwards, a static getter for this instance can be implemented as follows:
 ```
 public class SceneNavigator
 {
-    public static SceneNavigator Instance
-    {
-        get
-        {
-            return GameObjectUtils.FindComponentWithTag<SceneNavigator>("SceneNavigator");
-        }
-    }
+    public static SceneNavigator Instance => DontDestroyOnLoadManager.FindComponentOrThrow<SceneNavigator>();
 }
 ```
 
 The CommonSceneObjectsBinder binds these instances such that they can be used via dependency injection (see [wiki page on UniInject](https://github.com/UltraStar-Deluxe/Play/wiki/Dependency-Injection-and-UniInject)).
-Example:
 
+Example:
 ```
 ...
 using UniInject;

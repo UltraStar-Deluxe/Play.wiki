@@ -4,32 +4,29 @@ See also the [wiki page](https://github.com/UltraStar-Deluxe/Play/wiki/Log-Files
 
 ### Using Serilog
 
-The Serilog logger has been configured in `Log.cs` and can be accessed using the static field `Log.Logger`:
+The Serilog logger has been configured in `Log.cs` and can be accessed using static methods.
+Note that the log statement is not executed, depending on the configured log level. This is why a lambda is passed as argument instead of a plain string.
 
 ```
-using UnityEngine;
-using Serilog;
-
 public class MyLoggingBehaviour : MonoBehaviour
 {
     private void Start()
     {
-        // Simple logging (using placeholders)
-        Log.Logger.Information("This is an info from {name}", this.name);
-        
-        // Structured logging via @ (object serialized to JSON)
-        Log.Logger.Information("Default PlayerProfile values are {@playerProfile}", new PlayerProfile());
-        
-        // Exception logging
-        try
-        {
-            throw new Exception("This is an exeption");
-        }
-        catch (Exception ex)
-        {
-            // Note that the exception is the *FIRST* parameter! Otherwiese the stack-trace will not be logged.
-            Log.Logger.Error(ex, "This is the logged message for the Exception");
-        }
+        Log.Verbose(() => "Serilog verbose log message");
+
+        Log.Debug(() => "Serilog debug log message");
+
+        Log.Information(() => "Serilog info log message");
+        Debug.Log("Unity info log message");
+
+        Log.Warning(() => "Serilog warning log message");
+        Debug.LogWarning("Unity warning log message");
+
+        Log.Error(() => "Serilog error log message");
+        Debug.LogError("Unity error log message");
+
+        Log.Exception(() => new Exception("Serilog exception log message"));
+        Debug.LogException(new Exception("Unity exception message"));
     }
 }
 ```
@@ -38,7 +35,7 @@ public class MyLoggingBehaviour : MonoBehaviour
 
 Serilog will pass the log message to each of its configured logging targets, which are called *sinks* (`ILogEventSink`).
 
-The current configuration (Dec 2020) in `Log.cs` is as follows:
+For the current configuration, see `Log.cs`:
 
 * Rolling file
     * Logs are saved to `Application.persistentDataPath + "/Logs"`
@@ -55,15 +52,3 @@ Note that
 * Serilog logging is also passed to Unity's logging (via `UnityLogEventSink`).
     * Thus, logging statements done with `Log.Logger` are also visible in the Unity Console.
     * To prevent cycles, a marker is added to the log message (depending on the original source this is `unityLogEventSinkMarker` or `skipUnityLogEventSinkPropertyName`)
-
-
-### Structured Logging
-
-Serilog provides *structured logging* features. This means, objects can be serialized and their properties stored for later queries (if the logging target allows that, e.g., a database).
-
-In the simple log file, structured logging will create a JSON string of the properties.
-
-```
-Log.Logger.Information("Default PlayerProfile values are {@playerProfile}", new PlayerProfile());
-// 2020-12-23 11:17:35.899 [INF] Default PlayerProfile values are {"Name":"New Player","Difficulty":"Medium","Avatar":"GenericPlayer01","IsEnabled":true,"IsSelected":true,"$type":"PlayerProfile"}
-```

@@ -95,8 +95,5 @@ For details and other supported formats that might work on your system see [here
 
 UltraStar Play at the moment does not support
 
-- using a video file as audio file. In constrast, UltraStar Deluxe works with an mp4 file in the `#MP3` field. UltraStar Play does not support this ([272](https://github.com/UltraStar-Deluxe/Play/issues/272)).
 - the P3 notation to specify lyrics for player 1 and player 2 at the same time. As a workaround, you can copy these parts of your song and use blocks for P1 and P2 respectively.
 - the (rarely used) `#RELATIVE` tag. This tag changes the semantics of time notation in the file.
-
-There are plans to remove the 2 player limitation of the UltraStar txt format. For details see [here](https://github.com/performous/performous/issues/235#issuecomment-572979796).

@@ -3,7 +3,7 @@ See the [UltraStar Play kanban](https://github.com/orgs/UltraStar-Deluxe/project
 
 ### Steam release
 A commercial continuation of UltraStar Play has been released on [Steam](https://store.steampowered.com/app/2394070/Melody_Mania/) under the name Melody Mania.
-It takes the game to the next level with improves visuals and extended features.
+It takes the game to the next level with Steam integration, AI tools, visual goodies, and extended features.
 
 ### Development of Melody Mania
 Development of Melody Mania happens in a private repository. From time to time, its code may be merged back into UltraStar Play.

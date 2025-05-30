@@ -1,1 +1,3 @@
-See https://github.com/UltraStar-Deluxe/Play/wiki/Download-and-Install#download-and-install-from-source-code
+# Compiling the Game
+
+See https://github.com/UltraStar-Deluxe/Play/wiki/Download-and-Install#download-and-build-from-source-code
