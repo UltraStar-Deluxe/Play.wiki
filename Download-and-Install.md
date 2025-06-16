@@ -56,8 +56,9 @@ Follow these steps to compile and run the Unity project from source code:
 ### Build and Run
 - Run the `build.sh` (Linux / macOS) respectively `build.ps1` (Windows) script
     - Run the script from the project root folder. The script uses relative paths, which are messed up when started from another folder.
-    - Call the script with an invalid target to see available options, e.g., `build.sh help`.
+    - Call the script with `--help` to see available targets and options (e.g. `./build.sh --help`).
     - The build uses [Nuke build tool](https://nuke.build/) under the hood. It requires [dotnet](https://dotnet.microsoft.com/en-us/download/dotnet-framework) to be installed.
+    - The location of the installation of the unity editor may vary and may need to be overridden. The install path can be displayed in the *Unity Hub* on the *Install* Page and can be passed to the build script using `--unity-executable <path>` (e.g. `./build.sh --unity-executable '/home/user/Unity/Hub/Editor/6000.1.0f1/Editor/Unity'`)
 - First, restore dependencis
     - Main Game: `build.sh RestoreMainGameDependencies`
     - Companion App: `build.sh RestoreCompanionAppDependencies`
