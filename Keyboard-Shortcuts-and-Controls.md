@@ -30,6 +30,8 @@ Please find the controls of the integrated song editor [here](https://github.com
 
 `Ctrl+F` : Toggle search
 
+`Ctrl+R` : Select random song
+
 `Ctrl+E` : Open song editor
 
 `Type character` : Jumps to matching song
