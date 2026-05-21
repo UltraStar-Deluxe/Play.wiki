@@ -6,12 +6,12 @@ They hold informations about the notes and lyrics to sing, as well as some metad
 The layout of this information in file is
 - Metadata
 - Notes and lyrics for each player
-    - First a line with the target player, which is one of `P1`, `P2`, `P3`, ...
-        - UltraStar historically supports only duets with two players, i.e. only `P1` and `P2`. And `P3` was used as "notes for both `P1` and `P3`". Note that UltraStar Play does not support this `P3` notation.
+    - First a line with the target player, which is one of `P1`, `P2`.
+        - UltraStar historically supports only duets with two players, i.e. only `P1` and `P2`. If the song has only one player (everyone sings the same notes as in most of the songs), the player marker is left out.
     - Afterwards each line describes one note or marks the end of a phrase.
         - Note description: The values are separated by space in the following order: `NoteType StartBeat Lenght Pitch Text`
         - End of phrase: `-` (dash) character followed by `StartBeat`, and optionally `EndBeat`. Here, `StartBeat` and `EndBeat` describe how long this phrase will show, respectively when the next phrase will be shown.
-- Optionally, the file ends with an `E` character on the last line to explicitly mark the end
+- Optionally, the file ends with an `E` character on the last line to explicitly mark the end.
 
 Example:
 ```
@@ -32,11 +32,9 @@ P1
 : 20 5 0 How 
 * 30 5 2 are 
 * 40 5 4 you?
-- 45
 P2
 : 50 5 0 Hello 
 : 60 5 0 world!
-- 70
 E
 ```
 
@@ -59,7 +57,7 @@ A value of `0` in the txt file corresponds to MIDI note 60 (C4. aka. "middle C")
 ## Metadata
 The metadata is located at the start of the file. All metadata lines start with a `#` (hash sign), followed by the tag name in upper case, a colon, and the value of that tag. Example: `#TITLE:Never Gonna Give You Up`
 
-Only few of the tags are mandatory, namely `#Artist`, `#Title`, `#BPM`, `#MP3`.
+Only few of the tags are mandatory, namely `#ARTIST`, `#TITLE`, `#BPM`, `#MP3`.
 
 The following lists UltraStar txt tags. Note that the list is not exhaustive and UltraStar Play may not support all of them.
 
